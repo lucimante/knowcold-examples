@@ -1,0 +1,19 @@
+---
+title: "Huguenots"
+origin: "https://en.wikipedia.org/wiki/Huguenots"
+author: "Wikipedia contributors"
+date: "2026-12-19"
+tags: ["wikipedia"]
+license: "CC BY-SA 4.0"
+attribution: "From the Wikipedia article \"Huguenots\", revision 1390194658, by its contributors (https://en.wikipedia.org/w/index.php?title=Huguenots&action=history), under CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/). Only the introduction is kept."
+---
+
+# Huguenots
+
+The Huguenots ( HEW-gə-nots, UK also  -⁠nohz; French: [yɡ(ə)no]) are a religious group of French Protestants who held to the Reformed (Calvinist) tradition of Protestantism. The term was in common use by around 1550 and may be derived from the name of burgomaster Besançon Hugues, who defended Geneva from Catholic Savoy. Huguenot was frequently used in reference to those of the Reformed Church of France from the time of the Protestant Reformation. By contrast, the Protestant populations of eastern France, in Alsace, Moselle, and Montbéliard, were mainly Lutherans.
+In his Encyclopedia of Protestantism, Hans Hillerbrand wrote that on the eve of the St. Bartholomew's Day massacre in 1572, the Huguenot community made up as much as 10% of the French population. By 1600, it declined to 7–8%, and was further reduced later in the century after the return of persecution under Louis XIV, who instituted the Dragonnades to forcibly convert Protestants, and then finally revoked all Protestant rights in his Edict of Fontainebleau of 1685. In 1686, Protestants comprised just 1% of the population.
+The Huguenots were concentrated in the southern and western parts of the Kingdom of France. As Huguenots gained influence and more openly displayed their faith, Catholic hostility grew. A series of religious conflicts followed, known as the French Wars of Religion, fought intermittently from 1562 to 1598. The Huguenots were led by Jeanne d'Albret; her son, the future Henry IV (who would later convert to Catholicism in order to become king); and the princes of Condé. The wars ended with the Edict of Nantes of 1598, which granted the Huguenots substantial religious, political, and military autonomy.
+Huguenot rebellions in the 1620s resulted in the abolition of their political and military privileges. They retained the religious provisions of the Edict of Nantes until the rule of Louis XIV, who gradually increased persecution of Protestantism until he issued the Edict of Fontainebleau (1685). This ended legal recognition of Protestantism in France and the Huguenots were subject to violent Dragonnades, forced to either convert to Catholicism (possibly as Nicodemites) or flee as refugees. Louis XIV claimed the French Huguenot population was reduced from about 900,000 or 800,000 adherents to just 1,000 or 1,500. He exaggerated the decline, but the Dragonnades were devastating for the French Protestant community. The exodus of Huguenots from France created a brain drain, as many of them had occupied important places in society.
+The remaining Huguenots faced continued persecution under Louis XV. By the time of his death in 1774, Calvinism had been all but eliminated from France. Persecution of Protestants officially ended with the Edict of Versailles, signed by Louis XVI in 1787. Two years later, with the Revolutionary Declaration of the Rights of Man and of the Citizen of 1789, Protestants gained equal rights as citizens. The Reformed Church of France represented the main continuation of the Huguenot tradition in modern France. In 2013, it merged with the Evangelical Lutheran Church in France to form the United Protestant Church of France, which today represents the largest Protestant denomination in France and includes both Reformed (Calvinist) and Lutheran traditions descended in part from the Huguenots.
+
+Source: <https://en.wikipedia.org/wiki/Huguenots>. Text from Wikipedia, licensed CC BY-SA 4.0.

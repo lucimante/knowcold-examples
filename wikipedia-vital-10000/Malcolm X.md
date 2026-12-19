@@ -1,0 +1,19 @@
+---
+title: "Malcolm X"
+origin: "https://en.wikipedia.org/wiki/Malcolm_X"
+author: "Wikipedia contributors"
+date: "2026-12-19"
+tags: ["wikipedia"]
+license: "CC BY-SA 4.0"
+attribution: "From the Wikipedia article \"Malcolm X\", revision 1391550818, by its contributors (https://en.wikipedia.org/w/index.php?title=Malcolm_X&action=history), under CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/). Only the introduction is kept."
+---
+
+# Malcolm X
+
+Malcolm X (born Malcolm Little, later el-Hajj Malik el-Shabazz; May 19, 1925 – February 21, 1965) was an African American revolutionary, civil rights leader, and Muslim minister who was a prominent figure during the civil rights movement until his assassination in 1965. He discovered the new religious movement the Nation of Islam while in prison and served as a spokesperson from 1952 until he converted to Sunni Islam in 1964. He is often regarded as one of the most significant Muslim figures in the history of the United States. A controversial figure accused of preaching violence, he is also a celebrated figure within the African American community for his pursuit of racial justice and equality.
+Malcolm spent his adolescence living in a series of foster homes and with various relatives, after his father's death and his mother's hospitalization. In 1946, he was sentenced to eight to ten years in prison for larceny and burglary. While there, he joined the Nation of Islam, adopting the name Malcolm X to symbolize his unknown African ancestral surname while discarding "the white slavemaster name of 'Little'", and after his parole in 1952, he quickly became one of the organization's most influential leaders. He was the public face of the organization for 12 years, advocating black empowerment and separation of Black and white Americans, as well as criticizing Martin Luther King Jr. and the mainstream civil rights movement for its emphasis on non-violence and racial integration. He also expressed pride in some of the Nation's social welfare achievements such as its free drug rehabilitation program. From the 1950s onward, he was subjected to surveillance by the Federal Bureau of Investigation (FBI).
+In the 1960s, Malcolm began to grow disillusioned with the Nation of Islam and its leader Elijah Muhammad. He subsequently embraced Sunni Islam and the mainstream civil rights movement after completing the Hajj to Mecca and became known as "el-Hajj Malik el-Shabazz", which roughly translates to "The Pilgrim Malcolm the Patriarch". After a brief period of travel across Africa, he publicly renounced the Nation of Islam and founded the Islamic MMI and the Pan-African Organization of Afro-American Unity (OAAU). Throughout 1964, his conflict with the Nation of Islam intensified and he was repeatedly sent death threats. On February 21, 1965, he was assassinated in New York City. Three Nation of Islam members were charged with the murder and given indeterminate life sentences. In 2021, two of the convictions were vacated. Speculation about the assassination and whether it was conceived or aided by leading or additional members of the Nation, or with law enforcement agencies, has persisted for decades.
+Malcolm was posthumously honored with Malcolm X Day on which he is commemorated in various cities across the United States, with Berkeley and Oakland city offices and schools closed. Hundreds of streets and schools in the United States have been renamed in his honor, while the Audubon Ballroom, the site of his assassination, was partly redeveloped in 2005 to accommodate the Malcolm X and Dr. Betty Shabazz Memorial and Educational Center.
+Malcolm's ideas were an important influence on the Black power movement. His autobiography, on which he collaborated with Alex Haley, was published posthumously in 1965.
+
+Source: <https://en.wikipedia.org/wiki/Malcolm_X>. Text from Wikipedia, licensed CC BY-SA 4.0.

@@ -1,0 +1,19 @@
+---
+title: "Isambard Kingdom Brunel"
+origin: "https://en.wikipedia.org/wiki/Isambard_Kingdom_Brunel"
+author: "Wikipedia contributors"
+date: "2026-12-19"
+tags: ["wikipedia"]
+license: "CC BY-SA 4.0"
+attribution: "From the Wikipedia article \"Isambard Kingdom Brunel\", revision 1389245597, by its contributors (https://en.wikipedia.org/w/index.php?title=Isambard_Kingdom_Brunel&action=history), under CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/). Only the introduction is kept."
+---
+
+# Isambard Kingdom Brunel
+
+Isambard Kingdom Brunel (9 April 1806 – 15 September 1859) was an English civil and marine engineer considered "one of the greatest figures of the Industrial Revolution", "perhaps the most eminent Victorian engineer", and one whose work "altered the lives of almost every person in Britain, and millions abroad". The first engineer of the Great Western Railway (GWR), he was responsible for the design and construction of its London–Bristol main line. His maritime career saw the construction of the largest steamships in the world at the time, the SS Great Western, SS Great Britain, and SS Great Eastern. His career was marred by continual financial and engineering setbacks.
+His first major project, the Thames Tunnel, was cancelled after a collapse nearly killed him, and was only completed later without his involvement. While recovering, he began his work on the Clifton Suspension Bridge; after riots in Bristol around government policy, work on the bridge was cancelled and it was only completed after his death.
+Brunel's time at the GWR saw ground-breaking advances in railway design and construction quality, yet was marred by frequent conflict with its board and figures such as Dionysius Lardner. Additionally, his choice to use a broad gauge of 7 ft 1⁄4 in (2,140 mm) became greatly problematic for the GWR in the long-term, and his attempt to convert parts of the network into an atmospheric railway was unsuccessful. His railway career involved his founding of many of the principles of a successful railway, with his route for the Great Western Main Line minimising curves and gradients. Brunel's construction of the Box Tunnel, the longest in the world at the time, was a success in spite of claims it would be impossible to construct safely. The Royal Albert Bridge was also eventually successful, but the lasting impact of the panic of 1847 meant Brunel had to simplify its design, and it was only completed shortly before his death.
+Seeking to expand the GWR westwards toward the Americas, Brunel began looking at the prospect of developing steamships in the mid-1830s, and the three ships he built were each engineering marvels in their own right. The SS Great Western was the second ship to hold the Blue Riband, and her transatlantic crossings were commercially successful. The SS Great Britain was both the first iron-hulled and propeller-driven ship to make a transatlantic crossing, and was successful until her running aground in 1847 bankrupted her parent company. The SS Great Eastern was set back by conflict between Brunel and John Scott Russell and marred by financial and technical problems, with Brunel dying shortly after she suffered a huge explosion on her maiden voyage. She never saw commercial success except as a cable layer.
+In 2002, Brunel was placed second in a BBC public poll to determine the "100 Greatest Britons", with a major programme of events celebrating the 200th anniversary of his birth in 2006. Brunel is remembered as an engineering genius and visionary, whose maritime works in particular were too far ahead of their time to see success. His obituary in the Morning Chronicle remarked that "the history of invention records no instance of grand novelties so boldly imagined and so successfully carried out by the same individual".
+
+Source: <https://en.wikipedia.org/wiki/Isambard_Kingdom_Brunel>. Text from Wikipedia, licensed CC BY-SA 4.0.

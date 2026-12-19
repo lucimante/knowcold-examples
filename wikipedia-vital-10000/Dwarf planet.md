@@ -1,0 +1,18 @@
+---
+title: "Dwarf planet"
+origin: "https://en.wikipedia.org/wiki/Dwarf_planet"
+author: "Wikipedia contributors"
+date: "2026-12-19"
+tags: ["wikipedia"]
+license: "CC BY-SA 4.0"
+attribution: "From the Wikipedia article \"Dwarf planet\", revision 1389661033, by its contributors (https://en.wikipedia.org/w/index.php?title=Dwarf_planet&action=history), under CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/). Only the introduction is kept."
+---
+
+# Dwarf planet
+
+A dwarf planet is a small planetary-mass object that is in direct orbit around the Sun, massive enough to be gravitationally rounded, but insufficient to achieve orbital dominance like the eight classical planets of the Solar System. The prototypical dwarf planet is Pluto, which for decades was regarded as a planet before the "dwarf" concept was adopted in 2006.
+Many planetary geologists consider dwarf planets and planetary-mass moons to be planets, but since 2006 the IAU and many astronomers have excluded them from the roster of planets.
+Dwarf planets are capable of being geologically active, which was shown in 2015 by the Dawn mission to Ceres and the New Horizons mission to Pluto. Planetary geologists are therefore particularly interested in them.
+Astronomers are in general agreement that at least the nine largest candidates are dwarf planets—in rough order of decreasing diameter, Pluto, Eris, Haumea, Makemake, Gonggong, Quaoar, Sedna, Ceres, and Orcus. A considerable uncertainty remains over the tenth largest candidate Salacia, which may thus be considered a borderline case. Of these ten, two have been visited by spacecraft (Pluto and Ceres) and seven others have at least one known moon (Eris, Haumea, Makemake, Gonggong, Quaoar, Orcus, and Salacia), which allows their masses and thus an estimate of their densities to be determined. Mass and density in turn can be fit into geophysical models in an attempt to determine the nature of these worlds. Only one, Sedna, has neither been visited nor has any known moons, making an accurate estimate of mass difficult. Some astronomers include many smaller bodies as well, but there is no consensus that these are likely to be dwarf planets.
+
+Source: <https://en.wikipedia.org/wiki/Dwarf_planet>. Text from Wikipedia, licensed CC BY-SA 4.0.

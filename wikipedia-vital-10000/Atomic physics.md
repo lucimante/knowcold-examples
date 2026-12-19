@@ -1,0 +1,18 @@
+---
+title: "Atomic physics"
+origin: "https://en.wikipedia.org/wiki/Atomic_physics"
+author: "Wikipedia contributors"
+date: "2026-12-19"
+tags: ["wikipedia"]
+license: "CC BY-SA 4.0"
+attribution: "From the Wikipedia article \"Atomic physics\", revision 1385910043, by its contributors (https://en.wikipedia.org/w/index.php?title=Atomic_physics&action=history), under CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/). Only the introduction is kept."
+---
+
+# Atomic physics
+
+Atomic physics is the field of physics that studies atoms as an isolated system of electrons and an atomic nucleus. Atomic physics typically refers to the study of atomic structure and the interaction between atoms. It is primarily concerned with the way in which electrons are arranged around the nucleus and
+the processes by which these arrangements change. This comprises ions, neutral atoms and, unless otherwise stated, it can be assumed that the term atom includes ions.
+The term atomic physics can be associated with nuclear power and nuclear weapons, due to the synonymous use of atomic and nuclear in standard English. Physicists distinguish between atomic physics—which deals with the atom as a system consisting of a nucleus and electrons—and nuclear physics, which studies nuclear reactions and special properties of atomic nuclei.
+As with many scientific fields, strict delineation can be highly contrived and atomic physics is often considered in the wider context of atomic, molecular, and optical physics. As a result, atomic physics research groups are usually classified as such.
+
+Source: <https://en.wikipedia.org/wiki/Atomic_physics>. Text from Wikipedia, licensed CC BY-SA 4.0.

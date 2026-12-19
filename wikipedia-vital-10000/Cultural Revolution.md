@@ -1,0 +1,18 @@
+---
+title: "Cultural Revolution"
+origin: "https://en.wikipedia.org/wiki/Cultural_Revolution"
+author: "Wikipedia contributors"
+date: "2026-12-19"
+tags: ["wikipedia"]
+license: "CC BY-SA 4.0"
+attribution: "From the Wikipedia article \"Cultural Revolution\", revision 1391108189, by its contributors (https://en.wikipedia.org/w/index.php?title=Cultural_Revolution&action=history), under CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/). Only the introduction is kept."
+---
+
+# Cultural Revolution
+
+The Cultural Revolution, formally known as the Great Proletarian Cultural Revolution, was a sociopolitical movement in the People's Republic of China (PRC). It was launched by Mao Zedong, chairman of the Chinese Communist Party, in 1966 and lasted until his death in 1976. Its stated goal was to advance Chinese communism by purging remnants of capitalist and traditional elements from Chinese society and government.
+In May 1966, with the help of the Cultural Revolution Group, Mao launched the revolution and said that bourgeois elements had infiltrated the government and society with the aim of restoring capitalism. Mao called on young people to 'Bombard the Headquarters', and proclaimed that "to rebel is justified". Mass upheaval began in Beijing with Red August in 1966. Many young people responded by forming cadres of Red Guards throughout China. Quotations from Chairman Mao Tse-tung became revered within a cult of personality. In 1967, emboldened radicals rebelled and seized power from local governments and party branches, establishing revolutionary committees in their place while smashing public security, procuratorate and judicial systems. These committees often split into factions, precipitating armed clashes among the radicals. After the fall of Lin Biao in 1971, the Gang of Four became influential in 1972, and the revolution continued until Mao's death in 1976, followed by the arrest of the Gang of Four.
+The Cultural Revolution was characterized by violence and chaos across Chinese society. Estimates of the death toll vary, ranging from 1 to 2 million, including the Guangxi Massacre that included cannibalism, as well as massacres in Beijing, Inner Mongolia, Guangdong, Yunnan, and Hunan. Red Guards sought to destroy the Four Olds (old ideas, old culture, old customs, and old habits), which often took the form of destroying historical artifacts and cultural and religious sites. Tens of millions were persecuted, including officials such as Liu Shaoqi, Deng Xiaoping and Peng Dehuai; millions were persecuted for being members of the Five Black Categories, with intellectuals and scientists labelled as the Stinking Old Ninth. Schools and universities were closed, and the National College Entrance Examinations were cancelled. Over 10 million youth from urban areas were relocated under the Down to the Countryside Movement.
+In 1978, Deng Xiaoping became the paramount leader, replacing Mao's successor Hua Guofeng. Deng and his allies introduced the Boluan Fanzheng program and initiated the reform and opening up, which, together with the New Enlightenment movement, dismantled the ideology of the Cultural Revolution. In 1981, the CCP publicly acknowledged failures of the Cultural Revolution, declaring it "responsible for the most severe setback and the heaviest losses suffered by the people, the country, and the party since the founding of the People's Republic." Memories and perspectives of the Cultural Revolution are varied and complex in contemporary China. It is often referred to as the "ten years of chaos" (十年动乱; shí nián dòngluàn) or "ten years of havoc" (十年浩劫; shí nián hàojié).
+
+Source: <https://en.wikipedia.org/wiki/Cultural_Revolution>. Text from Wikipedia, licensed CC BY-SA 4.0.

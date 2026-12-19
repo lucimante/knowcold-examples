@@ -1,0 +1,18 @@
+---
+title: "Bob Dylan"
+origin: "https://en.wikipedia.org/wiki/Bob_Dylan"
+author: "Wikipedia contributors"
+date: "2026-12-19"
+tags: ["wikipedia"]
+license: "CC BY-SA 4.0"
+attribution: "From the Wikipedia article \"Bob Dylan\", revision 1392416892, by its contributors (https://en.wikipedia.org/w/index.php?title=Bob_Dylan&action=history), under CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/). Only the introduction is kept."
+---
+
+# Bob Dylan
+
+Bob Dylan (legally Robert Dylan; born Robert Allen Zimmerman, May 24, 1941) is an American singer-songwriter. Described as one of the greatest songwriters of all time, Dylan has been a major figure in popular culture over his 69-year career. Dylan added increasingly sophisticated lyrical techniques to the folk music of the early 1960s, infusing it "with the intellectualism of classic literature and poetry". His lyrics incorporated political, social, and philosophical influences, defying pop music conventions and appealing to the burgeoning counterculture.
+Born and raised in Minnesota, Dylan moved to New York City in 1961 to pursue a music career. His  eponymous debut, containing traditional folk and blues material, was followed by his breakthrough album, The Freewheelin' Bob Dylan (1963), which included "A Hard Rain's a-Gonna Fall". His "Blowin' in the Wind" (1963) and "The Times They Are a-Changin' (1964) became anthems for the civil rights and antiwar movements. Dylan sparked controversy when he used electrically amplified rock instrumentation on Bringing It All Back Home, Highway 61 Revisited (both 1965), and Blonde on Blonde (1966). His six-minute single "Like a Rolling Stone" (1965) expanded commercial and creative boundaries in popular music.
+After a motorcycle crash in 1966, Dylan ceased touring for seven years. During this period, he recorded a large body of songs with  the Band, released as The Basement Tapes (1975). Dylan explored country music and rural themes on John Wesley Harding (1967), Nashville Skyline (1969), and New Morning (1970). He acted in Pat Garrett and Billy the Kid (1973) and provided its soundtrack, which included "Knockin' on Heaven's Door". He continued the Western themes on Blood on the Tracks (1975), featuring "Tangled Up in Blue". In the late 1970s, he converted to Christianity and recorded gospel music. Time Out of Mind (1997) won the Grammy Award for Album of the Year. He won an Academy Award for Best Original Song for "Things Have Changed" (2000). Dylan has toured since the late 1980s on the Never Ending Tour. He has published ten books of paintings and drawings and a memoir, Chronicles: Volume One (2004). From 2006 to 2009, he hosted Theme Time Radio Hour. His career has been chronicled in films, including the documentary No Direction Home (2005) and the biopic A Complete Unknown (2024).
+With an estimated 125 million records sold worldwide, Dylan is one of the best-selling musicians of all time. His accolades include an Academy Award and ten Grammy Awards. He was honored with Kennedy Center Honors in 1997 and the Presidential Medal of Freedom in 2012. Dylan has been inducted into the Rock and Roll Hall of Fame and the Songwriters Hall of Fame. He was awarded a 2008 Pulitzer Prize special citation and the 2016 Nobel Prize in Literature "for having created new poetic expressions within the great American song tradition".
+
+Source: <https://en.wikipedia.org/wiki/Bob_Dylan>. Text from Wikipedia, licensed CC BY-SA 4.0.

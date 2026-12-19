@@ -1,0 +1,18 @@
+---
+title: "Christmas"
+origin: "https://en.wikipedia.org/wiki/Christmas"
+author: "Wikipedia contributors"
+date: "2026-12-19"
+tags: ["wikipedia"]
+license: "CC BY-SA 4.0"
+attribution: "From the Wikipedia article \"Christmas\", revision 1392406875, by its contributors (https://en.wikipedia.org/w/index.php?title=Christmas&action=history), under CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/). Only the introduction is kept."
+---
+
+# Christmas
+
+Christmas is a religious and cultural celebration commemorating the birth of Jesus Christ, observed primarily on December 25 among billions of people around the world. A liturgical feast central to Christianity, Christmas preparation begins on the First Sunday of Advent. Advent is followed by Christmastide, which historically in the West lasts twelve days and culminates on Twelfth Night. Christmas Day is a public holiday in many countries and is observed by a majority of Christians; it is also celebrated culturally by many non-Christians and forms an integral part of the annual festive holiday season.
+The traditional Christmas narrative recounted in the New Testament, known as the Nativity of Jesus, says that Jesus was born in Bethlehem, in accordance with messianic prophecies. When Joseph and Mary arrived in the city, the inn had no room, and so they were offered a stable where the Christ Child was soon born, with angels proclaiming this news to shepherds, who then spread the word.
+There are different hypotheses regarding the date of the birth of Jesus. In the early 4th century the church fixed the date as December 25, the date of the winter solstice in the Roman Empire. It is nine months after Annunciation on March 25, also the Roman date of the spring equinox. Most Christians celebrate on December 25 in the Gregorian calendar, which has been adopted almost universally in the civil calendars used in countries throughout the world. However, part of the Eastern Christian churches celebrate Christmas on December 25 of the older Julian calendar, which currently corresponds to January 7 in the Gregorian calendar. Most major Christian denominations do not hold December 25 to be the definitive historical date of Jesus's<JEE zuss sizz--> birth, but nonetheless celebrate it on this date as tradition as well as it being the earliest attested date.
+The customs associated with Christmas in various countries have a mix of pre-Christian, Christian, and secular themes and origins. Popular holiday traditions include gift-giving; completing an Advent calendar or Advent wreath; Christmas music and carolling; watching Christmas films; viewing a Nativity play; an exchange of Christmas cards; attending church services; a special meal; and displaying various Christmas decorations, including Christmas trees, Christmas lights, nativity scenes, poinsettias, garlands, wreaths, mistletoe, and holly. Additionally, several related and often interchangeable figures, known as Santa Claus, Father Christmas, Saint Nicholas, and Christkind, are associated with bringing gifts to children during the Christmas season and have their own body of traditions and lore. Because gift-giving and many other aspects of the Christmas festival involve heightened economic activity, Christmas has become a significant event and a key sales period for retailers and businesses. Since the 20th century, retailers have encouraged Christmas shopping earlier each year, leading to "Christmas creep". Christmas has had a steadily growing economic effect in many regions of the world.
+
+Source: <https://en.wikipedia.org/wiki/Christmas>. Text from Wikipedia, licensed CC BY-SA 4.0.

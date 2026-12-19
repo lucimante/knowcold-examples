@@ -1,0 +1,18 @@
+---
+title: "Syngman Rhee"
+origin: "https://en.wikipedia.org/wiki/Syngman_Rhee"
+author: "Wikipedia contributors"
+date: "2026-12-19"
+tags: ["wikipedia"]
+license: "CC BY-SA 4.0"
+attribution: "From the Wikipedia article \"Syngman Rhee\", revision 1392373819, by its contributors (https://en.wikipedia.org/w/index.php?title=Syngman_Rhee&action=history), under CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/). Only the introduction is kept."
+---
+
+# Syngman Rhee
+
+Syngman Rhee (born Rhee Syngryong; 26 March 1875 – 19 July 1965), also known by his art name Unam, was a South Korean politician who served as the first President of South Korea from 1948 until his resignation in 1960. His administration was characterised by authoritarianism, limited economic development, and in the late 1950s growing political instability and public opposition to his rule. Rhee previously was the first president of the Provisional Government of the Republic of Korea from 1919 until his impeachment in 1925 and again as the last president from 1947 to 1948.
+Born in Hwanghae Province during the Joseon period, Rhee attended a local Methodist school, where he converted to Christianity. He became a Korean independence activist and was imprisoned for his activities in 1899. After his release in 1904, he moved to the United States, where he received degrees from American universities and met Presidents Theodore Roosevelt and Woodrow Wilson. After a brief 1910–12 return to Korea, he moved to Hawaii in 1913. In 1919, following the Japanese suppression of the March First Movement, Rhee joined the right-leaning Korean Provisional Government in exile in Shanghai. From 1918 to 1924, he served as the first President of the Korean Provisional Government until 1925. He then returned to the United States, where he advocated and fundraised for Korean independence. In 1945, he returned to US-controlled Korea. On 20 July 1948, he was elected the first president of the Republic of Korea by the National Assembly, ushering in the First Republic of Korea.
+As president, Rhee continued his hardline anti-communist and pro-American views that characterized much of his earlier political career. Rhee was president during the outbreak of the Korean War (1950–1953), in which North Korea invaded South Korea. He refused to sign the armistice agreement that ended the war, wishing to have the peninsula reunited by force.
+After the fighting ended, South Korea's economy lagged behind North Korea's and was heavily reliant on US aid, despite successful efforts to battle illiteracy. After being re-elected in 1956, he pushed to modify the constitution to remove the two-term limit, despite opposition protests. He was reelected uncontested in March 1960, after his opponent Chough Pyung-ok died from cancer before the election took place. After Rhee's ally Lee Ki-poong won the corresponding vice-presidential election by a wide margin, the opposition rejected the result as rigged, which triggered protests. These escalated into the student-led April Revolution, in which police shot demonstrators in Masan. The resulting scandal caused Rhee to resign on 26 April, ushering in the Second Republic of Korea. Following his resignation, he spent a month at the residence Ihwajang and departed for exile in Hawaii by plane on 29 May. However, according to Rhee, he went to Hawaii for medical treatment. Rhee claimed that he was never in exile – he simply was not able to return to his homeland. He spent the rest of his life in exile in Honolulu, Hawaii, and died of a stroke in 1965.
+
+Source: <https://en.wikipedia.org/wiki/Syngman_Rhee>. Text from Wikipedia, licensed CC BY-SA 4.0.

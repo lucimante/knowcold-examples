@@ -1,0 +1,19 @@
+---
+title: "Paul Cézanne"
+origin: "https://en.wikipedia.org/wiki/Paul_C%C3%A9zanne"
+author: "Wikipedia contributors"
+date: "2026-12-19"
+tags: ["wikipedia"]
+license: "CC BY-SA 4.0"
+attribution: "From the Wikipedia article \"Paul Cézanne\", revision 1392223421, by its contributors (https://en.wikipedia.org/w/index.php?title=Paul_C%C3%A9zanne&action=history), under CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/). Only the introduction is kept."
+---
+
+# Paul Cézanne
+
+Paul Cézanne ( say-ZAN, UK also  siz-AN, US also  say-ZAHN; French: [pɔl sezan]; Occitan: Pau Cesana; 19 January 1839 – 22 October 1906) was a French Post-Impressionist painter whose work introduced new modes of representation, influenced avant-garde artistic movements of the early 20th century and formed the bridge between late 19th-century Impressionism and early 20th-century Cubism.
+While his early works were influenced by Romanticism—such as the murals in the Jas de Bouffan country house—and Realism, Cézanne arrived at a new pictorial language through intense examination of Impressionist forms of expression. He altered conventional approaches to perspective and broke established rules of academic art by emphasizing the underlying structure of objects in a composition and the formal qualities of art. Cézanne strived for a renewal of traditional design methods on the basis of the impressionistic colour space and colour modulation principles.
+Cézanne's often repetitive, exploratory brushstrokes are highly characteristic and recognizable. He used planes of colour and small brushstrokes that build up to form complex fields. The paintings convey Cézanne's intense study of his subjects.
+His paintings initially provoked incomprehension and ridicule in contemporary art criticism. Until the late 1890s, it was mainly fellow artists such as Camille Pissarro and the art dealer and gallery owner Ambroise Vollard who discovered Cézanne's work. These were some of his first buyers. In 1895, Vollard opened the first solo exhibition in his Paris gallery, which led to a broader examination of Cézanne's work. Both Henri Matisse and Pablo Picasso are said to have remarked that Cézanne "is the father of us all".
+Count Isaac de Camondo who had championed Cezanne's work purchased several items and contributed them as part of this collection to the Louvre.
+
+Source: <https://en.wikipedia.org/wiki/Paul_C%C3%A9zanne>. Text from Wikipedia, licensed CC BY-SA 4.0.

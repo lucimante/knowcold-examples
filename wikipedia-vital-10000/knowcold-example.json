@@ -1,0 +1,77 @@
+{
+  "name": "Wikipedia's 10,000 vital articles",
+  "description": "The introduction of each of about 10,000 articles that Wikipedia's editors list as vital: the 1,000 of the smaller example and about nine thousand more.",
+  "files": 10004,
+  "date": "2026-12-19",
+  "source": "https://en.wikipedia.org/wiki/Wikipedia:Vital_articles",
+  "list_pages": [
+    {
+      "page": "Wikipedia:Vital articles/Level 4/People",
+      "revision": 1392405050
+    },
+    {
+      "page": "Wikipedia:Vital articles/Level 4/History",
+      "revision": 1392022394
+    },
+    {
+      "page": "Wikipedia:Vital articles/Level 4/Geography",
+      "revision": 1391442209
+    },
+    {
+      "page": "Wikipedia:Vital articles/Level 4/Arts",
+      "revision": 1391442180
+    },
+    {
+      "page": "Wikipedia:Vital articles/Level 4/Everyday life",
+      "revision": 1390424452
+    },
+    {
+      "page": "Wikipedia:Vital articles/Level 4/Philosophy and religion",
+      "revision": 1392206411
+    },
+    {
+      "page": "Wikipedia:Vital articles/Level 4/Society and social sciences",
+      "revision": 1388854824
+    },
+    {
+      "page": "Wikipedia:Vital articles/Level 4/Biology and health sciences",
+      "revision": 1392405399
+    },
+    {
+      "page": "Wikipedia:Vital articles/Level 4/Physical sciences",
+      "revision": 1390067974
+    },
+    {
+      "page": "Wikipedia:Vital articles/Level 4/Mathematics",
+      "revision": 1391846847
+    },
+    {
+      "page": "Wikipedia:Vital articles/Level 4/Technology",
+      "revision": 1392358133
+    }
+  ],
+  "license": "CC BY-SA 4.0",
+  "index_exclude": [
+    "README.md"
+  ],
+  "suggested_searches": [
+    {
+      "search": "a dummy capsule that makes people feel better",
+      "target": "Placebo",
+      "passage": "A placebo ( pluh-SEE-boh) is a medicine or treatment intended to appear genuine to its recipient, but which has no pharmaceutical effect.",
+      "file": "Placebo.md"
+    },
+    {
+      "search": "giant upright rocks arranged in a field in the south of Britain",
+      "target": "Stonehenge",
+      "passage": "It consists of an outer ring of vertical sarsen standing stones",
+      "file": "Stonehenge.md"
+    },
+    {
+      "search": "a tall seaside spire that sweeps a beam over the waves at night",
+      "target": "Lighthouse",
+      "passage": "designed to emit light from a system of lamps and lenses and to serve as a beacon for navigational aid for maritime pilots at sea",
+      "file": "Lighthouse.md"
+    }
+  ]
+}

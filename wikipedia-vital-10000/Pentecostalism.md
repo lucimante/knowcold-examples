@@ -1,0 +1,18 @@
+---
+title: "Pentecostalism"
+origin: "https://en.wikipedia.org/wiki/Pentecostalism"
+author: "Wikipedia contributors"
+date: "2026-12-19"
+tags: ["wikipedia"]
+license: "CC BY-SA 4.0"
+attribution: "From the Wikipedia article \"Pentecostalism\", revision 1390535817, by its contributors (https://en.wikipedia.org/w/index.php?title=Pentecostalism&action=history), under CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/). Only the introduction is kept."
+---
+
+# Pentecostalism
+
+Pentecostalism, also known as classical Pentecostalism, is a movement within the evangelical wing of Protestant Christianity that emphasizes direct personal experience of God through baptism with the Holy Spirit. The term Pentecostal is derived from Pentecost, an event that commemorates the descent of the Holy Spirit upon the Apostles and other followers of Jesus Christ while they were in Jerusalem celebrating the Feast of Weeks, as described in the Acts of the Apostles (Acts 2:1–31).
+Like other forms of evangelical Protestantism, Pentecostalism adheres to the inerrancy of the Bible and the necessity of being born again: an individual repenting of their sin and "accepting Jesus Christ as their personal Lord and Savior". It is distinguished by belief in both the "baptism in the Holy Spirit" and baptism by water, that enables a Christian to "live a Spirit-filled and empowered life".
+Holiness Pentecostalism emerged in the early 20th century among a number of adherents of the Wesleyan-Holiness movement, who were energized by Christian revivalism and expectation of the Second Coming of Christ. In 1900, Charles Parham, an American evangelist and faith healer, began teaching that speaking in tongues was the Biblical evidence of Spirit baptism. Along with William J. Seymour, a Wesleyan-Holiness preacher, he taught that this was the third work of grace. The three-year-long Azusa Street Revival, founded and led by Seymour in Los Angeles, California, resulted in the growth of Pentecostalism throughout the world. Visitors carried the Pentecostal experience back to their home churches or felt called to the mission field. While virtually all Pentecostal denominations trace their origins to Azusa Street, the movement has three major categories. Early disputes centered on challenges to the doctrine of entire sanctification, and later on, the Holy Trinity. As a result, the Pentecostal movement is divided between Holiness Pentecostals who affirm three definite works of grace, and Finished Work Pentecostals who are partitioned into trinitarian and non-trinitarian branches, the latter giving rise to Oneness Pentecostalism.
+Comprising over 700 Christian denominations and many independent churches, Pentecostalism is highly decentralized. No central authority exists, but many denominations are affiliated with the Pentecostal World Fellowship. With over 279 million classical Pentecostals worldwide, the movement is growing in many parts of the world, especially the Global South and Third World countries. Since the 1960s, Pentecostalism has increasingly gained acceptance from other Christian traditions, and Pentecostal beliefs concerning the baptism of the Holy Spirit and spiritual gifts have been embraced by non-Pentecostal Christians in Protestant and Catholic churches through their adherence to the Charismatic movement. Together, worldwide Pentecostal and Charismatic Christianity numbers over 644 million adherents. Pentecostalism is believed to be the fastest-growing religious movement in the world.
+
+Source: <https://en.wikipedia.org/wiki/Pentecostalism>. Text from Wikipedia, licensed CC BY-SA 4.0.

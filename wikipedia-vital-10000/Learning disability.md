@@ -1,0 +1,18 @@
+---
+title: "Learning disability"
+origin: "https://en.wikipedia.org/wiki/Learning_disability"
+author: "Wikipedia contributors"
+date: "2026-12-19"
+tags: ["wikipedia"]
+license: "CC BY-SA 4.0"
+attribution: "From the Wikipedia article \"Learning disability\", revision 1390503583, by its contributors (https://en.wikipedia.org/w/index.php?title=Learning_disability&action=history), under CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/). Only the introduction is kept."
+---
+
+# Learning disability
+
+Learning disability, or learning disorder,  is a condition in the brain that causes difficulties comprehending or processing information and can be caused by several different factors. Given the "difficulty learning in a typical manner", this does not exclude the ability to learn in a different manner. Therefore, some people can be more accurately described as having a "learning difference", thus avoiding any misconception of being disabled with a possible lack of an ability to learn and possible negative stereotyping. In the United Kingdom, the term learning disability generally refers to an intellectual disability, while conditions such as dyslexia and dyspraxia are usually referred to as learning difficulties.
+While learning disability and learning disorder are often used interchangeably, they differ in many ways. Disorder refers to significant learning problems in an academic area. These problems, however, are not enough to warrant an official diagnosis. Learning disability, on the other hand, is an official clinical diagnosis, whereby the individual meets certain criteria, as determined by a professional (such as a psychologist, psychiatrist, speech-language pathologist, or paediatrician). The difference is in the degree, frequency, and intensity of reported symptoms and problems, and thus the two should not be confused. When the term learning disorder is used, it describes a group of disorders characterized by inadequate development of specific academic, language, and speech skills. Types of learning disorders include reading (dyslexia), arithmetic (dyscalculia) and writing (dysgraphia).
+The unknown factor is the disorder that affects the brain's ability to receive and process information. This disorder can make it problematic for a person to learn as quickly or in the same way as someone who is not affected by a learning disability. People with a learning disability have trouble performing specific types of skills or completing tasks if left to figure things out by themselves or if taught in conventional ways.
+Individuals with learning disabilities can face unique challenges that are often pervasive throughout the lifespan. Depending on the type and severity of the disability, interventions, and current technologies may be used to help the individual learn strategies that will foster future success. Some interventions can be quite simple, while others are intricate and complex. Current technologies may require student training to be effective classroom supports. Teachers, parents, and schools can create plans together that tailor intervention and accommodations to aid the individuals in successfully becoming independent learners. A multi-disciplinary team frequently helps to design the intervention and to coordinate the execution of the intervention with teachers and parents. This team frequently includes school psychologists, special educators, speech therapists (pathologists), occupational therapists, psychologists, ESL teachers, literacy coaches, and/or reading specialists.
+
+Source: <https://en.wikipedia.org/wiki/Learning_disability>. Text from Wikipedia, licensed CC BY-SA 4.0.

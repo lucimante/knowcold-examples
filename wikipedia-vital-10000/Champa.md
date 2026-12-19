@@ -1,0 +1,20 @@
+---
+title: "Champa"
+origin: "https://en.wikipedia.org/wiki/Champa"
+author: "Wikipedia contributors"
+date: "2026-12-19"
+tags: ["wikipedia"]
+license: "CC BY-SA 4.0"
+attribution: "From the Wikipedia article \"Champa\", revision 1388140234, by its contributors (https://en.wikipedia.org/w/index.php?title=Champa&action=history), under CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/). Only the introduction is kept."
+---
+
+# Champa
+
+Champa was a collection of independent Cham polities that extended across the coast of what is present-day central and southern Vietnam from approximately 2nd century CE until 1832. According to the earliest historical references found in the ancient sources, the first Cham polities were established around the 2nd to 3rd centuries CE, in the wake of Khu Liên's rebellion against the rule of the Eastern Han dynasty, and lasted until when the final remaining principality of Champa was annexed by emperor Minh Mạng of the Nguyễn dynasty as a part of the expansionist Nam tiến policy.
+Early Champa evolved from the seafaring Austronesian Chamic Sa Huỳnh culture off the coast of modern-day Vietnam. It was preceded in the region by a kingdom called Lâm Ấp (Vietnamese), or Linyi (林邑, Middle Chinese (ZS): *liɪm ʔˠiɪp̚), that was in existence since 192 CE; although the historical relationship between Linyi and Champa is not clear. Scholarly consensus has shifted several times as to what degree Champa functioned as a unified polity. Originally being viewed as a unified kingdom throughout most of its history, later authors suggested that Champa was better considered to be a federation of independent states. A number of modern scholars have suggested that Champa did form a unified kingdom in some periods but was disunited in others.
+Hinduism, adopted through conflicts and conquest of territory from neighboring Funan in the 4th century CE, shaped the art and culture of the Cham Kingdom for centuries, as exemplified by the many Cham Hindu statues and red brick temples that dotted the landscape in Cham lands. In Champa, historians have also found the Đông Yên Châu inscription, the oldest known native Southeast Asian literature written in a native Southeast Asian language dating to around c. 350 CE, predating first Khmer, Mon, Malay texts by centuries.
+Champa reached its apogee in the 9th and 10th centuries CE. The peoples of Champa maintained a system of lucrative trade networks across the region, connecting the Indian Ocean and Eastern Asia, until the 17th century. Thereafter, it began a gradual decline under pressure from Đại Việt, the Vietnamese polity centered in the region of modern Hanoi. In 1832, the Vietnamese emperor Minh Mạng annexed the remaining Cham territories. Mỹ Sơn, a former religious center, and Hội An, one of Champa's main port cities, are now World Heritage Sites.
+Although the kingdom had a multi-ethnic population, the majority consisted of Austronesian Chamic-speaking peoples; Chamic languages are a subfamily of Malayo-Polynesian closely related to the Malayic and Bali–Sasak languages that is spoken throughout maritime Southeast Asia. The people who used to inhabit the region are the present-day Chamic-speaking Cham, Rade and Jarai peoples in South and Central Vietnam and Cambodia; the Acehnese from Northern Sumatra, Indonesia, along with elements of Austroasiatic Bahnaric and Katuic-speaking peoples in Central Vietnam.
+Today, many Cham people adhere to Islam, a conversion which began in the 10th century, with the ruling dynasty having fully adopted the faith by the 17th century; they are called the Bani (Ni tục, from Arabic: Bani). There are, however, the Bacam (Bacham, Chiêm tục) who still retain and preserve some syncretic Hindu rituals. The Bacam are one of the few surviving non-Indic indigenous Hindu peoples in the world, with a culture dating back thousands of years. The other being the Balinese Hindus and Tengger Hindus in Indonesia.
+
+Source: <https://en.wikipedia.org/wiki/Champa>. Text from Wikipedia, licensed CC BY-SA 4.0.

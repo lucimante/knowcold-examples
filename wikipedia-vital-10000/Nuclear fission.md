@@ -1,0 +1,20 @@
+---
+title: "Nuclear fission"
+origin: "https://en.wikipedia.org/wiki/Nuclear_fission"
+author: "Wikipedia contributors"
+date: "2026-12-19"
+tags: ["wikipedia"]
+license: "CC BY-SA 4.0"
+attribution: "From the Wikipedia article \"Nuclear fission\", revision 1391136415, by its contributors (https://en.wikipedia.org/w/index.php?title=Nuclear_fission&action=history), under CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/). Only the introduction is kept."
+---
+
+# Nuclear fission
+
+Nuclear fission is a reaction in which the nucleus of an atom splits into two or more smaller nuclei. The fission process often produces neutrons and gamma rays, and releases a very large amount of energy even by the energetic standards of radioactive decay. The free energy released by the fission of one uranium-235 atom is about 100 million times the energy released by burning one carbon atom in air to produce CO2.
+Nuclear fission was discovered by chemists Otto Hahn and Fritz Strassmann and physicists Lise Meitner and Otto Robert Frisch. Hahn and Strassmann proved that a fission reaction had taken place on 19 December 1938, and Meitner and her nephew Frisch explained it theoretically in January 1939. Frisch named the process "fission" by analogy with biological fission of living cells. In their second publication on nuclear fission in February 1939, Hahn and Strassmann predicted the existence and liberation of additional neutrons during the fission process, opening up the possibility of a nuclear chain reaction by assembling a critical mass of fissile material.
+For heavy nuclides, it is an exothermic reaction which releases large amounts of energy both as electromagnetic radiation and as kinetic energy of the fragments (heating the bulk material where fission takes place). Like nuclear fusion, for fission to produce energy, the total binding energy of the resulting elements must be greater than that of the starting element. The fission barrier must also be overcome. Fissionable nuclides primarily split in interactions with fast neutrons, while fissile nuclides easily split in interactions with "slow" i.e. thermal neutrons, usually originating from moderation of fast neutrons.  The ability of three isotopes (U-233, U-235, and Pu-239) to sustain a nuclear chain reaction allows nuclear power plants to operate in a delayed critical state for a controllable energy release, and also for nuclear weapons to operate at a prompt supercritical state for an uncontrolled energy release occurring in about a microsecond.
+Fission is a form of nuclear transmutation because the resulting fragments (or daughter atoms) are not the same element as the original parent atom. The two (or more) nuclei produced are most often of comparable but slightly different sizes, typically with a mass ratio of products of about 3 to 2, for common fissile isotopes. Most fissions are binary fissions (producing two charged fragments), but occasionally (2 to 4 times per 1000 events), three positively charged fragments are produced, in a ternary fission. The smallest of these fragments in ternary processes ranges in size from a proton to an argon nucleus.
+The unpredictable composition of the products (which vary in a broad probabilistic and somewhat chaotic manner) distinguishes fission from purely quantum tunneling processes such as proton emission, alpha decay, and cluster decay, which give the same products each time.
+Spontaneous fission, discovered in 1940 by Georgy Flyorov, Konstantin Petrzhak, and Igor Kurchatov, is fission not induced by an exogenous neutron, but rather a spontaneous radioactive decay occurring because the nucleus is already unstable from an overabundance of neutrons, and occurs in very high-mass-number isotopes.  In contrast to nuclear fusion, which powers stars and has created all the elements of the universe, (see iron peak) one can consider nuclear fission as negligible for the evolution of the universe. Nonetheless, natural nuclear fission reactors have formed under very rare conditions.
+
+Source: <https://en.wikipedia.org/wiki/Nuclear_fission>. Text from Wikipedia, licensed CC BY-SA 4.0.

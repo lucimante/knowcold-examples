@@ -1,0 +1,19 @@
+---
+title: "James Clerk Maxwell"
+origin: "https://en.wikipedia.org/wiki/James_Clerk_Maxwell"
+author: "Wikipedia contributors"
+date: "2026-12-19"
+tags: ["wikipedia"]
+license: "CC BY-SA 4.0"
+attribution: "From the Wikipedia article \"James Clerk Maxwell\", revision 1389151030, by its contributors (https://en.wikipedia.org/w/index.php?title=James_Clerk_Maxwell&action=history), under CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/). Only the introduction is kept."
+---
+
+# James Clerk Maxwell
+
+James Clerk Maxwell  (13 June 1831 – 5 November 1879) was a Scottish physicist and mathematician who was responsible for the classical theory of electromagnetic radiation, which was the first theory to describe electricity, magnetism and light as different manifestations of the same phenomenon. Maxwell's equations for electromagnetism achieved the second great unification in physics, where the first one had been realised by Isaac Newton. Maxwell was also key in the creation of statistical mechanics.
+Maxwell graduated from Trinity College, Cambridge, in 1854, where he earned distinction in mathematics and the Smith's Prize. He remained at Cambridge briefly, publishing early mathematical work and investigations into optics, particularly the principles of colour combination and colour-blindness. He later held the Chair of Natural Philosophy at Marischal College in Aberdeen, where he studied the rings of Saturn and correctly proposed that they were composed of numerous small particles, work that earned him the Adams Prize in 1859. During this time he married Katherine Mary Dewar, who assisted him in his laboratory work. From 1860 to 1865, he served as the Professor of Natural Philosophy at King's College London, where he developed his theory of electromagnetic fields. His publication of "A Dynamical Theory of the Electromagnetic Field" in 1865 demonstrated that electric and magnetic fields travel through space as waves moving at the speed of light, proposing that light is an undulation in the same medium that is the cause of electric and magnetic phenomena. His unification of light and electrical phenomena led to his prediction of the existence of radio waves.
+Maxwell was the first to derive the Maxwell–Boltzmann distribution, a statistical means of describing aspects of the kinetic theory of gases, which he worked on sporadically throughout his career. He presented the first durable colour photograph in 1861, and showed that any colour can be produced with a mixture of any three primary colours, those being red, green, and blue, the basis for colour television. He worked on analysing the rigidity of rod-and-joint frameworks (trusses) like those in many bridges. He devised modern dimensional analysis and helped to establish the CGS system of measurement. He was the first to recognize chaos, and the first to emphasize the butterfly effect. His 1863 paper On Governors serves as an important foundation for control theory and cybernetics, and was also the earliest mathematical analysis on control systems. In 1867, he proposed the thought experiment known as Maxwell's demon, which challenges how information affects entropy in thermodynamics. In his seminal 1867 paper On the Dynamical Theory of Gases he introduced the Maxwell model for describing the behavior of a viscoelastic material and originated the Maxwell-Cattaneo equation for describing the transport of heat in a medium.
+In 1871, Maxwell returned to Cambridge as the first Cavendish Professor of Physics, overseeing the construction of the Cavendish Laboratory. As a result of his work he is regarded as a founder of the modern field of electrical engineering.
+His discoveries helped usher in the era of modern physics, laying the foundations for such fields as relativity (he was the one to introduce the term into physics) and quantum mechanics.
+
+Source: <https://en.wikipedia.org/wiki/James_Clerk_Maxwell>. Text from Wikipedia, licensed CC BY-SA 4.0.

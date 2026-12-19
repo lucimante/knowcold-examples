@@ -1,0 +1,18 @@
+---
+title: "Nut (hardware)"
+origin: "https://en.wikipedia.org/wiki/Nut_(hardware)"
+author: "Wikipedia contributors"
+date: "2026-12-19"
+tags: ["wikipedia"]
+license: "CC BY-SA 4.0"
+attribution: "From the Wikipedia article \"Nut (hardware)\", revision 1382676661, by its contributors (https://en.wikipedia.org/w/index.php?title=Nut_%28hardware%29&action=history), under CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/). Only the introduction is kept."
+---
+
+# Nut (hardware)
+
+A nut is a type of fastener with a threaded hole. Nuts are almost always used in conjunction with a mating bolt to fasten multiple parts together. The two partners are kept together by a combination of their threads' friction with slight elastic deformation, a slight stretching of the bolt, and compression of the parts to be held together.
+In applications where vibration or rotation may work a nut loose, various locking mechanisms may be employed: lock washers, jam nuts, eccentric double nuts, specialist adhesive thread-locking fluid such as Loctite, safety pins (split pins) or lockwire in conjunction with castellated nuts, nylon inserts (nyloc nut), or slightly oval-shaped threads.
+Square nuts, as well as bolt heads, were the first shape made and used to be the most common largely because they were much easier to manufacture, especially by hand. While rare today due to the reasons stated below for the preference of hexagonal nuts, they are occasionally used in some situations when a maximum amount of torque and grip is needed for a given size: the greater length of each side allows a spanner to be applied with a larger surface area and more leverage at the nut.
+The most common shape today is hexagonal, for similar reasons as the bolt head: six sides give a good granularity of angles for a tool to approach from (good in tight spots), but more (and smaller) corners would be vulnerable to being rounded off. It takes only one sixth of a rotation to obtain the next side of the hexagon and grip is optimal. However, polygons with more than six sides do not give the requisite grip and polygons with fewer than six sides require greater space to manoeuvre a spanner between engagements, or the use of a ratchet. Other specialized shapes exist for certain needs, such as wingnuts for finger adjustment and captive nuts (e.g. cage nuts) for inaccessible areas.
+
+Source: <https://en.wikipedia.org/wiki/Nut_(hardware)>. Text from Wikipedia, licensed CC BY-SA 4.0.

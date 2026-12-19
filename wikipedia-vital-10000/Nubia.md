@@ -1,0 +1,19 @@
+---
+title: "Nubia"
+origin: "https://en.wikipedia.org/wiki/Nubia"
+author: "Wikipedia contributors"
+date: "2026-12-19"
+tags: ["wikipedia"]
+license: "CC BY-SA 4.0"
+attribution: "From the Wikipedia article \"Nubia\", revision 1391445555, by its contributors (https://en.wikipedia.org/w/index.php?title=Nubia&action=history), under CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/). Only the introduction is kept."
+---
+
+# Nubia
+
+Nubia ( NEW-bee-uh; Nobiin: Nⲟ̅ⲩ̅ⲡⲁ; Arabic: النُوبَة, romanized: an-Nūba) is a region along the Nile river encompassing the area between the confluence of the Blue Nile and White Nile (near Khartoum in central Sudan) and the First Cataract (south of Aswan in southern Egypt). It was the seat of one of the earliest civilizations of ancient Africa, the Kerma culture, which lasted from around 2500 BC until its conquest by the New Kingdom of Egypt under Pharaoh Thutmose I around 1500 BC. Egyptian heirs subsequently ruled much of Nubia for the next four centuries.
+Nubia was home to several empires, most prominently the Kingdom of Kush. This kingdom conquered Egypt in the eighth century BC under Piye, ruling as its 25th Dynasty. From the 3rd century BC to the 3rd century AD, northern Nubia was invaded and annexed by Egypt, then under the rule of the Greeks and later the Romans; this territory was known in the Greco-Roman world as the Dodekaschoinos.
+The collapse of Kush in the 4th century AD was preceded by an invasion from the Kingdom of Aksum and followed by the rise of three Christian kingdoms: Nobatia, Makuria, and Alodia. Makuria and Alodia endured for roughly a millennium. Their eventual decline precipitated both the partition of Nubia in the 16th century—into a northern half conquered by the Ottoman Empire and a southern half by the Sennar sultanate—and a rapid process of Islamization and partial Arabization of the Nubian people. Nubia was later reunited under the Khedivate of Egypt in the 19th century. Today, the region is divided between Egypt and Sudan.
+Ancient Nubians pioneered early antibiotics  and established a system of geometrics which served as the basis for initial sunclocks. Nubians also exercised a trigonometric methodology comparable to their Egyptian counterparts.
+The interdisciplinary study of ancient Nubia, combining archaeology, history, and philology, is known as Nubiology.
+
+Source: <https://en.wikipedia.org/wiki/Nubia>. Text from Wikipedia, licensed CC BY-SA 4.0.

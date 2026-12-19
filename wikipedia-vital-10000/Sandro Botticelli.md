@@ -1,0 +1,17 @@
+---
+title: "Sandro Botticelli"
+origin: "https://en.wikipedia.org/wiki/Sandro_Botticelli"
+author: "Wikipedia contributors"
+date: "2026-12-19"
+tags: ["wikipedia"]
+license: "CC BY-SA 4.0"
+attribution: "From the Wikipedia article \"Sandro Botticelli\", revision 1390837659, by its contributors (https://en.wikipedia.org/w/index.php?title=Sandro_Botticelli&action=history), under CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/). Only the introduction is kept."
+---
+
+# Sandro Botticelli
+
+Alessandro di Mariano di Vanni Filipepi (c. 1445 – May 17, 1510), better known as Sandro Botticelli ( BOT-ih-CHEL-ee; Italian: [ˈsandro bottiˈtʃɛlli]) or simply Botticelli, was an Italian painter of the Early Renaissance. Botticelli's posthumous reputation suffered until the late 19th century, when he was rediscovered by the Pre-Raphaelites who stimulated a reappraisal of his work. Since then, his paintings have been seen to represent the linear grace of late Italian Gothic and some Early Renaissance painting, even though they date from the latter half of the Italian Renaissance period.
+In addition to the mythological subjects for which he is best known today, Botticelli painted a wide range of religious subjects (including dozens of renditions of the Madonna and Child, many in the round tondo shape) and also some portraits. His best-known works are The Birth of Venus and Primavera, both in the Uffizi in Florence, which holds many of Botticelli's works. Botticelli lived all his life in the same neighbourhood of Florence; his only significant times elsewhere were the months he spent painting in Pisa in 1474 and the Sistine Chapel in Rome in 1481–82. Botticelli received patronage from members of the Medici family, including Lorenzo de' Medici and his circle.
+Only one of Botticelli's paintings, the Mystic Nativity (National Gallery, London) is inscribed with a date (1501), but others can be dated with varying degrees of certainty on the basis of archival records, so the development of his style can be traced with some confidence. He was an independent master for all the 1470s, which saw his reputation soar. The 1480s were his most successful decade, the one in which his large mythological paintings were completed along with many of his most famous Madonnas. By the 1490s, his style became more personal and to some extent mannered. His last works show him moving in a direction opposite to that of Leonardo da Vinci (seven years his junior) and the new generation of painters creating the High Renaissance style, and instead returning to a style that many have described as more Gothic or "archaic".
+
+Source: <https://en.wikipedia.org/wiki/Sandro_Botticelli>. Text from Wikipedia, licensed CC BY-SA 4.0.

@@ -1,0 +1,18 @@
+---
+title: "Bangladesh Liberation War"
+origin: "https://en.wikipedia.org/wiki/Bangladesh_Liberation_War"
+author: "Wikipedia contributors"
+date: "2026-12-19"
+tags: ["wikipedia"]
+license: "CC BY-SA 4.0"
+attribution: "From the Wikipedia article \"Bangladesh Liberation War\", revision 1391162534, by its contributors (https://en.wikipedia.org/w/index.php?title=Bangladesh_Liberation_War&action=history), under CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/). Only the introduction is kept."
+---
+
+# Bangladesh Liberation War
+
+The Bangladesh Liberation War (Bengali: মুক্তিযুদ্ধ, pronounced [mukt̪iɟud̪d̪ʱo]), also known as the Bangladesh War of Independence, was an armed conflict sparked by the rise of the Bengali nationalist and self-determination movement in East Pakistan, which resulted in the independence of Bangladesh with the help of India. The war began when the Pakistani military junta based in West Pakistan—under the orders of Yahya Khan—launched Operation Searchlight against East Pakistanis on the night of 25 March 1971, initiating the Bangladesh genocide.
+In response to the violence, members of the Mukti Bahini—a guerrilla resistance movement formed by Bengali military, paramilitary and civilians—launched a mass guerrilla war against the Pakistani military, liberating numerous towns and cities in the war's initial months. At first, the Pakistan Army regained momentum during the monsoon, but Bengali guerrillas counterattacked by carrying out widespread sabotage, including through Operation Jackpot against the Pakistan Navy, while the nascent Bangladesh Air Force flew sorties against Pakistani military bases. India joined the war on 3 December 1971 in support of the Mukti Bahini, after Pakistan launched preemptive air strikes on northern India and massive flight of some 10 million East Pakistani Bengals to the Indian state of West Bengal, following waves of emigration since Partition in 1947. The subsequent Indo-Pakistani War involved fighting on two fronts; with air supremacy achieved in the eastern theater and the rapid advance of the Allied Forces of Mukti Bahini and the Indian military, Pakistan surrendered in Dhaka on 16 December 1971, in what remains to date the largest surrender of armed personnel since the Second World War.
+Rural and urban areas across East Pakistan saw extensive military operations and air strikes to suppress the tide of civil disobedience that formed after the 1970 election stalemate. The Pakistan Army, backed by Islamists, created radical religious militias—the Razakars, Al-Badr and Al-Shams—to assist it during raids on the local populace. Members of the Pakistani military and supporting militias engaged in mass murder, deportation and genocidal rape, pursuing a systematic campaign of annihilation against nationalist Bengali civilians, students, intelligentsia, religious minorities and armed personnel. The capital, Dhaka, was the scene of numerous massacres, including the Dhaka University massacre. Sectarian violence also broke out between Bengalis and Urdu-speaking Biharis. An estimated 10 million Bengali refugees fled to neighboring India, while 30 million were internally displaced.
+The war changed the geopolitical landscape of South Asia, with the emergence of Bangladesh as the world's seventh-most populous country. Due to complex regional alliances, the war was a major episode in Cold War tensions involving the United States, the Soviet Union and China. The majority of member states in the United Nations recognized Bangladesh as a sovereign nation in 1972.
+
+Source: <https://en.wikipedia.org/wiki/Bangladesh_Liberation_War>. Text from Wikipedia, licensed CC BY-SA 4.0.

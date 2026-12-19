@@ -1,0 +1,18 @@
+---
+title: "Seville"
+origin: "https://en.wikipedia.org/wiki/Seville"
+author: "Wikipedia contributors"
+date: "2026-12-19"
+tags: ["wikipedia"]
+license: "CC BY-SA 4.0"
+attribution: "From the Wikipedia article \"Seville\", revision 1392352264, by its contributors (https://en.wikipedia.org/w/index.php?title=Seville&action=history), under CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/). Only the introduction is kept."
+---
+
+# Seville
+
+Seville ( sə-VIL; Spanish: Sevilla, pronounced [seˈβiʎa]  locally [seˈβiʝa]) is the capital and largest city of the autonomous community of Andalusia and the province of Seville in Spain. It is situated on the lower reaches of the River Guadalquivir, in the southwest of the Iberian Peninsula.
+Seville has a population of 700,002 as of 2026, making it the largest municipality in Andalusia and the 5th-largest in Spain. It is also the centre of and a metropolitan area of about 1.5 million. Its old town, with an area of 4 square kilometres (2 sq mi), contains a UNESCO World Heritage Site comprising three buildings: the Alcázar palace complex, the Cathedral and the General Archive of the Indies. The Port of Seville, located about 80 kilometres (50 miles) from the Atlantic Ocean, is the only river harbour in Spain. The city experiences hot temperatures in the summer, with daily maximums routinely above 35 °C (95 °F) in July and August.
+Seville was founded as the Roman city of Hispalis. Known as Ishbiliyah after the Islamic conquest in 711, Seville became the centre of the independent Taifa of Seville following the collapse of the Caliphate of Córdoba in the early 11th century; later it was ruled by Almoravids and Almohads until being incorporated into the Crown of Castile in 1248. Owing to its role as the gateway of the Spanish Empire's trans-atlantic trade, managed from the Casa de Contratación, Seville became one of the largest cities in Western Europe in the 16th century. Following a deterioration in drought conditions in the Guadalquivir, the American trade gradually moved away from the city of Seville, in favour initially of downstream-dependent berths and eventually of the Bay of Cádiz – to which were eventually transferred control of both the fleets of the Indies (1680) and the Casa de Contratación (1717).
+The 20th century in Seville saw the tribulations of the Spanish Civil War, decisive cultural milestones such as the Ibero-American Exposition of 1929 and Expo '92, and the city's election as the capital of the Autonomous Community of Andalusia.
+
+Source: <https://en.wikipedia.org/wiki/Seville>. Text from Wikipedia, licensed CC BY-SA 4.0.

@@ -1,0 +1,17 @@
+---
+title: "Mohenjo-daro"
+origin: "https://en.wikipedia.org/wiki/Mohenjo-daro"
+author: "Wikipedia contributors"
+date: "2026-12-19"
+tags: ["wikipedia"]
+license: "CC BY-SA 4.0"
+attribution: "From the Wikipedia article \"Mohenjo-daro\", revision 1391589799, by its contributors (https://en.wikipedia.org/w/index.php?title=Mohenjo-daro&action=history), under CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/). Only the introduction is kept."
+---
+
+# Mohenjo-daro
+
+Mohenjo-daro (; Sindhi: موهن جو دڙو, lit. 'Mound of the Dead Men'; Urdu: موہن جو دڑو [moːɦən dʒoː d̪əɽoː]) is an archaeological site in the Larkana District of Sindh, Pakistan. Built c. 2500 BCE, it was one of the largest settlements of the ancient Indus Valley Civilisation, and one of the world's earliest major cities, contemporaneous with the civilisations of ancient Egypt, Mesopotamia, Minoa, and Norte Chico.
+With an estimated population of at least 40,000 people, Mohenjo-daro prospered for several centuries, but by c. 1700 BCE had been abandoned, along with other large cities of the Indus Valley Civilisation.
+The site was rediscovered in the 1920s. Significant excavation has since been conducted at the site of the city, which was designated a UNESCO World Heritage Site in 1980, the first site in South Asia to be so designated. The site is currently threatened by erosion and improper restoration.
+
+Source: <https://en.wikipedia.org/wiki/Mohenjo-daro>. Text from Wikipedia, licensed CC BY-SA 4.0.

@@ -1,0 +1,18 @@
+---
+title: "Khalid ibn al-Walid"
+origin: "https://en.wikipedia.org/wiki/Khalid_ibn_al-Walid"
+author: "Wikipedia contributors"
+date: "2026-12-19"
+tags: ["wikipedia"]
+license: "CC BY-SA 4.0"
+attribution: "From the Wikipedia article \"Khalid ibn al-Walid\", revision 1388162596, by its contributors (https://en.wikipedia.org/w/index.php?title=Khalid_ibn_al-Walid&action=history), under CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/). Only the introduction is kept."
+---
+
+# Khalid ibn al-Walid
+
+Khalid ibn al-Walid ibn al-Mughira al-Makhzumi (died 642) was an Arab Muslim commander in the service of the Islamic prophet Muhammad and the Rashidun caliphs Abu Bakr (r. 632–634) and Umar (r. 634–644). He played the leading command role in the Ridda wars against rebel tribes in Arabia in 632–633, the initial campaigns in Sasanian Iraq in 633–634 and the conquest of Byzantine Syria in 634–638.
+A horseman of the Quraysh tribe's aristocratic Makhzum clan, which ardently opposed Muhammad, Khalid played the instrumental role in defeating the Muslims at the Battle of Uhud in 625. Following his conversion to Islam in 627 or 629, he was made a commander by Muhammad, who bestowed on him the title Sayf Allah ('the Sword of God'). Khalid coordinated the safe withdrawal of Muslim troops during the abortive expedition to Mu'ta against the Arab allies of the Byzantines in 629 and led the Bedouin contingents of the Muslim army during the capture of Mecca and the Battle of Hunayn in c. 630. After Muhammad's death, Khalid was appointed to suppress or subjugate Arab tribes in Najd and the Yamama (both regions in central Arabia) opposed to the nascent Muslim state, defeating the rebel leaders Tulayha at the Battle of Buzakha in 632 and Musaylima at the Battle of Aqraba in 633.
+Khalid subsequently moved against the largely Christian Arab tribes and the Sasanian Persian garrisons of the Euphrates valley in Iraq. He was reassigned by Abu Bakr to command the Muslim armies in Syria and he led his men there on an unconventional march across a long, waterless stretch of the Syrian Desert, boosting his reputation as a military strategist. As a result of decisive victories against the Byzantines at Ajnadayn (634), Fahl (634 or 635), Damascus (634–635) and Yarmouk (636), the Muslims under Khalid conquered most of Syria. He was afterward demoted from the high command by Umar. Khalid continued service as the key lieutenant of his successor Abu Ubayda ibn al-Jarrah in the sieges of Homs and Aleppo and the Battle of Qinnasrin, all in 637–638, which collectively precipitated the retreat from Syria of imperial Byzantine troops under Emperor Heraclius. Umar dismissed Khalid from his governorship of Qinnasrin afterward and he died in Medina or Homs in 642.
+Khalid is generally considered by historians to be one of the most seasoned and accomplished generals in Islamic history, and he is likewise commemorated throughout the Arab world. Islamic tradition credits him with decisive battlefield tactics and effective leadership during the early Muslim conquests. However, historical accounts offer differing perspectives on certain events, including his execution of Malik ibn Nuwayra during the Ridda Wars and his dismissal from command by Umar. Khalid's military fame disturbed some pious early Muslims, most notably Umar, who feared it could develop into a personality cult. In Sunni tradition, Khalid is generally honored as a heroic figure, whereas Shia tradition portrays him more critically.
+
+Source: <https://en.wikipedia.org/wiki/Khalid_ibn_al-Walid>. Text from Wikipedia, licensed CC BY-SA 4.0.

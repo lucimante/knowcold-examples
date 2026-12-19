@@ -1,0 +1,18 @@
+---
+title: "Rastafari"
+origin: "https://en.wikipedia.org/wiki/Rastafari"
+author: "Wikipedia contributors"
+date: "2026-12-19"
+tags: ["wikipedia"]
+license: "CC BY-SA 4.0"
+attribution: "From the Wikipedia article \"Rastafari\", revision 1392423314, by its contributors (https://en.wikipedia.org/w/index.php?title=Rastafari&action=history), under CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/). Only the introduction is kept."
+---
+
+# Rastafari
+
+Rastafari is an Abrahamic religion that developed in Jamaica during the 1930s. It is classified as both a new religious movement and a social movement by scholars of religion. There is no central authority in control of the movement and much diversity exists among practitioners, who are known as Rastafari, Rastafarians, or Rastas.
+Rastafari beliefs are based on an interpretation of the Christian Bible. Central to the religion is a monotheistic belief in a single God, referred to as Jah, who partially resides within each individual. Rastas accord key importance to Haile Selassie, Emperor of Ethiopia between 1930 and 1974. Many see him as the Second Coming of Jesus and Jah incarnate; others deem him a human prophet. Rastafari is Afrocentric and focuses attention on the African diaspora, which it believes is oppressed within "Babylon", meaning Western capitalist society. Many Rastas call for this diaspora's resettlement in Africa, a continent they consider "Zion", the Promised Land. Rastas refer to their practices as "livity", which includes adhering to Ital dietary requirements, wearing their hair in dreadlocks, and following patriarchal gender roles. Communal meetings are known as "groundations", and are typified by music, chanting, discussions, and the smoking of cannabis, the latter regarded as a sacrament with beneficial properties.
+Rastafari originated among impoverished and socially disenfranchised Afro-Jamaican communities in 1930s Jamaica. A reaction against Jamaica's then-dominant British colonial culture, it was influenced by both Ethiopianism and the Back-to-Africa movement promoted by black nationalist figures such as Marcus Garvey. The religion developed after several Protestant Christian clergymen, most notably Leonard Howell, proclaimed that Haile Selassie's 1930 crowning as Emperor of Ethiopia fulfilled a biblical prophecy. By the 1950s, Rastafari's countercultural stance had brought the movement into conflict with wider Jamaican society, including violent clashes with law enforcement. Early Rastafari often espoused black supremacy as a form of opposition to white supremacy, but this has gradually become less common since the 1970s. In the 1960s and 1970s, it gained increased respectability within Jamaica and greater visibility abroad through the popularity of Rastafari-inspired reggae musicians, most notably Bob Marley. Enthusiasm for Rastafari declined in the 1980s following the deaths of Selassie and Marley, but the movement has survived and maintains a presence in many parts of the world.
+The Rastafari movement is decentralised and organised on a largely sectarian basis. There are several denominations, or "Mansions of Rastafari", the most prominent of which are the Nyabinghi, Bobo Ashanti, and the Twelve Tribes of Israel, each offering a different interpretation of Rastafari belief. There is an estimated 700,000 to 1 million Rastafari worldwide. The largest population is in Jamaica, although small communities can be found in most of the world's major population centres. Most Rastafari are of African descent, and some groups accept only black members, but non-black groups have also emerged.
+
+Source: <https://en.wikipedia.org/wiki/Rastafari>. Text from Wikipedia, licensed CC BY-SA 4.0.

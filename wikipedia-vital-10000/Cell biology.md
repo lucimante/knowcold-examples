@@ -1,0 +1,16 @@
+---
+title: "Cell biology"
+origin: "https://en.wikipedia.org/wiki/Cell_biology"
+author: "Wikipedia contributors"
+date: "2026-12-19"
+tags: ["wikipedia"]
+license: "CC BY-SA 4.0"
+attribution: "From the Wikipedia article \"Cell biology\", revision 1377571002, by its contributors (https://en.wikipedia.org/w/index.php?title=Cell_biology&action=history), under CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/). Only the introduction is kept."
+---
+
+# Cell biology
+
+Cell biology, cellular biology, or cytology, is the branch of biology that studies the structure, function, and behavior of the cells. All organisms are made of cells. A cell is the basic unit of life that is responsible for the living and functioning of an organism. Cell biology encompasses both prokaryotic and eukaryotic cells, with subtopics including the study of cell metabolism, cell communication, cell cycle, biochemistry, and cell composition.
+The study of cells is performed using microscopy techniques, cell culture, and cell fractionation. These are used for research into how cells function, which ultimately gives insight into larger organisms. Knowing the components of cells and how cells work is fundamental to all biological sciences and is essential for research in biomedical fields such as cancer, and other diseases. Research in cell biology is interconnected to other fields such as genetics, molecular genetics, molecular biology, medical microbiology, immunology, and cytochemistry.
+
+Source: <https://en.wikipedia.org/wiki/Cell_biology>. Text from Wikipedia, licensed CC BY-SA 4.0.

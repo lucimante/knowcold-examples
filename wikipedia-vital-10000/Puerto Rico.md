@@ -1,0 +1,18 @@
+---
+title: "Puerto Rico"
+origin: "https://en.wikipedia.org/wiki/Puerto_Rico"
+author: "Wikipedia contributors"
+date: "2026-12-19"
+tags: ["wikipedia"]
+license: "CC BY-SA 4.0"
+attribution: "From the Wikipedia article \"Puerto Rico\", revision 1392094287, by its contributors (https://en.wikipedia.org/w/index.php?title=Puerto_Rico&action=history), under CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/). Only the introduction is kept."
+---
+
+# Puerto Rico
+
+Puerto Rico (abbreviated PR), officially the Commonwealth of Puerto Rico, is a self-governing Caribbean archipelago organized as an unincorporated territory of the United States under the designation of commonwealth. It is located about 1,000 miles (1,600 km) southeast of Miami, Florida, between the Dominican Republic in the Greater Antilles and the U.S. Virgin Islands in the Lesser Antilles. In addition to the eponymous main island, it also includes numerous smaller islands, including Vieques, Culebra, and Mona. Puerto Rico is home to approximately 3.2 million people and is divided into 78 municipalities, of which the most populous is the capital San Juan, followed by those within the San Juan metropolitan area. Spanish and English are the official languages of its government, but Spanish predominates because the archipelago is culturally part of Latin America.
+Puerto Rico was settled by a succession of Indigenous peoples beginning 2,000 to 4,000 years ago; these included the Ortoiroid, Saladoid, and Taíno. It was claimed by Spain following the arrival of Christopher Columbus in 1493 and subsequently colonized by Juan Ponce de León in 1508. Puerto Rico was contested by other European powers into the 18th century but remained a Spanish possession for the next 400 years. The decline of the Indigenous population, followed by an influx of Spanish settlers and African slaves (the former coming primarily from the Canary Islands and Andalusia) vastly changed the cultural and demographic landscape. Within the Spanish Empire, Puerto Rico played a strategically significant role. By the late 19th century, a distinct Puerto Rican identity began to emerge, centered on a fusion of European, African, and Indigenous elements. In 1898, following the Spanish–American War, Puerto Rico was acquired by the United States.
+Puerto Ricans have been U.S. citizens since 1917 and can move freely between the archipelago and the U.S. Residents of Puerto Rico are disenfranchised from federal elections and pay federal taxes and Puerto Rico income taxes; most are exempt from federal income tax on personal income earned in Puerto Rico. Puerto Rico sends a nonvoting representative to the U.S. Congress, called a resident commissioner, and participates in presidential primaries; as it is not a state, Puerto Rico does not have a vote in the U.S. Congress, which oversees it under the Puerto Rico Federal Relations Act of 1950. Congress approved a territorial constitution in 1952, allowing residents to elect a governor in addition to a senate and house of representatives. The political status of Puerto Rico is an ongoing debate.
+Beginning in the mid-20th century, the U.S. government, together with the Puerto Rico Industrial Development Company, launched a series of economic projects to develop Puerto Rico into an industrial high-income economy. It is classified by the International Monetary Fund as a developed jurisdiction. It ranks 47th on the Human Development Index. The major sectors of the economy are manufacturing, primarily pharmaceuticals, petrochemicals, and electronics, followed by services, namely tourism and hospitality.
+
+Source: <https://en.wikipedia.org/wiki/Puerto_Rico>. Text from Wikipedia, licensed CC BY-SA 4.0.

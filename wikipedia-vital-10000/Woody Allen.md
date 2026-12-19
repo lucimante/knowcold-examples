@@ -1,0 +1,19 @@
+---
+title: "Woody Allen"
+origin: "https://en.wikipedia.org/wiki/Woody_Allen"
+author: "Wikipedia contributors"
+date: "2026-12-19"
+tags: ["wikipedia"]
+license: "CC BY-SA 4.0"
+attribution: "From the Wikipedia article \"Woody Allen\", revision 1392155945, by its contributors (https://en.wikipedia.org/w/index.php?title=Woody_Allen&action=history), under CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/). Only the introduction is kept."
+---
+
+# Woody Allen
+
+Woody Allen (born Allan Stewart Konigsberg; November 30, 1935) is an American filmmaker, actor, writer, and comedian. In a career spanning more than seven decades, he has written for film, television, and theater. As a screenwriter, Allen holds the record of most wins (3) and nominations (16) for the Academy Award for Best Original Screenplay. In addition to his four Academy Awards, he has also received numerous other accolades, including ten BAFTA Awards, two Golden Globe Awards, a Grammy Award, and nominations for an Emmy Award and a Tony Award. He received an Honorary Golden Lion in 1995, the BAFTA Fellowship in 1997, an Honorary Palme d'Or in 2002, and the Golden Globe Cecil B. DeMille Award in 2014. Two of his films have been inducted into the National Film Registry by the Library of Congress.
+Allen began his career as part of a team of comedy writers for several Sid Caesar specials, and later wrote numerous humor pieces for The New Yorker as well as several Broadway plays, such as Don't Drink the Water (1966) and Play It Again, Sam (1969). He transitioned to working as a stand-up comedian in Greenwich Village, where he developed a monologue style and the persona of an insecure, intellectual, fretful nebbish. He released three comedy albums, earning a Grammy Award for Best Comedy Album nomination for Woody Allen (1964). Allen also published several books of short stories, such as Getting Even (1971), Without Feathers (1975) and Side Effects (1980).
+Allen then established himself as prominent director of the New Hollywood era of auteur filmmakers. After writing, directing, and starring in the slapstick comedies Take the Money and Run (1969), Bananas (1971), Sleeper (1973), and Love and Death (1975), he directed his seminal work, Annie Hall (1977), a romantic comedy-drama featuring Allen and his frequent collaborator Diane Keaton. The film received widespread acclaim and won four Academy Awards: Best Picture, Best Director and Best Original Screenplay for Allen, and Best Actress for Keaton. Allen has since directed many films set in New York City, including Manhattan (1979), Hannah and Her Sisters (1986), and Crimes and Misdemeanors (1989).
+Since the 1970s, Allen has made a film almost every year. They include Interiors (1978), Stardust Memories (1980), Zelig (1983), Broadway Danny Rose (1984), The Purple Rose of Cairo (1985), Radio Days (1987), Husbands and Wives (1992), Bullets Over Broadway (1994), Deconstructing Harry (1997), Match Point (2005), Vicky Cristina Barcelona (2008), Midnight in Paris (2011), and Blue Jasmine (2013). In 2014, he returned to Broadway, adapting his 1994 film into the musical Bullets Over Broadway. He created and wrote the Amazon Prime Video series Crisis in Six Scenes (2016), and released a memoir, Apropos of Nothing (2020), and a novel, What's With Baum? (2025).
+From 1980 to 1992, Allen had a professional and personal relationship with actress Mia Farrow. They collaborated on 13 films. The couple separated after Allen began a relationship in 1991 with Farrow's and Andre Previn's 21-year-old adopted daughter Soon-Yi Previn. In 1992, Farrow publicly accused Allen of sexually abusing their adopted daughter, Dylan. Allen denied the allegation and was never charged with a crime, but the accusation received substantial media attention. Allen married Previn in 1997 and they have adopted two children.
+
+Source: <https://en.wikipedia.org/wiki/Woody_Allen>. Text from Wikipedia, licensed CC BY-SA 4.0.

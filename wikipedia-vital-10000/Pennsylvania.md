@@ -1,0 +1,18 @@
+---
+title: "Pennsylvania"
+origin: "https://en.wikipedia.org/wiki/Pennsylvania"
+author: "Wikipedia contributors"
+date: "2026-12-19"
+tags: ["wikipedia"]
+license: "CC BY-SA 4.0"
+attribution: "From the Wikipedia article \"Pennsylvania\", revision 1392053041, by its contributors (https://en.wikipedia.org/w/index.php?title=Pennsylvania&action=history), under CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/). Only the introduction is kept."
+---
+
+# Pennsylvania
+
+Pennsylvania, officially the Commonwealth of Pennsylvania, is a state located in the Mid-Atlantic, Northeastern, Appalachian, and Great Lakes regions of the United States. The state borders Delaware to its southeast, Maryland to its south, forming the Mason–Dixon line, West Virginia to its southwest, Ohio to its west, the Canadian province of Ontario to its northwest via Lake Erie, New York to its north, and the Delaware River and New Jersey to its east. Pennsylvania is the fifth-most populous U.S. state, home to over 13 million residents as of the 2020 United States census, and the ninth-highest state by population density. It is the 33rd-largest state by land area. The largest metropolitan statistical area is the Philadelphia metropolitan area/Delaware Valley, centered on Philadelphia, the state's most populous city and sixth-most populous U.S. city, and an expanding biopharmaceutical, commercial, educational, entrepreneurial/venture capital, industrial, and transportational hub. Pennsylvania's second-largest metropolitan area, Greater Pittsburgh, is centered in and around Pittsburgh, also a biopharmaceutical hub and the Commonwealth's second-largest city. Geographically situated between the two larger metros lies Harrisburg, the capital city of Pennsylvania.
+Pennsylvania's geography is highly diverse. The Appalachian Mountains run through the center of the state, the Allegheny and Pocono mountains span much of Northeastern Pennsylvania, and approximately 59% of the state is forested. Although Pennsylvania technically has no oceanic shoreline, it has 140 miles (225 km) of waterfront along Lake Erie and along the tidal Delaware River, the latter of which reaches the Delaware Bay, a marginal bay of the Atlantic Ocean.
+Pennsylvania was founded in 1681 through a royal land grant to William Penn, the son of the commonwealth's namesake. Before that, between 1638 and 1655, a southeast portion of the state was part of New Sweden, a Swedish colony. Established as a haven for religious and political tolerance, the British colonial-era Province of Pennsylvania was known for its relatively peaceful relations with native tribes, innovative government system, and religious pluralism. Pennsylvania played a vital historical role in the American Revolution and the ultimately successful quest for independence from the British Empire, hosting the First and Second Continental Congress in Philadelphia, the latter of which formed the Continental Army commanded by George Washington in 1775, during the American Revolutionary War, unanimously adopted the Declaration of Independence the following year. On December 12, 1787, Pennsylvania was the second state to ratify the U.S. Constitution after Delaware.
+In the 21st century, Pennsylvania has garnered the nickname "Cellicon State" for the central role of Philadelphia and Pittsburgh in the development of technology and immunotherapies to treat different cancers. Artificial intelligence and STEM education are recognized to hold high-priority status for Pennsylvania's long-term mission and future.
+
+Source: <https://en.wikipedia.org/wiki/Pennsylvania>. Text from Wikipedia, licensed CC BY-SA 4.0.

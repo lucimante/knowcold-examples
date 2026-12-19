@@ -1,0 +1,23 @@
+---
+title: "Voting"
+origin: "https://en.wikipedia.org/wiki/Voting"
+author: "Wikipedia contributors"
+date: "2026-12-19"
+tags: ["wikipedia"]
+license: "CC BY-SA 4.0"
+attribution: "From the Wikipedia article \"Voting\", revision 1391618946, by its contributors (https://en.wikipedia.org/w/index.php?title=Voting&action=history), under CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/). Only the introduction is kept."
+---
+
+# Voting
+
+Voting is the process of making collective decisions by means of submitting and then adding up individual choices. The choice voted upon is often an election of a member or members to conduct political representation, but the object of a vote can be anything, for example what kind of food to buy or whether a defendant is innocent or guilty.  Voting can be formal, using ballots and specific rules, or informal using raised hands, shouts (such as when the voice vote is used), or movement to indicate preference.
+Recent work has clarified the definition of voting beyond the classic decision-making procedure description.  Research on herd animal voting behaviours show that voting can be emergent in groups as a signalling system mechanism to pressure minorities to abandon their preference in favor of cohesion with a prevailing option.  It has also been pointed out that the activity of voting closely resembles divination rituals and random chooser games such as drawing lots.  The purpose of these community decision rituals is to generate social psychological acceptance, and to harmonize the group definition about what has happened. Descriptions of voting that ignore the social psychological components, and assume an invented rather than evolved origin, fail to adequately account for how voting works in practice.
+Choosing one or more officials or representatives by casting an oral vote or a ballot, a document that formally expresses the preference or preferences of a voter (also known as a constituent) as to whom should be elected or whom the voter likes and thinks has best chance to be elected. Voting can also be used to decide on policy usually by a majority but sometimes a super-majority is required. In republics and representative democracies, a portion of the population votes to choose representative government members.
+Electoral systems, the procedure for converting votes cast into winners, vary depending on both the country and the political office. In many countries organizations work to reform the election system, usually to make it fairer and ensure that as many votes as possible are used to elect the winners.
+In organizations and non-government settings, voting may occur in different ways: formally via a paper vote to elect others for example within a workplace, to elect members of political associations, or to choose roles for others; or informally with a spoken agreement or a raised hand or other gesture. In larger organizations, like countries, voting is generally confined to periodic elections.
+All modern liberal democracies use voting by secret ballot to prevent individuals from becoming influenced by other people and to protect their political privacy. The objective of secret ballots is to try to achieve the most authentic outcome, without any risk of pressure, threat, or services linked to one's vote; this way, a person is able to express their actual preferences.
+Voting often takes place at a polling station but voting can also be done remotely by mail or using internet voting (such as in Estonia). Voting is voluntary in some countries, like the UK, but it may be required by law in others, such as Australia.
+Different voting machinery may be used such as lever voting machines, paper-based scanning systems, computerized tabulators and electronic voting machines, with an impact on the manner in which the ballot may be presented to the voter. Some forms of technology was adopted to produce quicker voting results, especially when the long ballot is used as in some U.S. jurisdictions. Internet voting is a possibility in the future. Studies of voters have found that they notice—and sometimes object to—the manner in which they vote and the technology that they have to use to cast their vote. The large "blanket' ballots of some instances of ranked voting and the lack of transparency in some uses of voting technology are noted. Alongside the voter having seen their preferred candidate elected or not, they color the voter's level of satisfaction with the electoral system as a whole.
+Recent developments combine voting with deliberative processes, resulting in Hybrid democratic innovations.
+
+Source: <https://en.wikipedia.org/wiki/Voting>. Text from Wikipedia, licensed CC BY-SA 4.0.

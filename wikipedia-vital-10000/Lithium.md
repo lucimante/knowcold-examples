@@ -1,0 +1,18 @@
+---
+title: "Lithium"
+origin: "https://en.wikipedia.org/wiki/Lithium"
+author: "Wikipedia contributors"
+date: "2026-12-19"
+tags: ["wikipedia"]
+license: "CC BY-SA 4.0"
+attribution: "From the Wikipedia article \"Lithium\", revision 1391270815, by its contributors (https://en.wikipedia.org/w/index.php?title=Lithium&action=history), under CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/). Only the introduction is kept."
+---
+
+# Lithium
+
+Lithium (from Ancient Greek: λίθος, líthos, 'stone') is a chemical element; it has symbol Li and atomic number 3. It is a soft, silvery-white alkali metal. Under standard conditions, it is the least dense metal and the least dense solid element due to its low atomic mass and large atomic radius. Like all alkali metals, lithium is highly reactive and flammable, and must be stored in vacuum, inert atmosphere, or inert liquid such as purified kerosene or mineral oil. It exhibits a metallic luster when pure, but quickly corrodes in air to a dull silvery gray, then black tarnish. It does not occur freely in nature, but occurs mainly as pegmatitic minerals, which were once the main source of lithium. Due to its solubility as an ion, it is present in ocean water and is commonly obtained from brines. Lithium metal is isolated electrolytically from a mixture of lithium chloride and potassium chloride.
+The nucleus of the lithium atom verges on instability, since the two stable lithium isotopes found in nature have among the lowest binding energies per nucleon of all stable nuclides. Because of its relative nuclear instability, lithium is less common in the Solar System than 28 of the first 34 chemical elements even though its nuclei are very light: it is an exception to the trend that heavier nuclei are less common. For related reasons, lithium has important uses in nuclear physics. The transmutation of lithium atoms to helium in 1932 was the first fully human-made nuclear reaction, and lithium deuteride serves as a fusion fuel in staged thermonuclear weapons.
+Lithium and its compounds have several industrial applications, including heat-resistant glass and ceramics, lithium grease lubricants, flux additives for iron, steel and aluminium production, lithium metal batteries, and lithium-ion batteries. Batteries alone consume more than three-quarters of lithium production.
+Lithium is present in biological systems in trace amounts. Lithium-based drugs are useful as a mood stabilizer and antidepressant in the treatment of mental illness such as bipolar disorder.
+
+Source: <https://en.wikipedia.org/wiki/Lithium>. Text from Wikipedia, licensed CC BY-SA 4.0.

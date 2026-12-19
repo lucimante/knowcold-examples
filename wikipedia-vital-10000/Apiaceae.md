@@ -1,0 +1,16 @@
+---
+title: "Apiaceae"
+origin: "https://en.wikipedia.org/wiki/Apiaceae"
+author: "Wikipedia contributors"
+date: "2026-12-19"
+tags: ["wikipedia"]
+license: "CC BY-SA 4.0"
+attribution: "From the Wikipedia article \"Apiaceae\", revision 1375509492, by its contributors (https://en.wikipedia.org/w/index.php?title=Apiaceae&action=history), under CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/). Only the introduction is kept."
+---
+
+# Apiaceae
+
+Apiaceae ( ), also called Umbelliferae, is a family of mostly aromatic flowering plants named after the type genus Apium, and commonly known as the celery, carrot, or parsley family, or as umbellifers. It is the 16th-largest family of flowering plants, with more than 3,800 species in about 446 genera, including such well-known, and economically important plants as ajwain, angelica, anise, asafoetida, caraway, carrot, celery, chervil, coriander, cumin, dill, fennel, lovage, cow parsley, parsley, parsnip and sea holly, as well as silphium, a plant whose exact identity is unclear and which may be extinct.
+The family Apiaceae also includes a significant number of phototoxic species, such as giant hogweed and parsnip, alongside a smaller number of deadly toxic paralytic species, such as poison hemlock, water hemlock, spotted cowbane, fool's parsley, and various species of water dropwort.
+
+Source: <https://en.wikipedia.org/wiki/Apiaceae>. Text from Wikipedia, licensed CC BY-SA 4.0.

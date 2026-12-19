@@ -1,0 +1,18 @@
+---
+title: "Franklin D. Roosevelt"
+origin: "https://en.wikipedia.org/wiki/Franklin_D._Roosevelt"
+author: "Wikipedia contributors"
+date: "2026-12-19"
+tags: ["wikipedia"]
+license: "CC BY-SA 4.0"
+attribution: "From the Wikipedia article \"Franklin D. Roosevelt\", revision 1392304234, by its contributors (https://en.wikipedia.org/w/index.php?title=Franklin_D._Roosevelt&action=history), under CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/). Only the introduction is kept."
+---
+
+# Franklin D. Roosevelt
+
+Franklin Delano Roosevelt (January 30, 1882 – April 12, 1945), also known as FDR, was the 32nd president of the United States, serving from 1933 until his death in 1945. He is the longest-serving US president and the only one to have served more than two terms. His first two terms centered on combating the Great Depression, while his third and fourth focused on US involvement in World War II.
+Born into the prominent Delano and Roosevelt families, Roosevelt graduated from Harvard University. He was elected to the New York State Senate in 1910, before becoming the assistant secretary of the Navy under President Woodrow Wilson in 1913. Roosevelt was the running mate of James M. Cox on the Democratic ticket in the 1920 presidential election, which Cox lost to Republican nominee Warren G. Harding. In 1921, an illness permanently paralyzed his legs. However, partly through the encouragement of his wife Eleanor, he was elected governor of New York in 1928. As governor, he promoted programs to combat the Great Depression.
+Roosevelt defeated President Herbert Hoover in a landslide victory in the 1932 presidential election. During his first 100 days as president, Roosevelt initiated the program to implement the New Deal, built the New Deal coalition, and realigned American politics into the Fifth Party System. He created programs to provide relief to the unemployed and farmers while seeking economic recovery with the National Recovery Administration and other programs. He was re-elected in 1936, in one of the largest landslide victories in American history. Major surviving programs and legislation implemented under Roosevelt include the Securities and Exchange Commission, the National Labor Relations Act, and Social Security. In 1940, he was reelected, as there were no presidential term limits until 1951.
+Following the Japanese attack on Pearl Harbor on December 7, 1941, Roosevelt obtained a declaration of war on Japan, and subsequently on Nazi Germany and Fascist Italy. Roosevelt supervised the mobilization of the American economy to support the war effort and implemented a Europe first strategy. He also initiated the development of the first atomic bomb and worked with the other Allied leaders to lay the groundwork for the United Nations. Roosevelt won reelection in 1944, but died in 1945. Since then, some of his actions have been criticized, such as his ordering of the internment of Japanese Americans. Nonetheless, historical rankings consistently place him among the three greatest American presidents.
+
+Source: <https://en.wikipedia.org/wiki/Franklin_D._Roosevelt>. Text from Wikipedia, licensed CC BY-SA 4.0.

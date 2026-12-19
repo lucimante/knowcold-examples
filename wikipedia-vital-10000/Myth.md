@@ -1,0 +1,16 @@
+---
+title: "Myth"
+origin: "https://en.wikipedia.org/wiki/Myth"
+author: "Wikipedia contributors"
+date: "2026-12-19"
+tags: ["wikipedia"]
+license: "CC BY-SA 4.0"
+attribution: "From the Wikipedia article \"Myth\", revision 1390985147, by its contributors (https://en.wikipedia.org/w/index.php?title=Myth&action=history), under CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/). Only the introduction is kept."
+---
+
+# Myth
+
+Myth is a genre of folklore consisting primarily of narratives that play a fundamental role in a society. For scholars, this is different from the ordinary sense of the term myth, meaning a belief that is not true, as the veracity of a piece of folklore is entirely irrelevant to determining whether it constitutes a myth.
+Myths are often endorsed by religious and secular authorities, and may be natural or supernatural in character. Many societies group their myths, legends, and history together, considering myths and legends to be factual accounts of their remote past. In particular, creation myths take place in a primordial age when the world had not achieved its later form. Origin myths explain how a society's customs, institutions, and taboos were established and sanctified. National myths are narratives about a nation's past that symbolize the nation's values. There is a complex relationship between recital of myths and the enactment of rituals.
+
+Source: <https://en.wikipedia.org/wiki/Myth>. Text from Wikipedia, licensed CC BY-SA 4.0.

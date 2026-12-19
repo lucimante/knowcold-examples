@@ -1,0 +1,18 @@
+---
+title: "Jan van Eyck"
+origin: "https://en.wikipedia.org/wiki/Jan_van_Eyck"
+author: "Wikipedia contributors"
+date: "2026-12-19"
+tags: ["wikipedia"]
+license: "CC BY-SA 4.0"
+attribution: "From the Wikipedia article \"Jan van Eyck\", revision 1391708489, by its contributors (https://en.wikipedia.org/w/index.php?title=Jan_van_Eyck&action=history), under CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/). Only the introduction is kept."
+---
+
+# Jan van Eyck
+
+Jan van Eyck ( van EYEK; Dutch: [ˈjɑɱ vɑn ˈɛik]; c. before 1390 – 9 July 1441) was a painter active in Bruges who was one of the early innovators of what became known as early Netherlandish painting, and one of the supreme figures of the Early Northern Renaissance. Such was his legacy, that he has been called "the inventor of oil-painting" by Vasari, Ernst Gombrich, and others, although this claim is now considered an oversimplification.
+Surviving records date his birth at around 1380 or 1390, in Maaseik (then Maaseyck, hence his name) by the Limburg in present-day Belgium. He took employment in The Hague around 1422, when he was already a master painter with workshop assistants, and was employed as painter and valet de chambre to John III the Pitiless, ruler of the counties of Holland and Hainaut. Some time after John's death in 1425, he was appointed as court painter to Philip the Good, Duke of Burgundy, and worked in Lille before moving to Bruges in 1429, where he lived until his death. He was highly regarded by Philip, and was dispatched on several diplomatic visits abroad, including one to Lisbon in 1428 to discuss the possibility of a marriage contract between the duke and Isabella of Portugal.
+About 20 surviving paintings are confidently attributed to him, as well as the Ghent Altarpiece and the illuminated miniatures of the Turin-Milan Hours, all dated between 1432 and 1439. Ten are dated and signed with a variation of his motto ALS ICH KAN (As I (Eyck) can), a pun on his name, which he typically painted in Greek characters.
+Van Eyck painted both secular and religious subjects. His works include altarpieces, painted panels—diptychs (dismantled), triptychs, and polyptychs—and commissioned portraits. He was well paid by Philip, who wanted the painter to have the financial security and artistic freedom to paint "whenever he pleased." Van Eyck's early work shows influence from the International Gothic style, which he soon eclipsed, in part through a greater emphasis on naturalism and realism. He achieved a new level of virtuosity through his developments in the use of oil paint. His style and techniques profoundly altered the development of the Early Netherlandish school.
+
+Source: <https://en.wikipedia.org/wiki/Jan_van_Eyck>. Text from Wikipedia, licensed CC BY-SA 4.0.

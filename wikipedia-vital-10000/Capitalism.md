@@ -1,0 +1,17 @@
+---
+title: "Capitalism"
+origin: "https://en.wikipedia.org/wiki/Capitalism"
+author: "Wikipedia contributors"
+date: "2026-12-19"
+tags: ["wikipedia"]
+license: "CC BY-SA 4.0"
+attribution: "From the Wikipedia article \"Capitalism\", revision 1390652561, by its contributors (https://en.wikipedia.org/w/index.php?title=Capitalism&action=history), under CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/). Only the introduction is kept."
+---
+
+# Capitalism
+
+Capitalism is an economic system based on the private ownership of the means of production and its use for the purpose of obtaining profit. This socioeconomic system has developed historically in several stages and is defined by a number of constituent elements: private property, profit motive, capital accumulation, competitive markets, commodification, wage labor, and an emphasis on innovation and economic growth. Capitalist economies tend to experience business cycles of economic expansion followed by recessions.
+Economists, historians, political economists, and sociologists have adopted different perspectives in their analyses of capitalism and have recognized various forms of it in practice. These include laissez-faire capitalism, free-market capitalism, state capitalism, and welfare capitalism. Different forms of capitalism feature varying degrees of free markets, public ownership, barriers to free competition, and state-sanctioned social policies. The degree of competition in markets, the role of intervention and regulation, and the scope of state ownership vary across different models of capitalism. The extent to which markets are free and the rules defining private property are matters of politics and policy. Most of the existing economies in the world today are mixed economies that combine elements of free markets with state intervention and, in some cases, economic planning.
+Capitalism in its modern form emerged from agrarianism in England, as well as from mercantilist practices in European countries between the 16th and 18th centuries. The Industrial Revolution of the 18th century established capitalism as a dominant mode of production characterized by factory work and a complex division of labor. Through globalization, capitalism spread across the world in the 19th and 20th centuries, especially before World War I and again after the end of the Cold War. During the 19th century, capitalism was largely unregulated by the state but became more regulated in the post–World War II period through Keynesianism, followed by a return of more unregulated capitalism termed neoliberalism starting in the 1980s.
+
+Source: <https://en.wikipedia.org/wiki/Capitalism>. Text from Wikipedia, licensed CC BY-SA 4.0.

@@ -1,0 +1,18 @@
+---
+title: "Louis Pasteur"
+origin: "https://en.wikipedia.org/wiki/Louis_Pasteur"
+author: "Wikipedia contributors"
+date: "2026-12-19"
+tags: ["wikipedia"]
+license: "CC BY-SA 4.0"
+attribution: "From the Wikipedia article \"Louis Pasteur\", revision 1391814610, by its contributors (https://en.wikipedia.org/w/index.php?title=Louis_Pasteur&action=history), under CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/). Only the introduction is kept."
+---
+
+# Louis Pasteur
+
+Louis Pasteur (; French: [lwi pastœʁ] ; 27 December 1822 – 28 September 1895) was a Catholic French chemist, pharmacist, and microbiologist renowned for his discoveries of the principles of vaccination, microbial fermentation, and pasteurization, the last of which was named after him. His research in chemistry led to remarkable breakthroughs in the understanding of the causes and prevention of diseases, which laid down the foundations of hygiene, public health and much of modern medicine. Pasteur's works are credited with saving millions of lives through the development of vaccines for rabies and anthrax. He is regarded as one of the founders of modern bacteriology and has been honored as the "father of bacteriology" and the "father of microbiology" (together with Robert Koch; the latter epithet also attributed to Antonie van Leeuwenhoek).
+Pasteur was responsible for disproving the doctrine of spontaneous generation. Under the auspices of the French Academy of Sciences, his experiment demonstrated that in sterilized and sealed flasks, nothing ever developed; conversely, in sterilized but open flasks, microorganisms could grow. For this experiment, the academy awarded him the Alhumbert Prize carrying 2,500 francs in 1862.
+Pasteur is also regarded as one of the fathers of the germ theory of diseases, which was a minor medical concept at the time. His many experiments showed that diseases could be prevented by killing or stopping germs, thereby directly supporting the germ theory and its application in clinical medicine. He is best known to the general public for his invention of the technique of treating milk and wine to stop bacterial contamination, a process now called pasteurization. Pasteur also made significant discoveries in chemistry, most notably on the molecular basis for the asymmetry of certain crystals and racemization. Early in his career, his investigation of sodium ammonium tartrate initiated the field of optical isomerism. This work had a profound effect on structural chemistry, with eventual implications for many areas including medicinal chemistry.
+He was the director of the Pasteur Institute, established in 1887, until his death, and his body was interred in a vault beneath the institute. Although Pasteur made groundbreaking experiments, his reputation became associated with various controversies. Historical reassessment of his notebook revealed that he practiced deception to overcome his rivals.
+
+Source: <https://en.wikipedia.org/wiki/Louis_Pasteur>. Text from Wikipedia, licensed CC BY-SA 4.0.

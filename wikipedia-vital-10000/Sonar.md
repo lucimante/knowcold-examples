@@ -1,0 +1,17 @@
+---
+title: "Sonar"
+origin: "https://en.wikipedia.org/wiki/Sonar"
+author: "Wikipedia contributors"
+date: "2026-12-19"
+tags: ["wikipedia"]
+license: "CC BY-SA 4.0"
+attribution: "From the Wikipedia article \"Sonar\", revision 1390660892, by its contributors (https://en.wikipedia.org/w/index.php?title=Sonar&action=history), under CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/). Only the introduction is kept."
+---
+
+# Sonar
+
+Sonar (sound navigation and ranging or sonic navigation and ranging) is a technique that uses sound propagation (usually underwater, as in submarine navigation) to navigate, measure distances (ranging), communicate with or detect objects on or under the surface of the water, such as other vessels.
+"Sonar" can refer to one of two types of technology: passive sonar means listening for the sound made by vessels; active sonar means emitting pulses of sounds and listening for echoes. Sonar may be used as a means of acoustic location and of measurement of the echo characteristics of "targets" in the water. Acoustic location in air was used before the introduction of radar. Sonar may also be used for robot navigation, and sodar (an upward-looking in-air sonar) is used for atmospheric investigations. The term sonar is also used for the equipment used to generate and receive the sound. The acoustic frequencies used in sonar systems vary from very low (infrasonic) to extremely high (ultrasonic). The study of underwater sound is known as underwater acoustics or hydroacoustics.
+The first recorded use of the technique was in 1490 by Leonardo da Vinci, who used a tube inserted into the water to detect vessels by ear. It was developed during World War I to counter the growing threat of submarine warfare, with an operational passive sonar system in use by 1918. Modern active sonar systems use an acoustic transducer to generate a sound wave which is reflected from target objects.
+
+Source: <https://en.wikipedia.org/wiki/Sonar>. Text from Wikipedia, licensed CC BY-SA 4.0.

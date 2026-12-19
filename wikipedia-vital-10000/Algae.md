@@ -1,0 +1,18 @@
+---
+title: "Algae"
+origin: "https://en.wikipedia.org/wiki/Algae"
+author: "Wikipedia contributors"
+date: "2026-12-19"
+tags: ["wikipedia"]
+license: "CC BY-SA 4.0"
+attribution: "From the Wikipedia article \"Algae\", revision 1391186926, by its contributors (https://en.wikipedia.org/w/index.php?title=Algae&action=history), under CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/). Only the introduction is kept."
+---
+
+# Algae
+
+Algae (  AL-jee, UK also  AL-ghee; sing.: alga  ) are any of a large and diverse group of photosynthetic organisms. It excludes the land plants (embryophytes). Such organisms range from microscopic unicellular microalgae (including cyanobacteria and phytoplankton) to seaweeds, multicellular macroalgae which may grow up to 50 metres (160 ft) in length. Most algae are aquatic (especially marine), and some form cohesive colonies. Freshwater algae include Charophyta such as the filamentous Spirogyra and the grasslike stoneworts. Most algae are plankton carried passively by water, although some macroalgae have holdfasts for anchorage.
+Algae are polyphyletic as they have multiple evolutionary origins. Although algae with two-membraned chloroplasts seem to form a paraphyletic group within the clade Archaeplastida, other algae with chloroplasts that have three or more membranes evolved from protists that acquired photosynthesis after engulfing archaeplastids. Chlorophytes, rhodophytes (red algae) and glaucophytes (grey algae) have primary chloroplasts directly derived from endosymbiont cyanobacteria, while diatoms, cryptomonads, euglenoids and phaeophyceae (brown algae) have secondary chloroplasts derived from indirectly endosymbiont red algae or green algae.
+Most algae are single-celled organisms without roots, leaves, or stems. Most are photoautotrophs and the main primary producers of aquatic ecosystems, although some are mixotrophs that derive metabolic energy both from internal photosynthesis and from foraging external nutrients. Some unicellular algae have become heterotrophs or parasites, relying entirely on external energy sources. Algae have photosynthetic machinery ultimately derived from cyanobacteria that produce oxygen by splitting water molecules, unlike photosynthetic bacteria. Fossilized filamentous algae from the Vindhya basin have been dated to 1.6 to 1.7 billion years ago.
+Because of the wide range of types of algae, there is a correspondingly wide range of industrial and traditional applications in human society. Traditional seaweed farming practices have existed for thousands of years and have strong traditions in East Asian food cultures. More modern algaculture applications extend the food traditions for other applications, including cattle feed, using algae for bioremediation or pollution control, transforming sunlight into algae fuels or other chemicals used in industrial processes, and in medical and scientific applications.
+
+Source: <https://en.wikipedia.org/wiki/Algae>. Text from Wikipedia, licensed CC BY-SA 4.0.

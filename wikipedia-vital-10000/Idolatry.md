@@ -1,0 +1,18 @@
+---
+title: "Idolatry"
+origin: "https://en.wikipedia.org/wiki/Idolatry"
+author: "Wikipedia contributors"
+date: "2026-12-19"
+tags: ["wikipedia"]
+license: "CC BY-SA 4.0"
+attribution: "From the Wikipedia article \"Idolatry\", revision 1390790697, by its contributors (https://en.wikipedia.org/w/index.php?title=Idolatry&action=history), under CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/). Only the introduction is kept."
+---
+
+# Idolatry
+
+Idolatry is the worship of an idol as though it were a deity. In this context, the term idol, usually pejorative in English, is an image or representation of a god used as an object of worship. The term is often associated with Abrahamic religions (namely Judaism, Christianity, and Islam), where idolatry connotes the worship of something or someone other than the Abrahamic God.
+In these monotheistic religions, idolatry has been considered as the 'worship of false gods' and is forbidden by texts such as the Ten Commandments. Other monotheistic religions may apply similar rules. For instance, the phrase false god is a derogatory term used in Abrahamic religions to indicate cult images or deities of non-Abrahamic religions, as well as other competing entities or objects to which particular importance is attributed. Conversely, followers of animistic and polytheistic religions may regard the gods of various monotheistic religions as "false gods" because they do not believe that any real deity possesses the properties ascribed by monotheists to their sole deity. Atheists, who do not believe in any deities, do not usually use the term false god even though that would encompass all deities from the atheist viewpoint. Usage of this term is generally limited to theists, who choose to worship some deity or deities, but not others.
+The opposition to the use of any icon or image to represent ideas of reverence or worship is called aniconism. The destruction of images as icons of veneration is called iconoclasm, and this has long been accompanied with violence between religious groups that forbid idol worship and those who have accepted icons, images and statues for veneration. The definition of idolatry has been a contested topic within Abrahamic religions, with many Muslims and most Protestant Christians condemning the Catholic and Eastern Orthodox practice of venerating the Virgin Mary in many churches as a form of idolatry.
+In the traditional religions of Ancient Egypt, Greece, Rome, Africa, Asia, the Americas and elsewhere, the reverence of cult images or statues has been a common practice since antiquity, and they have carried different meanings and significance in the history of religion; similarly, in many Dharmic religions, like Hinduism, Buddhism, and Jainism, cult images known as murti are used for symbolism for the Absolute, of spiritual ideas, or the embodiment of the divine, as a means to focus one's religious pursuits and worship (bhakti). Moreover, the material depiction of a deity or more deities has always played an eminent role in all cultures of the world.  Thus, ever since the emergence of Abrahamic and other monotheist religions; the history of religions has been marked with accusations and denials of idolatry. These accusations have considered statues and images to be devoid of symbolism. Alternatively, the topic of idolatry has been a source of disagreements between many religions, or within denominations of various religions, with the presumption that icons of one's own religious practices have meaningful symbolism, while another person's different religious practices do not.
+
+Source: <https://en.wikipedia.org/wiki/Idolatry>. Text from Wikipedia, licensed CC BY-SA 4.0.

@@ -1,0 +1,18 @@
+---
+title: "Anatolia"
+origin: "https://en.wikipedia.org/wiki/Anatolia"
+author: "Wikipedia contributors"
+date: "2026-12-19"
+tags: ["wikipedia"]
+license: "CC BY-SA 4.0"
+attribution: "From the Wikipedia article \"Anatolia\", revision 1391198902, by its contributors (https://en.wikipedia.org/w/index.php?title=Anatolia&action=history), under CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/). Only the introduction is kept."
+---
+
+# Anatolia
+
+Anatolia (Greek: Ανατολή, Turkish: Anadolu), also known as Asia Minor, is a peninsula in West Asia that makes up the majority of the land area of Turkey. It is the westernmost protrusion of Asia and is geographically bounded by four seas: the Mediterranean Sea to the south, the Aegean Sea to the west, the Propontis or Sea of Marmara to the northwest (with its two chokepoints: the Hellespont/Dardanelles toward the Mediterranean and the Bosporus toward the  Black Sea), and the Black Sea to the north. The eastern and southeastern limits have been expanded either to the entirety of Asiatic Turkey or to an imprecise line from the Black Sea to the Gulf of Alexandretta. Topographically, the Sea of Marmara connects the Black Sea with the Aegean Sea through the Bosporus and the Dardanelles, and separates Anatolia from Thrace in Southeast Europe.
+During the Neolithic period, Anatolia was an early center for the development of farming after it originated in the adjacent Fertile Crescent. Beginning around 9,000 years ago, there was a major migration of Anatolian Neolithic farmers into Europe, with their descendants coming to dominate the continent as far west as the Iberian Peninsula and the British Isles.
+The earliest recorded inhabitants of Anatolia, such as the Hattians, who were neither Indo-European nor Semitic, were gradually absorbed by the incoming Indo-European Anatolian peoples, who spoke the now-extinct Anatolian languages. The major Anatolian languages included Hittite, Luwian, and Lydian; other local languages, albeit poorly attested, included Phrygian and Mysian. The Hurro-Urartian languages were spoken throughout Mitanni in the southeast, while Galatian, a Celtic language, was spoken throughout Galatia in the central peninsula. Among the other peoples who established a significant presence in ancient Anatolia were the Galatians, the Hurrians, the Assyrians, the Armenians, the Hattians, and the Cimmerians, as well as some of the ancient Greek tribes, including the Ionians, the Dorians, and the Aeolians. In the era of classical antiquity (see Classical Anatolia), the Anatolian languages were largely replaced by the Greek language, which came to dominate a large region during the Hellenistic period and the Roman period.
+The Byzantine period saw the height and eventual decline of Greek influence throughout the peninsula as the Byzantine–Seljuk wars enabled the incoming Seljuk Turks to establish a foothold in the region. Thus, the process of Anatolia's Turkification began under the Seljuk Empire in the late 11th century and continued under the Ottoman Empire until the early 20th century, when the Ottoman dynasty collapsed in the aftermath of World War I. Between 1894 and 1924, millions of non-Turkic peoples and Christians, especially Greeks (about two million) and  Armenians (est. 1.5 million), were killed by the Ottoman Turkish authorities or expelled from the bulk of the area of modern-day Turkey. Nonetheless, a variety of non-Turkic languages continue to be spoken by ethnic minorities in Anatolia today, including Arabic, Kurdish, Neo-Aramaic, Armenian, the North Caucasian languages, Laz, Georgian, and Greek.
+
+Source: <https://en.wikipedia.org/wiki/Anatolia>. Text from Wikipedia, licensed CC BY-SA 4.0.

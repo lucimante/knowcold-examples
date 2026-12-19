@@ -1,0 +1,18 @@
+---
+title: "Xunzi (philosopher)"
+origin: "https://en.wikipedia.org/wiki/Xunzi_(philosopher)"
+author: "Wikipedia contributors"
+date: "2026-12-19"
+tags: ["wikipedia"]
+license: "CC BY-SA 4.0"
+attribution: "From the Wikipedia article \"Xunzi (philosopher)\", revision 1390721068, by its contributors (https://en.wikipedia.org/w/index.php?title=Xunzi_%28philosopher%29&action=history), under CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/). Only the introduction is kept."
+---
+
+# Xunzi (philosopher)
+
+Xunzi (荀子, Xúnzǐ, lit. 'Master Xun'; c. 310 – c. after 238 BCE), born Xun Kuang, was a late Warring States period Confucian Chinese philosopher, often ranked as the third great Confucian philosopher of antiquity after his predecessors Confucius and Mencius. By his time, Confucianism had suffered considerable criticism from Taoist and Mohist thinkers, and Xunzi is traditionally regarded as a synthesizer of these traditions with earlier Confucian thought. The result was a thorough and cohesive revision of Confucianism, which was crucial to the philosophy's ability to flourish in the Han dynasty and throughout the later history of East Asia. His works were compiled in the eponymous Xunzi, and survive in excellent condition. Unlike other ancient compilations, his authorship of these texts is generally secure, though it is likely that Western Han dynasty historian Liu Xiang organized them into their present form centuries after Xunzi's death.
+Born in the state of Zhao, Xunzi studied at the prestigious Jixia Academy in Qi, where he learned about every major philosophical tradition of his time. After graduating, Xunzi traveled to Chu where he mastered poetry, returning to the academy as a highly regarded teacher. His students Han Fei and Li Si each had important political and academic careers, though some of their Legalist sentiments were at odds with his philosophy. Other students such as Fuqiu Bo, Zhang Cang and Mao Heng authored important editions and commentaries on the Confucian classics. Later in his life, Xunzi served in the court of Lord Chunshen and died sometime after Lord Chunshen's death. The constant warfare of his time informed his work profoundly, as did his interactions with leaders and witnessing the downfall of various states.
+Xunzi's writings respond to dozens of thinkers, often naming and criticizing them directly. His well-known notion that "Human nature is evil" has led many commentators to place him opposite to Mencius, who believed human nature was intrinsically good. Both saw education and ritual as key to self-cultivation, which for Xunzi could circumvent one's naturally foul nature. Xunzi's definition of both concepts was loose, encouraging lifelong education and applied ritual to every aspect of life. Though he still cited the ancient sages, he differed from other Confucian philosophers by his insistence on emulating recent rulers rather than those of long ago. Other important topics include the promotion of music and the careful application of names.
+Repeated oversimplifications and misunderstandings on Xunzi's teachings, particularly his view on human nature, led to gradual dismissal and condemnation of his thought from the Tang dynasty onwards. By the rise of Neo-Confucianism in the 10th century, Mencius gradually upended Xunzi, particularly by the choice to include the Mencius in the Four Books. Since the 20th century, a reevaluation of Xunzi's doctrine has taken place in East Asia, leading to recognition of his profound impact and relevance to both his times and present day.
+
+Source: <https://en.wikipedia.org/wiki/Xunzi_(philosopher)>. Text from Wikipedia, licensed CC BY-SA 4.0.

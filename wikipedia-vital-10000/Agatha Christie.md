@@ -1,0 +1,19 @@
+---
+title: "Agatha Christie"
+origin: "https://en.wikipedia.org/wiki/Agatha_Christie"
+author: "Wikipedia contributors"
+date: "2026-12-19"
+tags: ["wikipedia"]
+license: "CC BY-SA 4.0"
+attribution: "From the Wikipedia article \"Agatha Christie\", revision 1392212939, by its contributors (https://en.wikipedia.org/w/index.php?title=Agatha_Christie&action=history), under CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/). Only the introduction is kept."
+---
+
+# Agatha Christie
+
+Dame Agatha Mary Clarissa Mallowan, Lady Mallowan (née Miller, 15 September 1890 – 12 January 1976), usually known by her first married name, Agatha Christie, was an English author known for her 66 detective novels and 14 short-story collections, particularly those revolving around fictional detectives Hercule Poirot (with the novel debut being The Mysterious Affair at Styles in 1920), Tommy and Tuppence (with the novel debut being The Secret Adversary in 1922), and Miss Marple (with the novel debut being The Murder at the Vicarage in 1930). She is widely regarded as one of the greatest writers of all time, particularly in the mystery genre.
+A writer during the "Golden Age of Detective Fiction", Christie has been called the "Queen of Crime"—a nickname now trademarked by her estate—or the "Queen of Mystery". She wrote the world's longest-running play, the murder mystery The Mousetrap, which has been performed in the West End of London since 1952. She also wrote six novels under the pseudonym Mary Westmacott. In 1971, she was made a Dame (DBE) by Queen Elizabeth II for her contributions to literature. She is the best-selling novelist of all time, her books having sold more than two billion copies.
+Christie was born into a wealthy upper-middle-class family in Torquay, Devon, and was largely home-schooled. She was initially an unsuccessful writer with six consecutive rejections, but this changed in 1920, when The Mysterious Affair at Styles, featuring detective Hercule Poirot, was published. Her first husband was Archibald Christie; they married in 1914 and had one child before divorcing in 1928. Following the breakdown of her marriage and the death of her mother in 1926, she made international headlines by going missing for 11 days. During both world wars, she served in hospital dispensaries, acquiring a thorough knowledge of the poisons that featured in many of her novels, short stories, and plays. Following her marriage to archaeologist Max Mallowan in 1930, she spent several months each year on archaeological excavations in the Middle East and used her first-hand knowledge of this profession in her fiction.
+According to UNESCO's Index Translationum, she remains the most-translated individual author. Her novel And Then There Were None is one of the top-selling books of all time, with about 100 million copies sold. Christie's stage play The Mousetrap holds the world record for the longest initial run. It opened at the Ambassadors Theatre in the West End on 25 November 1952, and by 2018, more than 27,500 performances had been given. The play was temporarily closed in 2020 because of COVID-19 lockdowns in London before it reopened in 2021.
+In 1955, Christie was the first recipient of the Mystery Writers of America's Grand Master Award. Later that year, Witness for the Prosecution received an Edgar Award for best play. In 2013, she was voted the best crime writer and The Murder of Roger Ackroyd the best crime novel ever by 600 professional novelists of the Crime Writers' Association. In 2015, And Then There Were None was named the "World's Favourite Christie" in a vote sponsored by the author's estate. Many of Christie's books and short stories have been adapted for television, radio, video games, and graphic novels. More than 30 feature films are based on her work.
+
+Source: <https://en.wikipedia.org/wiki/Agatha_Christie>. Text from Wikipedia, licensed CC BY-SA 4.0.

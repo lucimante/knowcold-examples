@@ -1,0 +1,18 @@
+---
+title: "Iridium"
+origin: "https://en.wikipedia.org/wiki/Iridium"
+author: "Wikipedia contributors"
+date: "2026-12-19"
+tags: ["wikipedia"]
+license: "CC BY-SA 4.0"
+attribution: "From the Wikipedia article \"Iridium\", revision 1392070519, by its contributors (https://en.wikipedia.org/w/index.php?title=Iridium&action=history), under CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/). Only the introduction is kept."
+---
+
+# Iridium
+
+Iridium is a chemical element; it has the symbol Ir and atomic number 77. This very hard, brittle, silvery-white transition metal of the platinum group is considered the second-densest naturally occurring metal (after osmium), with a density of 22.56 g/cm3 (0.815 lb/cu in) as defined by experimental X-ray crystallography. 191Ir and 193Ir are the only two naturally occurring isotopes of iridium, as well as the only stable isotopes; the latter is the more abundant. It is one of the most corrosion-resistant metals, even at temperatures as high as 2,000 °C (3,600 °F).
+Iridium was discovered in 1803 in the acid-insoluble residues of platinum ores by the British chemist Smithson Tennant. The name iridium, derived from the Greek word iris (rainbow), refers to the various colors of its compounds. Iridium is one of the rarest elements in Earth's crust, with an estimated annual production of only 6,800 kilograms (15,000 lb) in 2023.
+The dominant uses of iridium and its alloys are in high-performance spark plugs, crucibles for recrystallization of semiconductors at high temperatures, and electrodes for the production of chlorine in the chloralkali process. Important compounds of iridium are chlorides and iodides in industrial catalysis. Iridium is a component of some OLEDs.
+Iridium is found in meteorites in much higher abundance than in the Earth's crust. For this reason, the unusually high abundance of iridium in the clay layer at the Cretaceous–Paleogene boundary gave rise to the Alvarez hypothesis that the impact of a massive extraterrestrial object caused the extinction of non-avian dinosaurs and many other species 66 million years ago, now known to be produced by the impact that formed the Chicxulub crater. Similarly, an iridium anomaly in core samples from the Pacific Ocean suggested the Eltanin impact of about 2.5 million years ago.
+
+Source: <https://en.wikipedia.org/wiki/Iridium>. Text from Wikipedia, licensed CC BY-SA 4.0.

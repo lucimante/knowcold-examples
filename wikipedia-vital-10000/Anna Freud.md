@@ -1,0 +1,17 @@
+---
+title: "Anna Freud"
+origin: "https://en.wikipedia.org/wiki/Anna_Freud"
+author: "Wikipedia contributors"
+date: "2026-12-19"
+tags: ["wikipedia"]
+license: "CC BY-SA 4.0"
+attribution: "From the Wikipedia article \"Anna Freud\", revision 1389536715, by its contributors (https://en.wikipedia.org/w/index.php?title=Anna_Freud&action=history), under CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/). Only the introduction is kept."
+---
+
+# Anna Freud
+
+Anna Freud  ( FROYD; Austrian German: [ˈana ˈfrɔʏd]; 3 December 1895 – 9 October 1982) was a British psychoanalyst of Austrian Jewish descent. She was born in Vienna, the sixth and youngest child of Sigmund Freud and Martha Bernays. She followed the path of her father and contributed to the field of psychoanalysis. Alongside Hermine Hug-Hellmuth and Melanie Klein, she may be considered the founder of psychoanalytic child psychology.
+Compared to her father, her work emphasized the importance of the ego and its normal "developmental lines" as well as incorporating a distinctive emphasis on collaborative work across a range of analytical and observational contexts.
+After the Freud family were forced to leave Vienna in 1938 with the advent of the Nazi regime in Austria, she resumed her psychoanalytic practice and her pioneering work in child psychoanalysis in London, establishing the Hampstead Child Therapy Course and Clinic in 1952 (later renamed the Anna Freud National Centre for Children and Families) as a centre for therapy, training and research work.
+
+Source: <https://en.wikipedia.org/wiki/Anna_Freud>. Text from Wikipedia, licensed CC BY-SA 4.0.

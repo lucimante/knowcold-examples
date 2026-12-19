@@ -1,0 +1,18 @@
+---
+title: "Hybrid (biology)"
+origin: "https://en.wikipedia.org/wiki/Hybrid_(biology)"
+author: "Wikipedia contributors"
+date: "2026-12-19"
+tags: ["wikipedia"]
+license: "CC BY-SA 4.0"
+attribution: "From the Wikipedia article \"Hybrid (biology)\", revision 1391899894, by its contributors (https://en.wikipedia.org/w/index.php?title=Hybrid_%28biology%29&action=history), under CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/). Only the introduction is kept."
+---
+
+# Hybrid (biology)
+
+In biology, a hybrid is the offspring resulting from combining the qualities of two organisms of different varieties, subspecies, species or genera through sexual reproduction. Generally, it means that each cell has genetic material from two different organisms, whereas an individual where some cells are derived from a different organism is called a chimera. Hybrids are not always intermediates between their parents such as in blending inheritance (a now discredited theory in modern genetics by particulate inheritance), but can show hybrid vigor, sometimes growing larger or taller than either parent. The concept of a hybrid is interpreted differently in animal and plant breeding, where there is interest in the individual parentage. In genetics, attention is focused on the numbers of chromosomes. In taxonomy, a key question is how closely related the parent species must be for their offspring to be classified as a hybrid, since crosses between species within the same genera are often treated differently from crosses between more distantly related taxa.
+Many animal species are reproductively isolated by strong barriers to hybridization, which include genetic and morphological differences, differing times of fertility, mating behaviors and cues, and physiological rejection of sperm cells or the developing embryo. Some act before fertilization and others after it. Similar barriers exist in plants, with differences in flowering times, pollen vectors, inhibition of pollen tube growth, somatoplastic sterility, cytoplasmic-genic male sterility and the structure of the chromosomes. A few animal species and many plant species, however, are the result of hybrid speciation, including important crop plants such as wheat, where the number of chromosomes has been doubled.
+A form of often intentional human-mediated hybridization is the crossing of wild and domesticated species. This is common in both traditional horticulture and modern agriculture; many commercially useful fruits, flowers, garden herbs, and trees have been produced by hybridization. One such flower, Oenothera lamarckiana, was central to early genetics research into mutationism and polyploidy. It is also more occasionally done in the livestock and pet trades; some well-known wild × domestic hybrids are beefalo and wolfdogs. Human selective breeding of domesticated animals and plants has also resulted in the development of distinct breeds (usually called cultivars in reference to plants); crossbreeds between them (without any wild stock) are sometimes also imprecisely referred to as "hybrids".
+Hybrid humans existed in prehistory. For example, Neanderthals and anatomically modern humans are thought to have interbred as recently as 40,000 years ago. Mythological hybrids appear in human culture in forms as diverse as the Minotaur, blends of animals, humans and mythical beasts such as centaurs and sphinxes, and the Nephilim of the Biblical apocrypha described as the wicked sons of fallen angels and attractive women.
+
+Source: <https://en.wikipedia.org/wiki/Hybrid_(biology)>. Text from Wikipedia, licensed CC BY-SA 4.0.

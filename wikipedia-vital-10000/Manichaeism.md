@@ -1,0 +1,19 @@
+---
+title: "Manichaeism"
+origin: "https://en.wikipedia.org/wiki/Manichaeism"
+author: "Wikipedia contributors"
+date: "2026-12-19"
+tags: ["wikipedia"]
+license: "CC BY-SA 4.0"
+attribution: "From the Wikipedia article \"Manichaeism\", revision 1391555523, by its contributors (https://en.wikipedia.org/w/index.php?title=Manichaeism&action=history), under CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/). Only the introduction is kept."
+---
+
+# Manichaeism
+
+Manichaeism (; Persian: آئین مانی, romanized: Āʾīn-i Mānī; Chinese: 摩尼教; pinyin: Móníjiào) was a major world religion founded in the third century AD by the Parthian Iranian prophet Mani (216–274) in the Sasanian Empire. It taught an elaborate dualistic cosmology describing the struggle between a good spiritual world of light, and an evil material world of darkness. Through an ongoing process in human history, light is gradually removed from the world of matter and returned to the world of the divine.
+Mani's teachings were intended to integrate, succeed, and surpass the "partial truths" of various prior faiths and belief systems, including Ancient Babylonian and other Mesopotamian traditions, Ancient Greek traditions, Greco-Roman mystery traditions, Platonism, Iranian and Zoroastrian traditions, Brahmanism, Sramanic traditions including Jainism and Buddhism, both Hellenistic and Rabbinic Jewish traditions, and Christian traditions including Marcionite, Bardaisanite, and Elkesaite. Most forms of Manichaeism viewed Mani as the final prophet sent after succession of various prophets most prominently Zoroaster, The Buddha, and Jesus, each of whose teachings were later corrupted and distorted by people like Devadatta and Judas Iscariot. The canon of Manichaean scripture included seven works originally written in Syriac and attributed to Mani, who was said to have illustrated a canonical book of pictures. Manichaean sacramental rites included prayers, almsgiving, fasting, and most centrally the daily ritual meal of the elect. Communal life centered on confession and the singing of hymns.
+With its message of universal salvation and emphasis on active proselytism, Manichaeism was quickly successful and spread throughout Aramaic-speaking regions, the Mediterranean, and the Middle East. It thrived between the third and seventh centuries AD, and at its height was one of the most widespread religions in the world. Manichaean churches and scriptures existed as far east as China and as far west as Roman Iberia. Before the spread of Islam, Manichaeanism was briefly the main rival to early Christianity. It was increasingly persecuted both by the Roman state and the nascent Christian church, largely disappearing from Roman lands by the end of the sixth century.
+Manichaeism survived and expanded in the East. It maintained its historic presence in West Asia until being repressed by the latter Abbasid Caliphate rulers in the 10th century. Trade and missionary activity brought Manichaeism to Tang China in the seventh century, where it developed into its own local form. Manichaeism was the official religion of the Uyghur Khaganate until its collapse in 840; shortly thereafter, it was banned by the Tang court but experienced a resurgence under the later Mongol Yuan dynasty during the 13th and 14th centuries. Continued persecution by Chinese emperors led to Manichaeism becoming subsumed into Buddhism and Taoism before the end of the 14th century.
+Some historic Manichaean sites still exist in China, including the temple of Cao'an in Jinjiang, Fujian, and the religion may have influenced later movements in the European Middle Ages, including Paulicianism, Bogomilism, and Catharism. While most original Manichaean writings have been lost, numerous translations and fragmentary texts have survived.
+
+Source: <https://en.wikipedia.org/wiki/Manichaeism>. Text from Wikipedia, licensed CC BY-SA 4.0.

@@ -1,0 +1,17 @@
+---
+title: "Metamorphic rock"
+origin: "https://en.wikipedia.org/wiki/Metamorphic_rock"
+author: "Wikipedia contributors"
+date: "2026-12-19"
+tags: ["wikipedia"]
+license: "CC BY-SA 4.0"
+attribution: "From the Wikipedia article \"Metamorphic rock\", revision 1390156387, by its contributors (https://en.wikipedia.org/w/index.php?title=Metamorphic_rock&action=history), under CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/). Only the introduction is kept."
+---
+
+# Metamorphic rock
+
+Metamorphic rocks arise from the transformation of existing rock to new types of rock in a process called metamorphism. The original rock (protolith) is subjected to temperatures greater than 150 to 200 °C (300 to 400 °F) and, often, elevated pressure of 100 megapascals (1,000 bar) or more, causing profound physical or chemical changes. During this process, the rock remains mostly in the solid state, but gradually recrystallizes to a new texture or mineral composition. The protolith may be an igneous, sedimentary, or existing metamorphic rock.
+Metamorphic rocks make up a large part of the Earth's crust and form 12% of the Earth's land surface. They are classified by their protolith, their chemical and mineral makeup, and their texture. They may be formed simply by being deeply buried beneath the Earth's surface, where they are subject to high temperatures and the great pressure of the rock layers above. They can also form from tectonic processes such as continental collisions, which cause horizontal pressure, friction, and distortion. Metamorphic rock can be formed locally when rock is heated by the intrusion of hot molten rock called magma from the Earth's interior. The study of metamorphic rocks (now exposed at the Earth's surface following erosion and uplift) provides information about the temperatures and pressures that occur at great depths within the Earth's crust.
+Some examples of metamorphic rocks are gneiss, slate, marble, schist, and quartzite. Slate and quartzite tiles are used in building construction. Marble is also prized for building construction and as a medium for sculpture. On the other hand, schist bedrock can pose a challenge for civil engineering because of its pronounced planes of weakness.
+
+Source: <https://en.wikipedia.org/wiki/Metamorphic_rock>. Text from Wikipedia, licensed CC BY-SA 4.0.

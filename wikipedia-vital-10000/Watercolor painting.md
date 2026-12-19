@@ -1,0 +1,18 @@
+---
+title: "Watercolor painting"
+origin: "https://en.wikipedia.org/wiki/Watercolor_painting"
+author: "Wikipedia contributors"
+date: "2026-12-19"
+tags: ["wikipedia"]
+license: "CC BY-SA 4.0"
+attribution: "From the Wikipedia article \"Watercolor painting\", revision 1391589338, by its contributors (https://en.wikipedia.org/w/index.php?title=Watercolor_painting&action=history), under CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/). Only the introduction is kept."
+---
+
+# Watercolor painting
+
+Watercolor (American English) or watercolour (Commonwealth English; see spelling differences), also aquarelle (French: [akwaʁɛl]; from Italian diminutive of Latin aqua 'water'), is a painting method in which the paints consist of pigments suspended in a water-based solution. Watercolor refers to both the medium and the resulting artwork.
+The conventional and most common support—material to which the paint is applied—for watercolor paintings is paper, usually special types of watercolor paper. Other supports or substrates include stone, ivory, silk, reed, papyrus, bark papers, plastics, vellum, leather, fabric, wood, and watercolor canvas (coated with a gesso that is specially formulated for use with watercolors). Watercolor paper is often made entirely or partially with cotton. This gives the surface the appropriate texture and minimizes distortion when wet. Watercolor papers are usually cold-pressed papers that provide better texture and appearance. Another variation is hot-pressed watercolor paper, which has a smoother texture and appearance than cold-pressed paper. Transparency is the main characteristic of watercolors. It is caused by the gum binder being absorbed by the paper, leaving a top layer of dispersed pigment particles, through which the paper shimmers. "It consists of a mixture of pigments, binders such as gum arabic and humectants such as glycerin, which together with other components, allow the color pigment to join and form the paint paste, which we know as watercolor. With regard to the colors, the quality of the pigments and their degree of concentration, it is what determines how good the watercolor is and also its price. A paint that has a high concentration of pigment, professional type, allows us to use it with a large amount of water without losing the intensity of color." Watercolors can also be made opaque by adding Chinese white. In the 19th century this could be controversial, and not regarded as "true watercolor" in the English tradition, but by about 1880 this dispute was over.
+Watercolor paint is an ancient form of painting, if not the most ancient form of art itself. In East Asia, watercolor painting with inks is referred to as brush painting or scroll painting. In Chinese, Korean and Japanese painting it has been the dominant medium, often in monochrome black or browns, often using inkstick or other pigments. India, Ethiopia and other countries have long watercolor painting traditions as well.
+As well as the growing importance of finished watercolors, especially in England from the later part of the 18th century, many Western artists used watercolor primarily as a sketching tool in preparation for the "finished" work in oil or engraving. Until the end of the eighteenth century, traditional watercolors were known as 'tinted drawings', and calling watercolor paintings "drawings" persisted until at least the 20th century in some quarters. The development of high quality color lithography by the end of the 19th century made possible attractive reproductive prints of watercolors, which have remained common, especially of landscape and still-life subjects.
+
+Source: <https://en.wikipedia.org/wiki/Watercolor_painting>. Text from Wikipedia, licensed CC BY-SA 4.0.

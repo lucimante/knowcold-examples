@@ -1,0 +1,18 @@
+---
+title: "Obesity"
+origin: "https://en.wikipedia.org/wiki/Obesity"
+author: "Wikipedia contributors"
+date: "2026-12-19"
+tags: ["wikipedia"]
+license: "CC BY-SA 4.0"
+attribution: "From the Wikipedia article \"Obesity\", revision 1390663481, by its contributors (https://en.wikipedia.org/w/index.php?title=Obesity&action=history), under CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/). Only the introduction is kept."
+---
+
+# Obesity
+
+Obesity is a medical condition, considered  a disease by multiple organizations, in which excess body fat has accumulated to such an extent that it can have negative effects on health. People are classified as obese when their body mass index (BMI)—a person's weight divided by the square of the person's height—is over 30 kg/m2; the range 25–30 kg/m2 is defined as overweight. Some East Asian countries use lower BMI thresholds to define obesity. Obesity is a major cause of disability and is correlated with various diseases and conditions, particularly cardiovascular diseases, type 2 diabetes, obstructive sleep apnea, certain types of cancer, and osteoarthritis.
+Obesity has individual, socioeconomic, and environmental causes. Some known causes are diet, low physical activity, automation, urbanization, genetic susceptibility, medications, mental disorders, economic policies, and endocrine disorders. Exposure to endocrine-disrupting chemicals is a risk factor.
+While many people with obesity attempt to lose weight and are often successful, maintaining weight loss long-term is rare. Preventing obesity requires a multifaceted approach, including interventions at medical, societal, community, family, and individual levels. Changes to diet as well as exercising are the main treatments recommended by health professionals. Diet quality can be improved by reducing the consumption of energy-dense foods, such as those high in fat or sugars, and by increasing the intake of dietary fiber. The World Health Organization stresses that the disease is a societal responsibility and that these dietary choices should be made the most available, affordable, and accessible options. Medications can be used, along with a suitable diet, to reduce appetite or decrease fat absorption. If diet, exercise, and medication are not effective, a gastric balloon or surgery may be performed to reduce stomach volume or length of the intestines, leading to earlier satiety, or a reduced ability to absorb nutrients from food. Metabolic surgery promotes weight loss not only by reducing caloric intake but also by inducing sustained changes in the secretion of gut hormones involved in appetite and metabolic regulation.
+Obesity is a leading preventable cause of death worldwide, with increasing rates in adults and children. In 2022, over 1 billion people lived with obesity worldwide (879 million adults and 159 million children), representing more than double the adult cases (and four times higher than cases among children) registered in 1990. 12.1% of the world's adult population was obese in 2012 to 16.2% in 2024, with projections of 18.6% by 2030. Obesity is more common in women than in men. Obesity is often stigmatized in many parts of the world. Conversely, some cultures, past and present, have a favorable view of obesity, seeing it as a symbol of wealth and fertility. The World Health Organization, USA, Canada, Japan, Portugal, Germany, the European Parliament and medical societies (such as the American Medical Association) classify obesity as a disease.
+
+Source: <https://en.wikipedia.org/wiki/Obesity>. Text from Wikipedia, licensed CC BY-SA 4.0.

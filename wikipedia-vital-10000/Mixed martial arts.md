@@ -1,0 +1,17 @@
+---
+title: "Mixed martial arts"
+origin: "https://en.wikipedia.org/wiki/Mixed_martial_arts"
+author: "Wikipedia contributors"
+date: "2026-12-19"
+tags: ["wikipedia"]
+license: "CC BY-SA 4.0"
+attribution: "From the Wikipedia article \"Mixed martial arts\", revision 1391235215, by its contributors (https://en.wikipedia.org/w/index.php?title=Mixed_martial_arts&action=history), under CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/). Only the introduction is kept."
+---
+
+# Mixed martial arts
+
+Mixed martial arts (MMA) is a full-contact combat sport based on striking and grappling, incorporating techniques from various combat sports from around the world.
+The precursors of modern MMA existed in various parts of the world since the ancient period to the 20th century in different forms. Prior to 1970s, various inter-stylistic contests and/or no-holds-barred bouts took place throughout different countries in East Asia. One example is from mid-20th-century Hong Kong, where rooftop street fighting contests between different martial arts styles occurred. As a result, this naturally contributed to the rise of Bruce Lee's hybrid martial arts style, Jeet Kune Do in the United States.
+The modern MMA started to emerge in different forms during the 20th century as well. In Brazil there was a phenomenon called vale tudo, an early form of modern MMA, which became known for unrestricted fights between various styles such as judo, Brazilian jiu-jitsu, catch wrestling, Luta Livre, Muay Thai and capoeira. An early high-profile mixed bout was Kimura vs Gracie in 1951. Another early form of modern MMA was the 1976 Ali vs. Inoki exhibition bout, fought between boxer Muhammad Ali and wrestler Antonio Inoki in Japan, where it later inspired the foundation of Shooto in 1985, Pancrase in 1993, and the Pride Fighting Championships in 1997. In the 1990s, the Gracie family brought their Brazilian jiu-jitsu style, first developed in Brazil from the 1920s, to the United States—which culminated in the founding of the Ultimate Fighting Championship (UFC) promotion company in 1993. The company held an event with almost no rules, mostly due to the influence of Art Davie and Rorion Gracie attempting to replicate mixed contests that existed in Brazil and Japan. They would later implement a different set of rules (example: eliminating kicking a grounded opponent), which differed from other leagues which were more in favour of realistic, "street-like" fights. The first documented use of the term mixed martial arts was in a review of UFC 1 by television critic Howard Rosenberg in 1993. Originally promoted as a competition to find the most effective martial arts for real unarmed combat, competitors from different fighting styles were pitted against one another in contests with relatively few rules. Later, individual fighters incorporated multiple martial arts into their style. MMA promoters were pressured to adopt additional rules to increase competitors' safety, to comply with sport regulations and to broaden mainstream acceptance of the sport. Following these changes, the modern MMA, which was once dismissed as "human cockfighting," became a global phenomenon in the early 2000s while seeing an increased popularity with a pay-per-view business that rivals boxing and professional wrestling.
+
+Source: <https://en.wikipedia.org/wiki/Mixed_martial_arts>. Text from Wikipedia, licensed CC BY-SA 4.0.

@@ -1,0 +1,18 @@
+---
+title: "Atlanta"
+origin: "https://en.wikipedia.org/wiki/Atlanta"
+author: "Wikipedia contributors"
+date: "2026-12-19"
+tags: ["wikipedia"]
+license: "CC BY-SA 4.0"
+attribution: "From the Wikipedia article \"Atlanta\", revision 1392419961, by its contributors (https://en.wikipedia.org/w/index.php?title=Atlanta&action=history), under CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/). Only the introduction is kept."
+---
+
+# Atlanta
+
+Atlanta is the capital and most populous city of the U.S. state of Georgia. It is the county seat of Fulton County and extends into neighboring DeKalb County. With a population of 498,715 at the 2020 census and an estimated 529,110 in 2025, Atlanta is the eighth-most populous city in the Southeast and the 36th-most populous city in the United States. Atlanta is classified as a Beta global city. The Atlanta metropolitan area has an estimated population of over 6.4 million and is the sixth-largest metropolitan area in the United States. Situated among the foothills of the Appalachian Mountains at an elevation of just over 1,000 feet (300 m) above sea level, Atlanta features a unique topography that includes rolling hills, lush greenery, and the densest urban tree coverage of any major city in the United States.
+Atlanta was originally founded as the terminus of a major state-sponsored railroad, but soon became the convergence point for several railroad lines, spurring its rapid growth. The largest of these was the Western and Atlantic Railroad, from which the name "Atlanta" is derived, reflecting the city's growing reputation as a major transportation hub. During the American Civil War, the city served a strategically important role for the Confederacy. It was captured in 1864 following the Atlanta campaign, and under Union General William T. Sherman, Atlanta was almost entirely burned to the ground during the March to the Sea.
+Atlanta rebounded dramatically in the post–Civil War period and quickly became a national industrial center and the unofficial capital of the "New South". After World War II, Atlanta emerged as a manufacturing and technology hub. During the 1950s and 1960s, it became a major organizing center of the American civil rights movement, with Martin Luther King Jr., Ralph Abernathy, and many other locals serving as prominent leaders. In the modern era, Atlanta has remained a major transportation center, with Hartsfield-Jackson International Airport becoming the world's busiest airport by passenger traffic in 1998. It has maintained this position every year since, except in 2020 during the COVID-19 pandemic, with an estimated 106,302,208 million passengers in 2025.
+With a nominal gross domestic product (GDP) of $473 billion in 2021, Atlanta has the 11th-largest economy among U.S. cities and the 22nd-largest in the world. Its economy is diverse, with dominant sectors including transportation, aerospace, logistics, healthcare, news and media operations, film and television production, information technology, finance, biomedical research, and public policy. Atlanta established itself on the world stage when it won the bid to host the 1996 Summer Olympics. The Games had a lasting impact on Atlanta's development into the 21st century, leading to significant investment in the city's universities, parks, and tourism industry. The gentrification of some of its neighborhoods has intensified in the 21st century with the growth of the Atlanta Beltline rail trail, altering Atlanta's demographics, politics, aesthetics, and culture.
+
+Source: <https://en.wikipedia.org/wiki/Atlanta>. Text from Wikipedia, licensed CC BY-SA 4.0.

@@ -1,0 +1,18 @@
+---
+title: "F. Scott Fitzgerald"
+origin: "https://en.wikipedia.org/wiki/F._Scott_Fitzgerald"
+author: "Wikipedia contributors"
+date: "2026-12-19"
+tags: ["wikipedia"]
+license: "CC BY-SA 4.0"
+attribution: "From the Wikipedia article \"F. Scott Fitzgerald\", revision 1392385258, by its contributors (https://en.wikipedia.org/w/index.php?title=F._Scott_Fitzgerald&action=history), under CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/). Only the introduction is kept."
+---
+
+# F. Scott Fitzgerald
+
+Francis Scott Key Fitzgerald (September 24, 1896 – December 21, 1940), widely known as F. Scott Fitzgerald or simply Scott Fitzgerald, was an American novelist, essayist, and short story writer. He is most notable for his novels depicting the flamboyance and excess of the Jazz Age, a term that he popularized in his short story collection Tales of the Jazz Age. He published four novels, four story collections, and 164 short stories. He achieved transient success and fortune in the 1920s, but did not receive critical acclaim until after his death. He is now widely regarded as one of the greatest American writers of the 20th century.
+Fitzgerald was born into a middle-class family in Saint Paul, Minnesota, but he was raised primarily in New York. He attended Princeton University, where he befriended the future literary critic Edmund Wilson. He had a failed romantic relationship with Chicago socialite Ginevra King and dropped out of Princeton in 1917 to join the Army during World War I. While stationed in Alabama, he met Zelda Sayre, a Southern debutante who belonged to Montgomery's exclusive country-club set. She initially rejected Fitzgerald's marriage proposal due to his lack of financial prospects, but she agreed to marry him after the success of his debut novel This Side of Paradise (1920). The novel became a cultural sensation and cemented his reputation as one of the eminent writers of the decade. He struggled with alcoholism throughout the decade.
+The Beautiful and Damned (1922) brought Fitzgerald further fame. To maintain his affluent lifestyle, he wrote numerous stories for popular magazines such as The Saturday Evening Post, Collier's Weekly, and Esquire. He frequented Europe during this period, where he befriended modernist writers and artists of the "Lost Generation" expatriate community, including Ernest Hemingway. The Great Gatsby (1925) received generally favorable reviews but was a commercial failure, selling fewer than 23,000 copies in its first year. Despite its lackluster debut, The Great Gatsby is hailed by some literary critics as the "Great American Novel". Fitzgerald finished Tender Is the Night (1934) following the deterioration of his wife's mental health and her placement in a mental institution for schizophrenia.
+Fitzgerald struggled financially because of the declining popularity of his works during the Great Depression. He moved to Hollywood where he embarked on an unsuccessful career as a screenwriter. While living in Hollywood, he cohabited with columnist Sheilah Graham, his final companion before his death. He attained sobriety only to die of a heart attack in 1940 at age 44. Edmund Wilson edited and published the unfinished The Last Tycoon (1941). Wilson described Fitzgerald's style: "romantic, but also cynical; he is bitter as well as ecstatic; astringent as well as lyrical. He casts himself in the role of playboy, yet at the playboy he incessantly mocks. He is vain, a little malicious, of quick intelligence and wit, and has the Irish gift for turning language into something iridescent and surprising."
+
+Source: <https://en.wikipedia.org/wiki/F._Scott_Fitzgerald>. Text from Wikipedia, licensed CC BY-SA 4.0.

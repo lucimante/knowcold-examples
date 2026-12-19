@@ -1,0 +1,21 @@
+---
+title: "Breast cancer"
+origin: "https://en.wikipedia.org/wiki/Breast_cancer"
+author: "Wikipedia contributors"
+date: "2026-12-19"
+tags: ["wikipedia"]
+license: "CC BY-SA 4.0"
+attribution: "From the Wikipedia article \"Breast cancer\", revision 1391905121, by its contributors (https://en.wikipedia.org/w/index.php?title=Breast_cancer&action=history), under CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/). Only the introduction is kept."
+---
+
+# Breast cancer
+
+Breast cancer is a cancer that develops from breast tissue. Signs of breast cancer may include: a lump in the breast, a change in breast shape, dimpling of the skin, milk rejection, fluid coming from the nipple, a newly inverted nipple, or a red or scaly patch of skin. In those with distant spread of the disease, there may be bone pain, swollen lymph nodes, shortness of breath, or yellow skin.
+Risk factors for developing breast cancer include obesity, a lack of physical exercise, alcohol consumption, hormone replacement therapy during menopause, ionizing radiation, an early age at first menstruation, having children late in life (or not at all), older age, having a prior history of breast cancer, and a family history of breast cancer. About five to ten percent of cases are the result of an inherited genetic predisposition, including BRCA mutations among others. Breast cancer most commonly develops in cells from the lining of milk ducts and the lobules that supply these ducts with milk. Cancers developing from the ducts are known as ductal carcinomas, while those developing from lobules are known as lobular carcinomas. There are more than 18 other sub-types of breast cancer. The diagnosis of breast cancer is confirmed by taking a biopsy of the concerning tissue. Once the diagnosis is made, further tests are carried out to determine if the cancer has spread beyond the breast and which treatments are most likely to be effective.
+Breast cancer screening can help detect cancer at an earlier stage. The size of the tumor and whether the cancer has spread are important factors in determining a person's prognosis. Breast cancers found during screening are typically smaller and less likely to have spread outside the breast. Training health workers to do clinical breast examination may have potential to detect breast cancer at an early stage. A 2013 Cochrane review found that it was unclear whether mammographic screening does more harm than good, in that a large proportion of women who test positive turn out not to have the disease. A 2009 review for the US Preventive Services Task Force found evidence of benefit in those 40 to 70 years of age, and the organization recommends screening every two years in women ages 50 to 74.
+The medications tamoxifen or raloxifene may be used in an effort to prevent breast cancer in those who are at high risk of developing it. Surgical removal of both breasts is another preventive measure in some high risk women. In those who have been diagnosed with cancer, several treatments may be used, including surgery, radiation therapy, chemotherapy, hormonal therapy, and targeted therapy. Types of surgery vary from breast-conserving surgery to mastectomy. Breast reconstruction may take place at the time of surgery or at a later date. In those in whom the cancer has spread to other parts of the body, treatments are mostly aimed at improving quality of life and comfort.
+Outcomes for breast cancer vary depending on the cancer type, the extent of disease, and the person's age. The five-year survival rates in the United States and the UK are over 90%. In developing countries, five-year survival rates are lower. Worldwide, breast cancer is the leading type of cancer in women, accounting for 25% of all cases. In 2018, it resulted in two million new cases and 627,000 deaths. It is more common in developed countries, and is more than 100 times more common in women than in men. For transgender people on gender-affirming hormone therapy, breast cancer is five times more common in cisgender women than in transgender men, and 46 times more common in transgender women than in cisgender men.
+
+Breast oncology is the specialization of oncology that focuses on breast cancer.
+
+Source: <https://en.wikipedia.org/wiki/Breast_cancer>. Text from Wikipedia, licensed CC BY-SA 4.0.

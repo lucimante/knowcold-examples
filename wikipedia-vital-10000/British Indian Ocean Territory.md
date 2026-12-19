@@ -1,0 +1,19 @@
+---
+title: "British Indian Ocean Territory"
+origin: "https://en.wikipedia.org/wiki/British_Indian_Ocean_Territory"
+author: "Wikipedia contributors"
+date: "2026-12-19"
+tags: ["wikipedia"]
+license: "CC BY-SA 4.0"
+attribution: "From the Wikipedia article \"British Indian Ocean Territory\", revision 1392073746, by its contributors (https://en.wikipedia.org/w/index.php?title=British_Indian_Ocean_Territory&action=history), under CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/). Only the introduction is kept."
+---
+
+# British Indian Ocean Territory
+
+The British Indian Ocean Territory (BIOT) is a British Overseas Territory situated in the Indian Ocean. The territory comprises the seven atolls of the Chagos Archipelago with over 1,000 individual islands, many very small, amounting to a total land area of 60 square kilometres (23 square miles). The largest and most southerly island is Diego Garcia, 27 square kilometres (10 square miles), the site of a Joint Military Facility of the United Kingdom and the United States. Official administration is remote from London, though the local capital is often regarded as being on Diego Garcia.
+Mauritius claims that the British government separated the Chagos Archipelago from Mauritius, creating a new colony, the British Indian Ocean Territory (BIOT). There are ongoing negotiations on this dispute.
+Since 1971, only personnel of the British and United States military and associated contractors have been legally allowed to live on the Chagos Islands. The forced removal of Chagossians from the Chagos Archipelago occurred between 1968 and 1973. The Chagossians, then numbering about 2,000 people, were expelled by the British government to Mauritius and Seychelles, even from the outlying islands far away from the military base on Diego Garcia. Despite calls from numerous human rights organisations, the British government has repeatedly denied Chagossians the right of return. In 2026, six Chagossians returned to Île du Coin in an attempt to reestablish a permanent settlement, without seeking government permission; their effort is being challenged in court. In March 2026, the BIOT Supreme Court ruled that the Chagossians had the right to live on the island; this ruling was overturned by the BIOT Court of Appeal in November 2026.
+Since the 1980s, the Government of Mauritius has sought to gain control over the Chagos Archipelago, which was separated from the then Crown Colony of Mauritius by the UK in 1965 to form the British Indian Ocean Territory. A 2019 advisory opinion of the International Court of Justice called for the islands to be given to Mauritius. Both the United Nations General Assembly and the International Tribunal for the Law of the Sea subsequently reached similar decisions. Negotiations between the UK and Mauritius began in 2022, and culminated in a 2024 understanding that the UK would cede the territory to Mauritius for possible resettlement while retaining the joint US-UK military base on Diego Garcia. While the ICJ and UN have supported decolonization of the islands, the UN Committee on the Elimination of Racial Discrimination has expressed "deep concern" at the terms of the deal, indicating that it does not go far enough to allow Chagossian people to exercise their cultural rights and preserve their cultural heritage, and that it forbids Chagossian settlements on the island of Diego Garcia.
+A treaty was signed on 22 May 2025 that would formally transfer sovereignty of the territory to Mauritius once ratified, with the Diego Garcia military base remaining under British control during a 99-year lease. Following backlash from United States President Donald Trump in 2026, ratification has been suspended.
+
+Source: <https://en.wikipedia.org/wiki/British_Indian_Ocean_Territory>. Text from Wikipedia, licensed CC BY-SA 4.0.

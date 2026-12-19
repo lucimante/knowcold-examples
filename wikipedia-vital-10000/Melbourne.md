@@ -1,0 +1,19 @@
+---
+title: "Melbourne"
+origin: "https://en.wikipedia.org/wiki/Melbourne"
+author: "Wikipedia contributors"
+date: "2026-12-19"
+tags: ["wikipedia"]
+license: "CC BY-SA 4.0"
+attribution: "From the Wikipedia article \"Melbourne\", revision 1391905422, by its contributors (https://en.wikipedia.org/w/index.php?title=Melbourne&action=history), under CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/). Only the introduction is kept."
+---
+
+# Melbourne
+
+Melbourne ( MEL-bərn, locally [ˈmæɫbən] ; Boonwurrung/Woiwurrung: Narrm or Naarm)  is the capital and most populous city of the Australian state of Victoria and the second-most populous city in Australia. The city's name generally refers to a 9,993-square-kilometre (3,858 sq mi) area, comprising an urban agglomeration of 30 local government areas. The name is also used specifically to refer to the local government area, also named the City of Melbourne, whose administrative area is centred on the Melbourne central business district and some immediate surrounds.
+As of June 2025, the population of the city was 5.435 million, or 19% of the population of Australia. The city occupies much of the northern and eastern coastlines of Port Phillip Bay, it is claimed to be the southernmost city in the world with a population exceeding one million. Its inhabitants are known as "Melburnians".
+The area of Melbourne has been home to Aboriginal Victorians for over 40,000 years. Of the five peoples of the Kulin nation, the traditional custodians of the land encompassing Melbourne are the Boonwurrung, Woiwurrung and the Wurundjeri peoples. In 1803, a short-lived British penal settlement was established at Port Phillip, then part of the Colony of New South Wales. Melbourne was founded in 1835 with the arrival of free settlers from Van Diemen's Land (modern-day Tasmania). It was incorporated as a Crown settlement in 1837 and named after the then Prime Minister of the United Kingdom, William Lamb, 2nd Viscount Melbourne. Declared a city by Queen Victoria in 1847, it became the capital of the newly separated Colony of Victoria in 1851. During the 1850s Victorian gold rush, the city entered a lengthy boom period that, by the late 1880s, had transformed it into one of the largest and wealthiest metropolises in both Australia and the world. After the federation of Australia in 1901, Melbourne served as the interim seat of government of the new nation until Canberra became the permanent capital in 1927.
+Today, Melbourne is a leading financial centre in the Asia-Pacific region, ranking 28th globally in the 2024 Global Financial Centres Index. The city's eclectic architecture blends Victorian-era structures, such as the World Heritage–listed Royal Exhibition Building, with a large skyline. Landmarks include the Melbourne Cricket Ground and the National Gallery of Victoria. Noted for its cultural heritage, the city gave rise to Australian rules football, Australian impressionism and Australian cinema, and is known for its street art, live music and theatre scenes. It hosts major annual sporting events, such as the Australian Grand Prix and the Australian Open Grand Slam, and also hosted the 1956 Summer Olympics. Melbourne ranked as the world's most liveable city on The Economist's measure for much of the 2010s. It was also voted the world's best city by Time Out in 2026.
+Melbourne Airport is the second-busiest airport in Australia and the Port of Melbourne is the nation's busiest seaport. Its main metropolitan rail terminus is Flinders Street station and its main regional rail and road coach terminus is Southern Cross station. It also has Australia's most extensive freeway network and the largest urban tram network in the world.
+
+Source: <https://en.wikipedia.org/wiki/Melbourne>. Text from Wikipedia, licensed CC BY-SA 4.0.

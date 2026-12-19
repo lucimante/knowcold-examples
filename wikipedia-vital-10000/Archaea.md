@@ -1,0 +1,19 @@
+---
+title: "Archaea"
+origin: "https://en.wikipedia.org/wiki/Archaea"
+author: "Wikipedia contributors"
+date: "2026-12-19"
+tags: ["wikipedia"]
+license: "CC BY-SA 4.0"
+attribution: "From the Wikipedia article \"Archaea\", revision 1391886144, by its contributors (https://en.wikipedia.org/w/index.php?title=Archaea&action=history), under CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/). Only the introduction is kept."
+---
+
+# Archaea
+
+Archaea (  ar-KEE-ə) is a domain of organisms. Traditionally, Archaea included only its prokaryotic members, but has since been found to be paraphyletic, as eukaryotes are likely to have evolved from archaea. Even though the domain Archaea cladistically includes eukaryotes, the term archaea (sing. archaeon  ar-KEE-on; from Ancient Greek  ἀρχαῖον arkhaîon 'ancient') in English still generally refers specifically to prokaryotic members of Archaea.
+Archaea were initially classified as bacteria, receiving the name archaebacteria (, in the Archaebacteria kingdom), but this taxonomic approach has fallen out of use. Archaeal cells have unique properties distinguishing them from Bacteria and Eukaryota, including: cell membranes made of ether-linked lipids; metabolisms such as methanogenesis; and a unique motility structure known as an archaellum. Archaea are further divided into multiple recognized phyla. Classification is difficult because most have not been isolated in a laboratory and have been identified only by their gene sequences in environmental samples. They have not been observed to produce endospores.
+
+Archaea are often similar to bacteria in size and shape, although a few have very different shapes, such as the flat, square cells of Haloquadratum walsbyi. Despite this, archaea possess genes and several metabolic pathways that are more closely related to those of eukaryotes, notably for the enzymes involved in transcription and translation. Other aspects of archaeal biochemistry are unique, such as their reliance on ether lipids in their cell membranes, including archaeols. Archaea use more diverse energy sources than eukaryotes, ranging from organic compounds such as sugars, to ammonia, metal ions or even hydrogen gas. The salt-tolerant halobacteria use sunlight as an energy source, and other species of archaea fix carbon (autotrophy), but unlike cyanobacteria, no known species of archaea does both. Archaea reproduce asexually by binary fission, fragmentation, or budding; unlike bacteria, no known species of Archaea form endospores. The first observed archaea were extremophiles, living in extreme environments such as hot springs and salt lakes with no other organisms. Improved molecular detection tools led to the discovery of archaea in almost every habitat, including soil, oceans, and marshlands. Archaea are particularly numerous in the oceans, and the archaea in plankton may be one of the most abundant groups of organisms on the planet.
+Archaea are a major part of Earth's life. They are part of the microbiota of all organisms. In the human microbiome, they are important in the gut, mouth, and on the skin. Their morphological, metabolic, and geographical diversity permits them to play multiple ecological roles: carbon fixation; nitrogen cycling; organic compound turnover; and maintaining microbial symbiotic and syntrophic communities, for example. As of 2024, only one species of archaea has been found to be parasitic; many are mutualists or commensals, such as the methanogens (methane-producers) that inhabit the gastrointestinal tract in humans and ruminants, where their vast numbers facilitate digestion. Methanogens are used in biogas production and sewage treatment, while biotechnology exploits enzymes from extremophile archaea that can endure high temperatures and organic solvents.
+
+Source: <https://en.wikipedia.org/wiki/Archaea>. Text from Wikipedia, licensed CC BY-SA 4.0.

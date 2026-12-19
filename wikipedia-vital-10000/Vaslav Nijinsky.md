@@ -1,0 +1,15 @@
+---
+title: "Vaslav Nijinsky"
+origin: "https://en.wikipedia.org/wiki/Vaslav_Nijinsky"
+author: "Wikipedia contributors"
+date: "2026-12-19"
+tags: ["wikipedia"]
+license: "CC BY-SA 4.0"
+attribution: "From the Wikipedia article \"Vaslav Nijinsky\", revision 1390343575, by its contributors (https://en.wikipedia.org/w/index.php?title=Vaslav_Nijinsky&action=history), under CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/). Only the introduction is kept."
+---
+
+# Vaslav Nijinsky
+
+Vaslav or Vatslav Fomich Nijinsky (12 March 1889/1890 – 8 April 1950) was a Russian ballet dancer and choreographer of Polish ancestry. He is regarded as the greatest male dancer of the early 20th century. He is often associated with the Ballets Russes and its impresario Sergei Diaghilev, for which he choreographed such influential ballets as L'après-midi d'un faune (1912), Le Sacre du Printemps (1913), Jeux (1913), and Till Eulenspiegel (1916). He was celebrated for his virtuosity and for the depth and intensity of his characterizations. He could dance en pointe, a rare skill among male dancers at the time, and was admired for his seemingly gravity-defying leaps.
+
+Source: <https://en.wikipedia.org/wiki/Vaslav_Nijinsky>. Text from Wikipedia, licensed CC BY-SA 4.0.

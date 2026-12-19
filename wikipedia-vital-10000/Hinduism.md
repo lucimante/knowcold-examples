@@ -1,0 +1,18 @@
+---
+title: "Hinduism"
+origin: "https://en.wikipedia.org/wiki/Hinduism"
+author: "Wikipedia contributors"
+date: "2026-12-19"
+tags: ["wikipedia"]
+license: "CC BY-SA 4.0"
+attribution: "From the Wikipedia article \"Hinduism\", revision 1392077796, by its contributors (https://en.wikipedia.org/w/index.php?title=Hinduism&action=history), under CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/). Only the introduction is kept."
+---
+
+# Hinduism
+
+Hinduism (  HIN-doo-iz-əm) is an umbrella term for a range of Indian religious and spiritual traditions (sampradayas), unified by adherence to Dharma, a cosmic order maintained by its followers through rituals and righteous living, as expounded in the Vedas. The word Hindu originated as an exonym, and while Hinduism has been called the oldest surviving religion in the world, it is also described since the 19th century by the term Sanātana Dharma (lit. 'eternal dharma'). Vaidika Dharma (lit. 'Vedic dharma') and Arya Dharma (lit. 'Noble dharma') are historical endonyms for Hinduism.
+Hinduism encompasses diverse systems of thought, marked by a range of shared concepts that discuss theology, mythology, and other topics in textual sources. Hindu texts have been classified into Śruti (lit. 'heard') and Smṛti (lit. 'remembered'). The major Hindu scriptures are the Vedas, the Upanishads, the Puranas, the Ramayana, the Mahabharata (including the Bhagavad Gita), and the Agamas. Prominent themes in Hindu beliefs include karma (action, intent and consequences), saṃsāra (the cycle of death and rebirth) and the four Puruṣārthas, proper goals or aims of human life, namely: dharma (ethics/duties), artha (prosperity/work), kama (desires/passions) and moksha (liberation/emancipation from passions and ultimately saṃsāra). Hindu religious practices include devotion (bhakti), worship (puja), sacrificial rites (yajna), meditation (dhyana), and Yoga. Hinduism has no central doctrinal authority and many Hindus do not claim to belong to any denomination. However, scholarly studies recognise four major denominations: Vaishnavism, Shaivism, Shaktism, and Smartism. The six Āstika schools of Hindu philosophy that recognise the authority of the Vedas are: Sankhya, Yoga, Nyaya, Vaisheshika, Mīmāṃsā, and Vedanta.
+While the traditional Itihasa-Purana and its derived Epic-Puranic chronology present Hinduism as a tradition existing for thousands of years, scholars regard Hinduism as a fusion or synthesis of Brahmanical orthopraxy with various Indian cultures, having diverse roots and no specific founder. This Hindu synthesis emerged after the Vedic period, between c. 500 to 200 BCE, and c. 300 CE, in the period of the second urbanisation and the early classical period of Hinduism when the epics and the first Purānas were composed. It flourished in the medieval period, with the decline of Buddhism in India. Since the 19th century, modern Hinduism, influenced by Western culture, has acquired a great appeal in the West, notably reflected in the popularisation of Yoga and various sects such as Transcendental Meditation and ISKCON (Hare Krishna movement).
+Hinduism is the world's third-largest religion and is considered the largest ethnic religion, having approximately 1.17 billion followers, or around 15% of the global population, known as Hindus; located in India, Nepal, Mauritius, and in Bali, Indonesia. Significant numbers of Hindu communities are found in South Asia, Southeast Asia, Caribbean, Middle East, North America, Europe, Africa, Australia and Oceania.
+
+Source: <https://en.wikipedia.org/wiki/Hinduism>. Text from Wikipedia, licensed CC BY-SA 4.0.

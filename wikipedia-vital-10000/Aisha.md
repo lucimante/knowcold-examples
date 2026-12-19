@@ -1,0 +1,18 @@
+---
+title: "Aisha"
+origin: "https://en.wikipedia.org/wiki/Aisha"
+author: "Wikipedia contributors"
+date: "2026-12-19"
+tags: ["wikipedia"]
+license: "CC BY-SA 4.0"
+attribution: "From the Wikipedia article \"Aisha\", revision 1388652053, by its contributors (https://en.wikipedia.org/w/index.php?title=Aisha&action=history), under CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/). Only the introduction is kept."
+---
+
+# Aisha
+
+Aisha bint Abi Bakr (c. 614 CE – July 678) was the third and youngest wife of Islamic prophet Muhammad. After Muhammad's death, she was politically active during the Rashidun Caliphate and stands out as a prominent female figure of the period.
+A muhadditha and political figure, Aisha played a significant role in early Islamic history, both during Muhammad's life and after his death. She is regarded in Sunni tradition as intelligent, inquisitive, and scholarly, and is often described as Muhammad's most beloved wife after Khadija bint Khuwaylid. She contributed to the transmission of Muhammad's teachings and remained active in the Muslim community for 44 years after his death. Aisha is credited with narrating over 2,000 hadiths, covering not only aspects of Muhammad's personal life but also legal, ritual, and theological subjects such as inheritance, pilgrimage, prayer, and eschatology. Her intellectual abilities and knowledge of poetry, medicine, and Islamic jurisprudence were praised by early scholars, including al-Zuhri and her student Urwa ibn al-Zubayr.
+In addition to her scholarly contributions, Aisha was involved in the religious, social, and political affairs of the early Muslim community. During the caliphates of Abu Bakr (her father), Umar, Uthman, and Ali, she engaged in public discourse, transmitted religious knowledge, and took part in major events, including the Battle of the Camel. Her participation in such matters was notable given the limited public roles generally held by women at the time. In Sunni Islam, she is revered as a leading scholar, hadith transmitter, and teacher of several companions and the tabi'in, while in Shia Islam, she is viewed critically for her opposition to Ali.
+Aisha's reported age at marriage has become a subject of modern debate and criticism. Most early Islamic sources state that she was nine years old when the marriage was consummated. This has led to criticism of Muhammad based on contemporary views and laws on the age of consent. In Islamic literature, the young age of her marriage did not draw any significant discourse; nonetheless, scholars Denise Spellberg and Kecia Ali find the very mention of her age to be atypical of early Muslim biographers, and hypothesize a connotation to her virginity and, more than that, religious purity.
+
+Source: <https://en.wikipedia.org/wiki/Aisha>. Text from Wikipedia, licensed CC BY-SA 4.0.

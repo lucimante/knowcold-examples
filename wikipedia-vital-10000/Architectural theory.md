@@ -1,0 +1,15 @@
+---
+title: "Architectural theory"
+origin: "https://en.wikipedia.org/wiki/Architectural_theory"
+author: "Wikipedia contributors"
+date: "2026-12-19"
+tags: ["wikipedia"]
+license: "CC BY-SA 4.0"
+attribution: "From the Wikipedia article \"Architectural theory\", revision 1387701368, by its contributors (https://en.wikipedia.org/w/index.php?title=Architectural_theory&action=history), under CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/). Only the introduction is kept."
+---
+
+# Architectural theory
+
+Architectural theory is the act of thinking, discussing, and writing about architecture. Architectural theory is taught in all architecture schools and is practiced by the world's leading architects. Some forms that architecture theory takes are the lecture or dialogue, the treatise or book, and the paper project or competition entry. Architectural theory is often didactic, and theorists tend to stay close to or work from within schools. It has existed in some form since antiquity, and as publishing became more common, architectural theory gained an increased richness. Books, magazines, and journals published an unprecedented number of works by architects and critics in the 20th century. As a result, styles and movements formed and dissolved much more quickly than the relatively enduring modes in earlier history. It is to be expected that the use of the internet will further the discourse on architecture in the 21st century.
+
+Source: <https://en.wikipedia.org/wiki/Architectural_theory>. Text from Wikipedia, licensed CC BY-SA 4.0.

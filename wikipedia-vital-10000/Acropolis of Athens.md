@@ -1,0 +1,16 @@
+---
+title: "Acropolis of Athens"
+origin: "https://en.wikipedia.org/wiki/Acropolis_of_Athens"
+author: "Wikipedia contributors"
+date: "2026-12-19"
+tags: ["wikipedia"]
+license: "CC BY-SA 4.0"
+attribution: "From the Wikipedia article \"Acropolis of Athens\", revision 1390303834, by its contributors (https://en.wikipedia.org/w/index.php?title=Acropolis_of_Athens&action=history), under CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/). Only the introduction is kept."
+---
+
+# Acropolis of Athens
+
+The Acropolis of Athens (Ancient Greek: Ἡ Ἀκρόπολις τῶν Ἀθηνῶν, romanized: Hē Akropolis tōn Athēnōn; Modern Greek: Η Ακρόπολη των Αθηνών, romanized: I Akrópoli ton Athinón) is an ancient citadel located on a rocky outcrop above the city of Athens, Greece, and contains the remains of several ancient buildings of great architectural and historical significance, the most famous being the Parthenon. The word Acropolis is from Greek  ἄκρον (akron) 'highest point, extremity' and  πόλις (polis) 'city'. The term acropolis is generic and there are many other acropoleis in Greece. During ancient times the Acropolis of Athens was also more properly known as Cecropia (Κεκροπία), after the legendary serpent-man Cecrops, the supposed first Athenian king.
+While there is evidence that the hill was inhabited as early as the 4th millennium BC, it was Pericles (c. 495–429 BC) in the fifth century BC who coordinated the construction of the buildings whose present remains are the site's most important ones, including the Parthenon, the Propylaea, the Erechtheion and the Temple of Athena Nike. The Parthenon and the other buildings were seriously damaged during the 1687 siege by the Venetians during the Morean War when gunpowder being stored by the Turkish rulers in the Parthenon was hit by a Venetian bombardment and exploded.
+
+Source: <https://en.wikipedia.org/wiki/Acropolis_of_Athens>. Text from Wikipedia, licensed CC BY-SA 4.0.

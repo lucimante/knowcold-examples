@@ -1,0 +1,18 @@
+---
+title: "Squid"
+origin: "https://en.wikipedia.org/wiki/Squid"
+author: "Wikipedia contributors"
+date: "2026-12-19"
+tags: ["wikipedia"]
+license: "CC BY-SA 4.0"
+attribution: "From the Wikipedia article \"Squid\", revision 1387468817, by its contributors (https://en.wikipedia.org/w/index.php?title=Squid&action=history), under CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/). Only the introduction is kept."
+---
+
+# Squid
+
+A squid (pl. squid) is a mollusc with an elongated soft body, large eyes, eight arms, and two tentacles in the orders Myopsida, Oegopsida, and Bathyteuthida (though many other molluscs within the broader Neocoleoidea are also called squid despite not strictly fitting these criteria). Like all other cephalopods, squid have a distinct head, bilateral symmetry, and a mantle. They are mainly soft-bodied, like octopuses, but have a small internal skeleton in the form of a rod-like gladius or pen, made of chitin.
+Squid diverged from other cephalopods during the Jurassic and radiated at the beginning of the Late Cretaceous, and occupy a similar role to teleost fish as open-water predators of similar size and behaviour. They play an important role in the open-water food web. The two long tentacles are used to grab prey and the eight arms to hold and control it. The beak then cuts the food into suitable size chunks for swallowing. Many squids are rapid swimmers, moving by jet propulsion, and largely locate their prey by sight. Some species are less active, especially those inhabiting the deep sea; the colossal squid belongs to one such group, the glass squids. They are among the most intelligent of invertebrates, with groups of Humboldt squid having been observed hunting cooperatively. They are preyed on by sharks, other fish, sea birds, seals and cetaceans, particularly the specialized sperm whales.
+Squid can change colour for camouflage and signalling. Some species are bioluminescent, using their light for counter-illumination camouflage, while many species can eject a cloud of ink to distract predators.
+Squid are used for human consumption with commercial fisheries in Japan, the Mediterranean, the southwestern Atlantic, the eastern Pacific and elsewhere. They are used in cuisines around the world, often known as "calamari". Squid have featured in literature since classical times, especially in tales of giant squid and sea monsters.
+
+Source: <https://en.wikipedia.org/wiki/Squid>. Text from Wikipedia, licensed CC BY-SA 4.0.

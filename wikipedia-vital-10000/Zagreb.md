@@ -1,0 +1,17 @@
+---
+title: "Zagreb"
+origin: "https://en.wikipedia.org/wiki/Zagreb"
+author: "Wikipedia contributors"
+date: "2026-12-19"
+tags: ["wikipedia"]
+license: "CC BY-SA 4.0"
+attribution: "From the Wikipedia article \"Zagreb\", revision 1392265669, by its contributors (https://en.wikipedia.org/w/index.php?title=Zagreb&action=history), under CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/). Only the introduction is kept."
+---
+
+# Zagreb
+
+Zagreb ( ZAH-greb; Croatian: [zǎːɡreb] ) is the capital and largest city of Croatia. It is in the north of the country, along the Sava River, at the southern slopes of the Medvednica mountain. Zagreb stands near the international border between Croatia and Slovenia at an elevation of approximately 158 m (518 ft) above sea level. At the 2021 census, the city itself had a population of 767,131, while the population of the Zagreb metropolitan area is 1,086,528.
+The oldest settlement in the vicinity of the city was the Roman Andautonia, in today's Šćitarjevo. The historical record of the name "Zagreb" dates from 1134, in reference to the foundation of the settlement at Kaptol in 1094. Zagreb became a free royal city in 1242. In 1851, Janko Kamauf became Zagreb's first mayor. Zagreb has special status as a Croatian administrative division—it comprises a consolidated city-county (but separate from Zagreb County), and is administratively subdivided into 17 city districts. Most of the city districts lie at a low elevation along the valley of the river Sava, whereas northern and northeastern city districts, such as Podsljeme and Sesvete districts are spread out across the foothills of the Medvednica mountain, making the city's geography rather diverse. The city spans about 30 km from east to west, while stretching about 20 km from north to south. Zagreb ranks as a global city, with a 'Beta-' rating from the Globalization and World Cities Research Network.
+The transport connections, concentration of industry, and scientific and research institutions and industrial tradition underlie Zagreb's leading economic position in Croatia. Zagreb is the seat of the central government, administrative bodies, and almost all government ministries. Almost all of the largest Croatian companies, media, and scientific institutions have their headquarters in the city. Zagreb is the most important transport hub in Croatia: here Central Europe, the Mediterranean and Southeast Europe meet, making the Zagreb area the centre of the road, rail and air networks of Croatia. It is a city known for its diverse economy, high quality of living, museums, sporting, and entertainment events. Major branches of Zagreb's economy include high-tech industries and the service sector.
+
+Source: <https://en.wikipedia.org/wiki/Zagreb>. Text from Wikipedia, licensed CC BY-SA 4.0.

@@ -1,0 +1,17 @@
+---
+title: "Paul Samuelson"
+origin: "https://en.wikipedia.org/wiki/Paul_Samuelson"
+author: "Wikipedia contributors"
+date: "2026-12-19"
+tags: ["wikipedia"]
+license: "CC BY-SA 4.0"
+attribution: "From the Wikipedia article \"Paul Samuelson\", revision 1390384739, by its contributors (https://en.wikipedia.org/w/index.php?title=Paul_Samuelson&action=history), under CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/). Only the introduction is kept."
+---
+
+# Paul Samuelson
+
+Paul Anthony Samuelson (May 15, 1915 – December 13, 2009) was an American economist who was the first American to win the Nobel Memorial Prize in Economic Sciences. When awarding the prize in 1970, the Swedish Royal Academies stated that he "has done more than any other contemporary economist to raise the level of scientific analysis in economic theory".
+Samuelson was one of the most influential economists of the latter half of the 20th century. In 1996, he was awarded the National Medal of Science. Samuelson considered mathematics to be the "natural language" for economists and contributed significantly to the mathematical foundations of economics with his book Foundations of Economic Analysis. He was author of the best-selling economics textbook of all time: Economics: An Introductory Analysis, first published in 1948. It was the second American textbook that attempted to explain the principles of Keynesian economics.
+Samuelson served as an advisor to President John F. Kennedy and President Lyndon B. Johnson, and was a consultant to the United States Treasury, the Bureau of the Budget and the President's Council of Economic Advisers. Samuelson wrote a weekly column for Newsweek magazine along with Chicago School economist Milton Friedman, where they represented opposing sides: Samuelson, as a self described "Cafeteria Keynesian", claimed taking the Keynesian perspective but only accepting what he felt was good in it. By contrast, Friedman represented the monetarist perspective. Together with Henry Wallich, their 1967 columns earned the magazine a Gerald Loeb Special Award in 1968.
+
+Source: <https://en.wikipedia.org/wiki/Paul_Samuelson>. Text from Wikipedia, licensed CC BY-SA 4.0.

@@ -1,0 +1,18 @@
+---
+title: "Thoroughbred"
+origin: "https://en.wikipedia.org/wiki/Thoroughbred"
+author: "Wikipedia contributors"
+date: "2026-12-19"
+tags: ["wikipedia"]
+license: "CC BY-SA 4.0"
+attribution: "From the Wikipedia article \"Thoroughbred\", revision 1387936731, by its contributors (https://en.wikipedia.org/w/index.php?title=Thoroughbred&action=history), under CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/). Only the introduction is kept."
+---
+
+# Thoroughbred
+
+The Thoroughbred is a horse breed developed for horse racing. Although the word thoroughbred is sometimes used to refer to any breed of purebred horse, it technically refers only to the Thoroughbred breed. Thoroughbreds are considered "hot-blooded" horses that are known for their agility, speed, and spirit.
+The Thoroughbred was developed in 17th- and 18th-century England, when native mares were crossbred with imported stallions of Arabian, Barb, and Turkoman breeding. All modern Thoroughbreds can trace their pedigrees to three stallions originally imported into England in the 17th and 18th centuries, and to a larger number of foundation mares of mostly English breeding. During the 18th and 19th centuries, the Thoroughbred breed spread throughout the world; they were imported into North America starting in 1730 and into Australia, Europe, Japan and South America during the 19th century. Millions of Thoroughbreds exist today, and around 100,000 foals are registered each year worldwide.
+Thoroughbreds are used mainly for racing, but are also bred for other riding disciplines such as show jumping, combined training, dressage, polo, and fox hunting. They are also commonly crossbred to create new breeds or to improve existing ones, and have been influential in the creation of the Quarter Horse, Standardbred, Anglo-Arabian, and various warmblood breeds.
+Thoroughbred racehorses perform with maximum exertion, which has resulted in high accident rates and health problems such as bleeding from the lungs. Other health concerns include low fertility, abnormally small hearts, and a small hoof-to-body-mass ratio. There are several theories for the reasons behind the prevalence of accidents and health problems in the Thoroughbred breed, and research on the subject is ongoing.
+
+Source: <https://en.wikipedia.org/wiki/Thoroughbred>. Text from Wikipedia, licensed CC BY-SA 4.0.

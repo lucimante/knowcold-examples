@@ -1,0 +1,17 @@
+---
+title: "Acid rain"
+origin: "https://en.wikipedia.org/wiki/Acid_rain"
+author: "Wikipedia contributors"
+date: "2026-12-19"
+tags: ["wikipedia"]
+license: "CC BY-SA 4.0"
+attribution: "From the Wikipedia article \"Acid rain\", revision 1390407783, by its contributors (https://en.wikipedia.org/w/index.php?title=Acid_rain&action=history), under CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/). Only the introduction is kept."
+---
+
+# Acid rain
+
+Acid rain is rain or any other form of precipitation that is unusually acidic, meaning that it has elevated levels of hydrogen ions (low pH). Most water, including drinking water, has a neutral pH that exists between 6.5 and 8.5, but acid rain has a pH level lower than this and ranges from 4–5 on average. The more acidic the acid rain is, the lower its pH is. Acid rain can have harmful effects on plants, aquatic animals, and infrastructure. Acid rain is caused by emissions of sulfur dioxide and nitrogen oxide, which react with the water molecules in the atmosphere to produce sulfuric and nitric acids.
+Acid rain has been shown to have adverse impacts on forests, freshwaters, soils, microbes, insects and aquatic life-forms. In ecosystems, persistent acid rain negatively affects tree bark, leaving trees more susceptible to environmental stressors such as drought, fire, solar radiation, frost and pest infestation. Acid rain is also capable of detrimenting soil composition by stripping it of nutrients such as calcium and magnesium which play a critical role in plant growth and maintaining healthy soil. In terms of human infrastructure, acid rain also causes the peeling of paint, corrosion of steel structures, and weathering of stone buildings and statues as well as having impacts on human health.
+Some governments, including those in Europe and North America, have made efforts since the 1970s to reduce the release of sulfur dioxide and nitrogen oxide into the atmosphere through air pollution regulations such as the US Clean Air Act and the EU Ambient Air Quality Directive. These efforts have had positive results due to the widespread research on acid rain starting in the 1960s and the publicized information on its harmful effects. The main source of sulfur and nitrogen compounds that result in acid rain are anthropogenic, but nitrogen oxides can also be produced naturally by lightning strikes and sulfur dioxide is produced by volcanic eruptions.
+
+Source: <https://en.wikipedia.org/wiki/Acid_rain>. Text from Wikipedia, licensed CC BY-SA 4.0.

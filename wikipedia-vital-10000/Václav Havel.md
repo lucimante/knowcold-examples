@@ -1,0 +1,18 @@
+---
+title: "Václav Havel"
+origin: "https://en.wikipedia.org/wiki/V%C3%A1clav_Havel"
+author: "Wikipedia contributors"
+date: "2026-12-19"
+tags: ["wikipedia"]
+license: "CC BY-SA 4.0"
+attribution: "From the Wikipedia article \"Václav Havel\", revision 1387371761, by its contributors (https://en.wikipedia.org/w/index.php?title=V%C3%A1clav_Havel&action=history), under CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/). Only the introduction is kept."
+---
+
+# Václav Havel
+
+Václav Havel (Czech: [ˈvaːt͡slav ˈɦavɛl] ; 5 October 1936 – 18 December 2011) was a Czech statesman, author, poet, playwright, and dissident. Havel served as the last president of Czechoslovakia from 1989 until 1992, prior to the dissolution of Czechoslovakia on 31 December, before he became the first president of the Czech Republic from 1993 to 2003. He was the first democratically elected president of either country after the fall of communism. As a writer of Czech literature, he is known for his plays, essays and memoirs.
+His educational opportunities having been limited by his bourgeois background under the Czechoslovak Socialist Republic, Havel first rose to prominence as a playwright. In works such as The Garden Party and The Memorandum, Havel used an absurdist style to criticize the Communist system. After participating in the Prague Spring and being blacklisted after the Warsaw Pact invasion of Czechoslovakia, he became more politically active and helped found several dissident initiatives, including Charter 77 and the Committee for the Defense of the Unjustly Prosecuted. His political activities brought him under the surveillance of the StB secret police, and he spent several periods as a political prisoner, the longest of his imprisoned terms being nearly four years, between 1979 and 1983.
+Havel's Civic Forum party played a major role in the Velvet Revolution that toppled the Communist system in Czechoslovakia in 1989. He assumed the presidency shortly thereafter, and was re-elected in a landslide the following year and after Slovak independence in 1993. Havel was instrumental in dismantling the Warsaw Pact and enlargement of NATO membership eastward. Many of his stances and policies were controversial domestically, such as his opposition to Slovak independence, condemnation of the treatment of Sudeten Germans and their mass expulsion from Czechoslovakia after World War II, and granting of general amnesty to all those imprisoned under the Communist era. By the end of his presidency, he enjoyed greater popularity abroad than at home. Havel continued his life as a public intellectual after his presidency, launching several initiatives including the Prague Declaration on European Conscience and Communism, the VIZE 97 Foundation, and the Forum 2000 annual conference.
+Havel's political philosophy was one of anti-consumerism, humanitarianism, environmentalism, civil activism, and direct democracy. He supported the Czech Green Party from 2004 until his death. He received numerous accolades during his lifetime, including the Presidential Medal of Freedom, the Gandhi Peace Prize, the Philadelphia Liberty Medal, the Order of Canada, the Four Freedoms Award, the Ambassador of Conscience Award, and the Hanno R. Ellenbogen Citizenship Award. The 2012–2013 academic year at the College of Europe was named in his honour. He is considered by some to be one of the most important intellectuals of the 20th century. The international airport in Prague was renamed Václav Havel Airport Prague in 2012.
+
+Source: <https://en.wikipedia.org/wiki/V%C3%A1clav_Havel>. Text from Wikipedia, licensed CC BY-SA 4.0.

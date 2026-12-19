@@ -1,0 +1,21 @@
+---
+title: "Metal"
+origin: "https://en.wikipedia.org/wiki/Metal"
+author: "Wikipedia contributors"
+date: "2026-12-19"
+tags: ["wikipedia"]
+license: "CC BY-SA 4.0"
+attribution: "From the Wikipedia article \"Metal\", revision 1389865399, by its contributors (https://en.wikipedia.org/w/index.php?title=Metal&action=history), under CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/). Only the introduction is kept."
+---
+
+# Metal
+
+A metal (from Ancient Greek  μέταλλον (métallon) 'mine, quarry, metal') is a material that, when polished or fractured, shows a lustrous appearance, and conducts electricity and heat relatively well. Metals are typically ductile (can be drawn into a wire) and malleable (can be shaped via hammering or pressing).
+A metal may be a chemical element, such as iron, an alloy, such as stainless steel, or a molecular compound, such as polymeric sulfur nitride. The general science of metals is called metallurgy, a subtopic of materials science; aspects of their electronic and thermal properties are also within the scope of condensed matter physics and solid-state chemistry, as it is a multidisciplinary topic. In colloquial use, materials such as steel alloys are referred to as metals, while others, such as polymers, wood, or ceramics are nonmetallic materials.
+Modern understanding of the properties of metals begins with a energy-diagram concept developed for solids called a Fermi surface. This surface in energy space separates the filled orbitals from unfilled orbitals and energy at separation is called the Fermi level. Metals have electrons available at the Fermi level, as opposed to nonmetallic materials which do not.
+A metal conducts electricity at a temperature of absolute zero, which is a consequence of delocalized states at the Fermi energy. Many elements and compounds become metallic under high pressures; for example, iodine gradually becomes a metal at a pressure between 40 and 170 thousand times atmospheric.
+When discussing the periodic table and some chemical properties, the term metal is often used to denote those elements which in pure form and at standard conditions are metals in the sense of electrical conduction mentioned above. The related term metallic may also be used for types of dopant atoms or alloying elements.
+The strength and resilience of some metals have led to their frequent use in, for example, high-rise building and bridge construction, as well as most vehicles, many home appliances, tools, pipes, and railroad tracks. Precious metals were historically used as coinage, but in the modern era, coinage metals have extended to at least 23 of the chemical elements. There is also extensive use of multi-element metals such as titanium nitride or degenerate semiconductors in the semiconductor industry.
+The history of refined metals is thought to begin with the use of copper about 11,000 years ago. Gold, silver, iron (as meteoric iron), lead, and brass were likewise in use before the first known appearance of bronze in the fifth millennium BCE. Subsequent developments include the production of early forms of steel; the discovery of sodium—the first light metal—in 1809; the rise of modern alloy steels; and, since the end of World War II, the development of more sophisticated alloys.
+
+Source: <https://en.wikipedia.org/wiki/Metal>. Text from Wikipedia, licensed CC BY-SA 4.0.

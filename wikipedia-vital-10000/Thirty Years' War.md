@@ -1,0 +1,18 @@
+---
+title: "Thirty Years' War"
+origin: "https://en.wikipedia.org/wiki/Thirty_Years'_War"
+author: "Wikipedia contributors"
+date: "2026-12-19"
+tags: ["wikipedia"]
+license: "CC BY-SA 4.0"
+attribution: "From the Wikipedia article \"Thirty Years' War\", revision 1392381598, by its contributors (https://en.wikipedia.org/w/index.php?title=Thirty_Years%27_War&action=history), under CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/). Only the introduction is kept."
+---
+
+# Thirty Years' War
+
+The Thirty Years' War, fought primarily in Central Europe between 1618 and 1648, was one of the most destructive conflicts in European history. An estimated 4.5 to 8 million soldiers and civilians died from the effects of battle, famine, or disease, with parts of Germany reporting population declines of more than 50%. Related conflicts include the Eighty Years' War, the War of the Mantuan Succession, the Franco–Spanish War, the Torstenson War, and Portuguese Restoration War.
+Its causes derived from religious conflict within the Holy Roman Empire, sparked by the 16th-century Reformation. The 1555 Peace of Augsburg attempted to resolve this by dividing the empire into Catholic and Lutheran states, but was later destabilised by the expansion of Protestantism beyond these boundaries. Combined with disagreements over the limits of imperial authority, religion was thus an important factor in starting the war. However, its scope and extent were largely the consequence of external drivers such as the French–Habsburg rivalry and the Dutch Revolt.
+The war began in 1618, when the Catholic Emperor Ferdinand II was replaced as king of Bohemia by the Protestant Frederick V of the Palatinate. Although Frederick was swiftly deposed, his participation meant fighting expanded into the Palatinate. Their strategic importance drew in the Dutch Republic and the Spanish Empire, then engaged in the Eighty Years' War, while the acquisition of imperial territories gave rulers like Christian IV of Denmark and Gustavus Adolphus of Sweden incentives to intervene. These factors, together with fears the Protestant religion itself was under threat, transformed an internal dynastic dispute into a wider conflict.
+The period from 1618 to 1635 was primarily a civil war within the Holy Roman Empire, which largely ended with the Peace of Prague. However, France's entry into the war in alliance with Sweden turned the empire into one theatre of a wider struggle with their Habsburg rivals, Emperor Ferdinand III and Spain. Fighting ended with the 1648 Peace of Westphalia, whose terms included greater autonomy for states like Bavaria and Saxony, Swedish territorial gains in northern Germany, as well as Spain's acceptance of Dutch independence.
+
+Source: <https://en.wikipedia.org/wiki/Thirty_Years'_War>. Text from Wikipedia, licensed CC BY-SA 4.0.

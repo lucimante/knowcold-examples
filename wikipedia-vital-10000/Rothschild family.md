@@ -1,0 +1,16 @@
+---
+title: "Rothschild family"
+origin: "https://en.wikipedia.org/wiki/Rothschild_family"
+author: "Wikipedia contributors"
+date: "2026-12-19"
+tags: ["wikipedia"]
+license: "CC BY-SA 4.0"
+attribution: "From the Wikipedia article \"Rothschild family\", revision 1390556534, by its contributors (https://en.wikipedia.org/w/index.php?title=Rothschild_family&action=history), under CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/). Only the introduction is kept."
+---
+
+# Rothschild family
+
+The Rothschild family (Hebrew: משפחת רוטשילד) is a wealthy Ashkenazi Jewish noble banking family originally from Frankfurt, Germany. The family's documented history starts in 16th-century Frankfurt; its name is derived from the family house, Rothschild, built by Isaak Elchanan Bacharach in Frankfurt in 1567. The family rose to prominence with Mayer Amschel Rothschild (1744–1812), a court factor to the German Landgraves of Hesse-Kassel in the Free City of Frankfurt, Holy Roman Empire, who established his banking business in the 1760s. Unlike most previous court factors, Rothschild managed to bequeath his wealth and establish an international banking family through his five sons, who established businesses in Paris, Frankfurt, London, Vienna, and Naples. The family was elevated to noble rank in the Holy Roman Empire and the United Kingdom. The only subsisting branches of the family are the French and British ones.
+During the 19th century, the Rothschild family possessed the largest private fortune in the world, as well as in modern world history. The Rothschild family dominated international finance in Europe between the 1820s and the 1870s, when their hegemony over European finance was broken by joint-stock banks. The family's wealth declined over the 20th century and was divided among many descendants. Today, their assets cover a diverse range of sectors, including financial services, real estate, mining, energy, agriculture, and winemaking. The family is additionally involved in philanthropic endeavours and funds nonprofits. Many examples of the family's rural architecture exist across northwestern Europe. The Rothschild family has frequently been the subject of antisemitic conspiracy theories.
+
+Source: <https://en.wikipedia.org/wiki/Rothschild_family>. Text from Wikipedia, licensed CC BY-SA 4.0.

@@ -1,0 +1,19 @@
+---
+title: "John J. Pershing"
+origin: "https://en.wikipedia.org/wiki/John_J._Pershing"
+author: "Wikipedia contributors"
+date: "2026-12-19"
+tags: ["wikipedia"]
+license: "CC BY-SA 4.0"
+attribution: "From the Wikipedia article \"John J. Pershing\", revision 1389881734, by its contributors (https://en.wikipedia.org/w/index.php?title=John_J._Pershing&action=history), under CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/). Only the introduction is kept."
+---
+
+# John J. Pershing
+
+John Joseph Pershing (13 September 1860 – 15 July 1948), nicknamed "Black Jack", was a senior United States Army officer. He served as the commander of the American Expeditionary Forces (AEF) during World War I from 1917 to 1920. In addition to leading the AEF to victory in World War I, Pershing served as a mentor to many in the generation of generals who led the Army during World War II, including George C. Marshall, Dwight D. Eisenhower, Omar Bradley, Lesley J. McNair, George S. Patton, and Douglas MacArthur.
+During his command in World War I, Pershing resisted British and French demands that American forces be integrated with their armies, essentially as replacement units, and insisted that the AEF would operate as a single unit under his command, although some American units fought under British and Australian command, notably in the Battle of Hamel and the breaching of the Hindenburg Line at St Quentin Canal, precipitating the final German collapse. Pershing also allowed (at that time segregated) American all-black units to be integrated with the French Army.
+Pershing's soldiers first saw serious battle at Cantigny, Chateau-Thierry, and Belleau Wood on 1–26 June 1918, and Soissons on 18–22 July 1918. To speed up the arrival of American troops, they embarked for France leaving heavy equipment behind, and used British and French tanks, artillery, airplanes and other munitions. In September 1918 at St. Mihiel, the First Army was directly under Pershing's command; it overwhelmed the salient – the encroachment into Allied territory – that the German Army had held for three years. For the Meuse-Argonne Offensive, Pershing shifted roughly 600,000 American soldiers to the heavily defended forests of the Argonne, keeping his divisions engaged in hard fighting for 47 days, alongside the French. The Allied Hundred Days Offensive, of which the Argonne fighting was part, contributed to Germany calling for an armistice. Pershing was of the opinion that the war should continue and that all of Germany should be occupied in an effort to permanently destroy German militarism.
+Pershing is the only American to be promoted in his own lifetime to General of the Armies, the highest possible rank in the United States Army. Allowed to select his own insignia, Pershing chose to continue using four stars in either silver or gold. Some of his tactics have been criticized both by other commanders at the time and by modern historians. His reliance on costly frontal assaults, long after other Allied armies had abandoned such tactics, has been blamed for causing unnecessarily high American casualties.
+Pershing was also criticized by some historians for his actions on the day of armistice as the commander of the American Expeditionary Force. Pershing did not approve of the armistice, and despite knowing of the imminent ceasefire, he did not tell his commanders to suspend any new offensive actions or assaults in the final few hours of the war. In total, there were nearly 11,000 casualties (3,500 American), dead, missing, or injured during 11 November, the final day of the war, which exceeded the D-Day casualty counts of 6 June 1944. Pershing maintained that he had followed the orders of his superior, Ferdinand Foch; Congress found that no one was culpable.
+
+Source: <https://en.wikipedia.org/wiki/John_J._Pershing>. Text from Wikipedia, licensed CC BY-SA 4.0.

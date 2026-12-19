@@ -1,0 +1,17 @@
+---
+title: "George Orwell"
+origin: "https://en.wikipedia.org/wiki/George_Orwell"
+author: "Wikipedia contributors"
+date: "2026-12-19"
+tags: ["wikipedia"]
+license: "CC BY-SA 4.0"
+attribution: "From the Wikipedia article \"George Orwell\", revision 1392308142, by its contributors (https://en.wikipedia.org/w/index.php?title=George_Orwell&action=history), under CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/). Only the introduction is kept."
+---
+
+# George Orwell
+
+Eric Arthur Blair (25 June 1903 – 21 January 1950) was an English novelist, poet, essayist, journalist, and critic who wrote under the pen name of George Orwell. His work is characterised by lucid prose, social criticism, opposition to all totalitarianism (both authoritarian communism and fascism), and support of democratic socialism.
+Orwell is best known for his allegorical novella Animal Farm (1945) and the dystopian novel Nineteen Eighty-Four (1949), although his works also encompass literary criticism, poetry, fiction and polemical journalism. His non-fiction works, including The Road to Wigan Pier (1937), documenting his experience of working-class life in industrial Northern England, and Homage to Catalonia (1938), an account of his experiences soldiering for the Republican faction of the Spanish Civil War (1936–1939), are as critically respected as his essays on politics, literature, language and culture.
+Orwell's work remains influential in both popular and political culture, with the adjective "Orwellian"—describing totalitarian and authoritarian social practices—becoming part of the English language, as are many of his neologisms, such as "Big Brother", "Thought Police", "Room 101", "Newspeak", "memory hole", "doublethink", and "thoughtcrime". In 2008, The Times named Orwell the second-greatest British writer since 1945.
+
+Source: <https://en.wikipedia.org/wiki/George_Orwell>. Text from Wikipedia, licensed CC BY-SA 4.0.

@@ -1,0 +1,18 @@
+---
+title: "Birth"
+origin: "https://en.wikipedia.org/wiki/Birth"
+author: "Wikipedia contributors"
+date: "2026-12-19"
+tags: ["wikipedia"]
+license: "CC BY-SA 4.0"
+attribution: "From the Wikipedia article \"Birth\", revision 1389268305, by its contributors (https://en.wikipedia.org/w/index.php?title=Birth&action=history), under CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/). Only the introduction is kept."
+---
+
+# Birth
+
+Birth is the act or process of bearing or bringing forth offspring, also referred to in technical contexts as parturition. In mammals, the process is initiated by hormones which cause the muscular walls of the uterus to contract, expelling the fetus at a developmental stage when it is ready to feed and breathe. In humans, this process is known as childbirth.
+In some species, the offspring is precocial and can move around almost immediately after birth but in others, it is altricial and completely dependent on parenting.
+In marsupials, the fetus is born at a very immature stage after a short gestation and develops further in its mother's womb  pouch.
+It is not only mammals that give birth. Some reptiles, amphibians, fish and invertebrates carry their developing young inside them. Some of these are ovoviviparous, with the eggs being hatched inside the mother's body, and others are viviparous, with the embryo developing inside their body, as in the case of mammals.
+
+Source: <https://en.wikipedia.org/wiki/Birth>. Text from Wikipedia, licensed CC BY-SA 4.0.

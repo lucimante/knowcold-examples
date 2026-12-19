@@ -1,0 +1,19 @@
+---
+title: "Plasticity (physics)"
+origin: "https://en.wikipedia.org/wiki/Plasticity_(physics)"
+author: "Wikipedia contributors"
+date: "2026-12-19"
+tags: ["wikipedia"]
+license: "CC BY-SA 4.0"
+attribution: "From the Wikipedia article \"Plasticity (physics)\", revision 1330281926, by its contributors (https://en.wikipedia.org/w/index.php?title=Plasticity_%28physics%29&action=history), under CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/). Only the introduction is kept."
+---
+
+# Plasticity (physics)
+
+In physics and materials science, plasticity (also known as plastic deformation) is the ability of a solid material to undergo permanent deformation, a non-reversible change of shape in response to applied forces. For example, a solid piece of metal being bent or pounded into a new shape displays plasticity as permanent changes occur within the material itself. In engineering, the transition from elastic behavior to plastic behavior is known as yielding.
+Plastic deformation is observed in most materials, particularly metals, soils, rocks, concrete, and foams. However, the physical mechanisms that cause plastic deformation can vary widely.  At a crystalline scale, plasticity in metals is usually a consequence of dislocations. Such defects are relatively rare in most crystalline materials, but are numerous in some and part of their crystal structure; in such cases, plastic crystallinity can result. In brittle materials such as rock, concrete and bone, plasticity is caused predominantly by slip at microcracks. In cellular materials such as liquid foams or biological tissues, plasticity is mainly a consequence of bubble or cell rearrangements, notably T1 processes.
+For many ductile metals, tensile loading applied to a sample will cause it to behave in an elastic manner.  Each increment of load is accompanied by a proportional increment in extension. When the load is removed, the piece returns to its original size.  However, once the load exceeds a threshold – the yield strength – the extension increases more rapidly than in the elastic region; now when the load is removed, some degree of extension will remain.
+Elastic deformation, however, is an approximation and its quality depends on the time frame considered and loading speed. If, as indicated in the graph opposite, the deformation includes elastic deformation, it is also often referred to as "elasto-plastic deformation" or "elastic-plastic deformation".
+Perfect plasticity is a property of materials to undergo irreversible deformation without any increase in stresses or loads.  Plastic materials that have been hardened by prior deformation, such as cold forming, may need increasingly higher stresses to deform further.  Generally, plastic deformation is also dependent on the deformation speed, i.e. higher stresses usually have to be applied to increase the rate of deformation. Such materials are said to deform visco-plastically.
+
+Source: <https://en.wikipedia.org/wiki/Plasticity_(physics)>. Text from Wikipedia, licensed CC BY-SA 4.0.

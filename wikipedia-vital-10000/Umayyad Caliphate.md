@@ -1,0 +1,18 @@
+---
+title: "Umayyad Caliphate"
+origin: "https://en.wikipedia.org/wiki/Umayyad_Caliphate"
+author: "Wikipedia contributors"
+date: "2026-12-19"
+tags: ["wikipedia"]
+license: "CC BY-SA 4.0"
+attribution: "From the Wikipedia article \"Umayyad Caliphate\", revision 1391539644, by its contributors (https://en.wikipedia.org/w/index.php?title=Umayyad_Caliphate&action=history), under CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/). Only the introduction is kept."
+---
+
+# Umayyad Caliphate
+
+The Umayyad Caliphate, or the Umayyad Empire (US: ; Arabic: ٱلْخِلَافَة ٱلْأُمَوِيَّة, romanized: al-Khilāfa al-Umawiyya), was the second Islamic caliphate, ruled by the Umayyad dynasty from 661 to 750. It succeeded the Rashidun Caliphate, whose third caliph, Uthman ibn Affan (r. 644–656), was also a member of the Umayyad clan. The Umayyad family established hereditary rule under Mu'awiya ibn Abi Sufyan, the long-time governor of Syria, who became caliph in 661 after emerging victorious in the First Fitna. Syria served as the caliphate's metropolitan province thereafter, with Damascus as its capital.
+Umayyad authority was later challenged in the Second Fitna, during which the Sufyanid line of Mu'awiya (which includes only the first three Umayyad caliphs) was replaced in 684 by Marwan ibn al-Hakam, who founded the Marwanid line that became the ruling Umayyad house henceforth. His eldest son and successor Abd al-Malik ibn Marwan restored Umayyad control over the Caliphate after defeating the Zubayrids in 692. Abd al-Malik made key reforms to the administrative structure of the caliphate, including the centralization of caliphal power, the restructuring of the military, and policies of Arabization and Islamization within the bureaucracy.
+The Umayyads advanced the early Muslim conquests, conquering the Maghreb, the Iberian Peninsula, Central Asia and Sindh. At its greatest extent, the Umayyad Caliphate covered an area of 11,000,000–15,000,000 km2 (4,300,000–5,790,000 sq mi), making it one of the largest empires in history. However, the constant warfare exhausted the caliphate's resources, while revolts and tribal rivalries weakened it from within. In 750, the Abbasids overthrew Caliph Marwan II, and most of the Umayyad family were slain. But in 756, Abd al-Rahman I, a grandson of Caliph Hisham ibn Abd al-Malik, established an independent state in al-Andalus with its capital at Córdoba, which became a major center of science, medicine, philosophy and invention during the Islamic Golden Age.
+The Umayyads ruled over a vast multiethnic and multicultural population. Christians, who still constituted a majority of the caliphate's population, and Jews were allowed to practice their own religion in exchange for the payment of jizya, from which Muslims were exempt. Muslims were required to pay the zakat, which was explicitly collected for the purposes of charity and for the benefit of Muslims or Muslim converts. Under the early Umayyad caliphs, prominent administrative positions were held by Christians, some of whom belonged to families that had served under the Byzantines. The employment of Christians was part of a broader policy of religious toleration that was necessitated by the presence of large Christian populations in the conquered provinces, including in their heartland of Syria. This policy also helped to increase Mu'awiya's popularity and solidified Syria as his power base. The Umayyad era is often considered the formative period of Islamic art and architecture.
+
+Source: <https://en.wikipedia.org/wiki/Umayyad_Caliphate>. Text from Wikipedia, licensed CC BY-SA 4.0.

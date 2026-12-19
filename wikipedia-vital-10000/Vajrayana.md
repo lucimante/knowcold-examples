@@ -1,0 +1,18 @@
+---
+title: "Vajrayana"
+origin: "https://en.wikipedia.org/wiki/Vajrayana"
+author: "Wikipedia contributors"
+date: "2026-12-19"
+tags: ["wikipedia"]
+license: "CC BY-SA 4.0"
+attribution: "From the Wikipedia article \"Vajrayana\", revision 1386170579, by its contributors (https://en.wikipedia.org/w/index.php?title=Vajrayana&action=history), under CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/). Only the introduction is kept."
+---
+
+# Vajrayana
+
+Vajrayāna (Sanskrit: वज्रयान, lit. 'Diamond Vehicle or Thunderbolt Vehicle'), otherwise known as Mantrayāna ("Mantra Vehicle"), Guhyamantrayāna ("Secret Mantra Vehicle"), Tantrayāna ("Tantra Vehicle"), Indo-Tibetan Buddhism, Tantric Buddhism, and Esoteric Buddhism, is a vehicle of the Mahāyāna Buddhist tradition that emphasizes esoteric practices and rituals aimed at rapid spiritual awakening. Emerging between the 5th and 7th centuries CE in medieval India, Vajrayāna Buddhism incorporates a range of techniques, including the use of mantras (sacred sounds), dhāraṇīs (mnemonic codes), mudrās (symbolic hand gestures), mandalās (spiritual diagrams), and the visualization of deities and Buddhas. These practices are designed to transform ordinary experiences into spiritual paths toward enlightenment and liberation, often by engaging with aspects of desire and aversion in a ritualized context.
+A distinctive feature of Vajrayāna Buddhism is its emphasis on esoteric transmission, where teachings are passed directly from teacher (guru or vajrācārya) to student through initiation ceremonies. Tradition asserts that these teachings have been passed down through an unbroken lineage going back to the historical Buddha (c. the 5th century BCE), sometimes via other Buddhas or bodhisattvas (e.g., Vajrapani). This lineage-based transmission ensures the preservation of the purity and effectiveness of the teachings. Practitioners often engage in deity yoga, a meditative practice where one visualizes oneself as a deity embodying enlightened qualities to transform one's perception of reality. The tradition also acknowledges the role of feminine energy, venerating female Buddhas and ḍākiṇīs (spiritual beings), and sometimes incorporates practices that challenge conventional norms to transcend dualistic thinking.
+Vajrayāna has given rise to various sub-traditions across Asia. In Tibet, it evolved into Tibetan Buddhism, which became the dominant spiritual tradition, integrating local beliefs and practices. In Japan, it influenced Shingon Buddhism, established by Kūkai, emphasizing the use of mantras and rituals. Chinese Esoteric Buddhism also emerged, blending Vajrayāna practices with existing Chinese Buddhist traditions; however, this is no longer a separate sect and has mostly mixed in with normal exoteric Buddhism. Each of these traditions adapted Vajrayāna principles to its cultural context while maintaining core esoteric practices aimed at achieving enlightenment.
+Central to Vajrayāna symbolism is the vajra, a ritual implement representing indestructibility and irresistible force, embodying the union of transcendental wisdom and compassion. Practitioners often use the vajra in conjunction with a bell during rituals, symbolizing the integration of male and female principles. The tradition also employs rich visual imagery, including mudrās, complex mandalās, and depictions of wrathful deities that serve as meditation aids to help practitioners internalize spiritual concepts and confront inner obstacles on the path to enlightenment.
+
+Source: <https://en.wikipedia.org/wiki/Vajrayana>. Text from Wikipedia, licensed CC BY-SA 4.0.

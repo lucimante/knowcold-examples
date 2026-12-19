@@ -1,0 +1,37 @@
+{
+  "name": "Wikipedia's 1,000 vital articles",
+  "description": "The introduction of each of about 1,000 articles that Wikipedia's editors list as the most vital: history, science, people, places, arts and everyday life.",
+  "files": 999,
+  "date": "2026-12-19",
+  "source": "https://en.wikipedia.org/wiki/Wikipedia:Vital_articles",
+  "list_pages": [
+    {
+      "page": "Wikipedia:Vital articles/Level 3",
+      "revision": 1392358036
+    }
+  ],
+  "license": "CC BY-SA 4.0",
+  "index_exclude": [
+    "README.md"
+  ],
+  "suggested_searches": [
+    {
+      "search": "what makes a loaf puff up",
+      "target": "Bread",
+      "passage": "high-pressure aeration, which creates the gas bubbles that fluff up bread",
+      "file": "Bread.md"
+    },
+    {
+      "search": "a harmless jab that trains your body's defenses",
+      "target": "Vaccine",
+      "passage": "The agent stimulates the immune system to recognize the agent as a threat",
+      "file": "Vaccine.md"
+    },
+    {
+      "search": "digging up ruins to see how people once lived",
+      "target": "Archaeology",
+      "passage": "The discipline involves surveying, excavation and eventually analysis of data collected, to learn more about the past.",
+      "file": "Archaeology.md"
+    }
+  ]
+}

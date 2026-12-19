@@ -1,0 +1,18 @@
+---
+title: "Tobacco smoking"
+origin: "https://en.wikipedia.org/wiki/Tobacco_smoking"
+author: "Wikipedia contributors"
+date: "2026-12-19"
+tags: ["wikipedia"]
+license: "CC BY-SA 4.0"
+attribution: "From the Wikipedia article \"Tobacco smoking\", revision 1391347315, by its contributors (https://en.wikipedia.org/w/index.php?title=Tobacco_smoking&action=history), under CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/). Only the introduction is kept."
+---
+
+# Tobacco smoking
+
+Tobacco smoking is the practice of burning tobacco and the absorption of the resulting smoke into one's body. The smoke may be inhaled, as is done with cigarettes, or released from the mouth, as is done with pipes and cigars. The practice is believed to have begun as early as 5000–3000 BC in Mesoamerica and South America. Tobacco was introduced to Eurasia in the 17th century by European colonists, where it followed common trade routes. The practice encountered criticism from its first import into the Western world onward but embedded itself in certain strata of several societies before becoming widespread upon the introduction of automated cigarette-rolling apparatus.
+Smoking is the most common method of consuming tobacco, and tobacco is the most common substance smoked. The agricultural product is often mixed with additives and then combusted. The resulting smoke, which contains various active substances, the most significant of which is the addictive psychostimulant drug nicotine (a compound naturally found in tobacco), is absorbed through the alveoli in the lungs or the oral mucosa. Many substances in cigarette smoke, chiefly nicotine, trigger chemical reactions in nerve endings, which heighten heart rate, alertness and reaction time, among other things. Dopamine and endorphins are released, which are often associated with pleasure, leading to addiction.
+German scientists identified a link between smoking and lung cancer in the late 1920s, leading to the first anti-smoking campaign in modern history, albeit one truncated by the collapse of Nazi Germany at the end of World War II. In 1950, British researchers demonstrated a clear relationship between smoking and cancer. Evidence continued to mount in the 1960s, which prompted political action against the practice. Rates of consumption since 1965 in the developed world have either peaked or declined. However, they continue to climb in the developing world. As of 2008 to 2010, tobacco is used by about 49% of men and 11% of women aged 15 or older in fourteen low-income and middle-income countries (Bangladesh, Brazil, China, Egypt, India, Mexico, Philippines, Russia, Thailand, Turkey, Ukraine, Uruguay, and Vietnam), with about 80% of this usage in the form of smoking. The gender gap tends to be less pronounced in lower age groups. According to the World Health Organization, 8 million annual deaths are caused by tobacco smoking.
+Many smokers begin during adolescence or early adulthood. A 2009 study of first smoking experiences of seventh-grade students found out that the most common factor leading students to smoke is cigarette advertisements. Smoking by parents, siblings, and friends also encourages students to smoke. During the early stages, a combination of perceived pleasure acting as positive reinforcement and desire to respond to social peer pressure may offset the unpleasant symptoms of initial use, which typically include nausea and coughing. After an individual has smoked for some years, the avoidance of nicotine withdrawal symptoms and negative reinforcement become the key motivations to continue.
+
+Source: <https://en.wikipedia.org/wiki/Tobacco_smoking>. Text from Wikipedia, licensed CC BY-SA 4.0.

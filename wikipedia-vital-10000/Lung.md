@@ -1,0 +1,18 @@
+---
+title: "Lung"
+origin: "https://en.wikipedia.org/wiki/Lung"
+author: "Wikipedia contributors"
+date: "2026-12-19"
+tags: ["wikipedia"]
+license: "CC BY-SA 4.0"
+attribution: "From the Wikipedia article \"Lung\", revision 1384668034, by its contributors (https://en.wikipedia.org/w/index.php?title=Lung&action=history), under CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/). Only the introduction is kept."
+---
+
+# Lung
+
+The lungs are the primary organs of the respiratory system in many animals, including humans. In mammals and most other tetrapods, two lungs are located near the backbone on either side of the heart. Their function in the respiratory system is to extract oxygen from the atmosphere and transfer it into the bloodstream, and to release carbon dioxide from the bloodstream into the atmosphere, in a process of gas exchange. Respiration is driven by different muscular systems in different species. Mammals, reptiles and birds use their musculoskeletal systems to support and foster breathing. In early tetrapods, air was driven into the lungs by the pharyngeal muscles via buccal pumping, a mechanism still seen in amphibians. In humans, the primary muscle that drives breathing is the diaphragm. The lungs also provide airflow that makes vocalisation including speech possible.
+Humans have two lungs, a right lung and a left lung. They are situated within the thoracic cavity of the chest. The right lung is bigger than the left, and the left lung shares space in the chest with the heart. The lungs together weigh approximately 1.3 kilograms (2.9 lb), and the right is heavier. The lungs are part of the lower respiratory tract that begins at the trachea and branches into the bronchi and bronchioles, which receive air breathed in via the conducting zone. These divide until air reaches microscopic alveoli, where gas exchange takes place. Together, the lungs contain approximately 2,400 kilometers (1,500 mi) of airways and 300 to 500 million alveoli. Each lung is enclosed within a pleural sac of two pleurae which allows the inner and outer walls to slide over each other whilst breathing takes place, without much friction. The inner visceral pleura divides each lung as fissures into sections called lobes. The right lung has three lobes and the left has two. The lobes are further divided into bronchopulmonary segments and lobules. The lungs have a unique blood supply, receiving deoxygenated blood sent from the heart to receive oxygen (the pulmonary circulation) and a separate supply of oxygenated blood (the bronchial circulation).
+The tissue of the lungs can be affected by several respiratory diseases including pneumonia and lung cancer. Chronic diseases such as chronic obstructive pulmonary disease and emphysema can be related to smoking or exposure to harmful substances. Diseases such as bronchitis can also affect the respiratory tract. Medical terms related to the lung often begin with pulmo-, from the Latin pulmonarius (of the lungs) as in pulmonology, or with pneumo- (from Greek πνεύμων "lung") as in pneumonia.
+In embryonic development, the lungs begin to develop as an outpouching of the foregut, a tube which goes on to form the upper part of the digestive system. When the lungs are formed the fetus is held in the fluid-filled amniotic sac and so they do not function to breathe. Blood is also diverted from the lungs through the ductus arteriosus. At birth however, air begins to pass through the lungs, and the diversionary duct closes so that the lungs can begin to respire.
+
+Source: <https://en.wikipedia.org/wiki/Lung>. Text from Wikipedia, licensed CC BY-SA 4.0.

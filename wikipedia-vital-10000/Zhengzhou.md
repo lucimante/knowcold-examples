@@ -1,0 +1,19 @@
+---
+title: "Zhengzhou"
+origin: "https://en.wikipedia.org/wiki/Zhengzhou"
+author: "Wikipedia contributors"
+date: "2026-12-19"
+tags: ["wikipedia"]
+license: "CC BY-SA 4.0"
+attribution: "From the Wikipedia article \"Zhengzhou\", revision 1391164089, by its contributors (https://en.wikipedia.org/w/index.php?title=Zhengzhou&action=history), under CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/). Only the introduction is kept."
+---
+
+# Zhengzhou
+
+Zhengzhou, previously romanized as Chengchow, is the capital and the largest city of Henan Province, China. With a population of 12.6 million people in 2021, it is China's 11th largest city by population. Zhengzhou is situated in north-central Henan Province at the eastern foothills of the Xiong'er Mountains and on the southern bank of the Yellow River; where its valley widens into the North China Plain. Zhengzhou is a major city within the Zhongyuan region, an area that has been continuously inhabited for over 4,000 years, and is considered a cradle of Chinese civilization. It is one of China's nine national central cities, serving as a major political, economic and transport hub. The Zhengzhou metropolitan area, including Zhengzhou and Kaifeng, is the core area of the Central Plains Economic Zone.
+Originally an early Shang dynasty urban center, the area that is now Zhengzhou was the site of the Shang capital Áo (隞) or Bó (亳) (c. 1600-1046 BC). Following the Shang dynasty, Zhengzhou remained an important regional city due to its strategic location on the North China Plains, and the city first became the seat of a prefectural administration in 587 CE in the Sui dynasty. In the Republican period, Nationalist forces breached the dikes at Huayuankou in June 1938, north of Zhengzhou, to hinder the Japanese advance during the Second Sino-Japanese War. The resulting flood inundated large areas of Henan, Anhui and Jiangsu provinces; the Yellow River did not return to its original course until 1947.
+In the 1990s, following China's reform and opening up supported by Deng Xiaoping, Zhengzhou's economy expanded rapidly: its gross domestic product grew from ¥2.03 billion in 1978 to over ¥100 billion by 2003. As state monopoly reforms progressed throughout this decade, Zhengzhou pioneered commercial reforms among inland regions, with numerous wholesale markets forming near railway freight stations to facilitate the growth of private enterprises. The city had a total GDP of 1.524 trillion (RMB) in 2025. It is the home of the Zhengzhou Commodity Exchange, the first futures exchange approved by the State Council of China in October 1990. The first Airport Economy Zone in China was established in Zhengzhou Airport Economy Zone. Zhengzhou has been classified as a Beta (global second-tier) city together with nine other cities in China, including Chongqing, Xiamen, Nanjing and Jinan by the Globalization and World Cities Research Network. Greater Zhengzhou was named as one of the 13 emerging megacities in China in a July 2012 report by the Economist Intelligence Unit, and was officially named as the eighth National Central City in 2017 by the central government in Beijing. The city holds the title of National Civilized City, and is also a National Famous Historical and Cultural City.
+
+Zhengzhou is also a major city for scientific research, often appearing among the world's top 60 cities as tracked by the Nature Index. The city is home to multiple institutes of higher education, notably Zhengzhou University, Henan University, Henan Agricultural University, Henan University of Chinese Medicine, and Henan University of Technology. There are two World Heritage Sites in Zhengzhou  and one UNESCO Global Geopark in Songshan, Dengfeng. The city is home to the headquarters of Yutong Bus, the largest bus manufacturer in the world by sales volume.
+
+Source: <https://en.wikipedia.org/wiki/Zhengzhou>. Text from Wikipedia, licensed CC BY-SA 4.0.

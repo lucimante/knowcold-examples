@@ -1,0 +1,17 @@
+---
+title: "Augustin-Jean Fresnel"
+origin: "https://en.wikipedia.org/wiki/Augustin-Jean_Fresnel"
+author: "Wikipedia contributors"
+date: "2026-12-19"
+tags: ["wikipedia"]
+license: "CC BY-SA 4.0"
+attribution: "From the Wikipedia article \"Augustin-Jean Fresnel\", revision 1385607123, by its contributors (https://en.wikipedia.org/w/index.php?title=Augustin-Jean_Fresnel&action=history), under CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/). Only the introduction is kept."
+---
+
+# Augustin-Jean Fresnel
+
+Augustin-Jean Fresnel (10 May 1788 – 14 July 1827) was a French civil engineer and physicist whose research in optics led to the almost unanimous acceptance of the wave theory of light, fully supplanting Newton's corpuscular theory, from the late 1830s  until the end of the 19th century. He is perhaps better known for inventing the catadioptric (reflective/refractive) Fresnel lens and for pioneering the use of "stepped" lenses to extend the visibility of lighthouses, saving countless lives at sea. The simpler dioptric (purely refractive) stepped lens, first proposed by Count Buffon  and independently reinvented by Fresnel, is used in screen magnifiers and in condenser lenses for overhead projectors.
+Fresnel gave the first satisfactory explanation of diffraction by straight edges, including the first satisfactory wave-based explanation of rectilinear propagation. By further supposing that light waves are purely transverse, Fresnel explained the nature of polarization. He then worked on double refraction.
+Fresnel had a lifelong battle with tuberculosis, to which he succumbed at the age of 39. He lived just long enough to receive recognition from his peers, including (on his deathbed) the Rumford Medal of the Royal Society, and his name is ubiquitous in the modern terminology of optics and waves. After the wave theory of light was subsumed by Maxwell's electromagnetic theory in the 1860s, some attention was diverted from the magnitude of Fresnel's contribution. In the period between Fresnel's unification of physical optics and Maxwell's wider unification, a contemporary authority, Humphrey Lloyd, described Fresnel's transverse-wave theory as "the noblest fabric which has ever adorned the domain of physical science, Newton's system of the universe alone excepted".
+
+Source: <https://en.wikipedia.org/wiki/Augustin-Jean_Fresnel>. Text from Wikipedia, licensed CC BY-SA 4.0.

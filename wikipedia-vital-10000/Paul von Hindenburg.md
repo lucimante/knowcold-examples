@@ -1,0 +1,18 @@
+---
+title: "Paul von Hindenburg"
+origin: "https://en.wikipedia.org/wiki/Paul_von_Hindenburg"
+author: "Wikipedia contributors"
+date: "2026-12-19"
+tags: ["wikipedia"]
+license: "CC BY-SA 4.0"
+attribution: "From the Wikipedia article \"Paul von Hindenburg\", revision 1391538591, by its contributors (https://en.wikipedia.org/w/index.php?title=Paul_von_Hindenburg&action=history), under CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/). Only the introduction is kept."
+---
+
+# Paul von Hindenburg
+
+Paul Ludwig Hans Anton von Beneckendorff und von Hindenburg (2 October 1847 – 2 August 1934) was a German military officer and statesman who led the Imperial German Army during World War I and later became President of Germany from 1925 until his death in 1934. Though ideologically opposed to Nazism, he played a key role in the Nazi seizure of power in 1933 through his appointment of Adolf Hitler as Chancellor of Germany.
+Hindenburg was born to a family of minor Prussian nobility in the Grand Duchy of Posen. Upon completing his education as a cadet, he enlisted in the Third Regiment of Foot Guards. In this unit, Hindenburg saw combat during the Austro-Prussian and Franco-Prussian wars. In 1873, he was admitted to the Prussian War College in Berlin, where he studied before being appointed to the General Staff Corps. In 1885, he was promoted to major and became a member of the German General Staff. After teaching at the War Academy, Hindenburg rose to the rank of lieutenant general by 1900. In 1911, he retired from the military.
+After World War I broke out in July 1914, Hindenburg was recalled and achieved fame on the Eastern Front as the victor of the Battle of Tannenberg. On 1 November 1914, he was promoted to field marshal and named commander of all German forces in the East. Hindenburg's continued success in battling the Russians ultimately made him a national hero and the center of an extensive personality cult. By 1916, his popularity had risen to the point that he replaced General Erich von Falkenhayn as Chief of the Great General Staff, the commander-in-chief of the German Army. Thereafter, he and his deputy, General Erich Ludendorff, took advantage of Kaiser Wilhelm II's immense delegation of authority to the Supreme Army Command to establish a de facto military dictatorship. Under their leadership, the German Empire secured Russia's defeat on the Eastern Front and achieved the largest advance on the Western Front seen since the early days of the war. However, Germany was eventually defeated in the Second Battle of the Marne and the Allies' Hundred Days Offensive. Following the armistice, Hindenburg stepped down as Chief of the Army General Staff before retiring again from the military in 1919.
+In 1925, Hindenburg returned to public life to become the second elected president of the Weimar Republic. Opposed to Hitler and the Nazi Party, Hindenburg nonetheless played a major role in the instability that resulted in their rise to power. After twice dissolving the Reichstag in 1932, Hindenburg reluctantly agreed in January 1933 to appoint Hitler as chancellor in coalition with the German National People's Party. In response to the February 1933 Reichstag fire, Hindenburg approved the Reichstag Fire Decree, which suspended various civil liberties. He likewise signed the Enabling Act of 1933, which gave the Nazi regime emergency powers. After Hindenburg died the following year, Hitler combined the presidency with the chancellery before declaring himself Führer (lit. 'Leader') of Germany and transforming the country into a totalitarian dictatorship.
+
+Source: <https://en.wikipedia.org/wiki/Paul_von_Hindenburg>. Text from Wikipedia, licensed CC BY-SA 4.0.

@@ -1,0 +1,18 @@
+---
+title: "Tuscany"
+origin: "https://en.wikipedia.org/wiki/Tuscany"
+author: "Wikipedia contributors"
+date: "2026-12-19"
+tags: ["wikipedia"]
+license: "CC BY-SA 4.0"
+attribution: "From the Wikipedia article \"Tuscany\", revision 1390213242, by its contributors (https://en.wikipedia.org/w/index.php?title=Tuscany&action=history), under CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/). Only the introduction is kept."
+---
+
+# Tuscany
+
+Tuscany ( TUSK-ə-nee; Italian: Toscana [tosˈkaːna]) is a region of central Italy. With a population of 3,659,222 in an area of 22,987.04 square kilometres (8,875.35 square miles), it is the 9th most populous and 5th-largest region of Italy. The capital and largest city is Florence.
+Tuscany is known for its landscapes, history, artistic legacy, and influence on high culture. It is regarded as the birthplace of the Italian Renaissance and of the foundations of the Italian language. The prestige established by Tuscan's use in literature by Dante Alighieri, Petrarch, Giovanni Boccaccio, Niccolò Machiavelli, and Francesco Guicciardini led to its adoption as the basis for elaboration of the language of culture throughout Italy. It has been home to many figures influential in the history of art and science, and contains well-known museums such as the Uffizi and the Palazzo Pitti. Tuscany is also known for its wines, including Chianti, Vino Nobile di Montepulciano, Morellino di Scansano, Brunello di Montalcino, and white Vernaccia di San Gimignano. Having a strong linguistic and cultural identity, it is sometimes considered "a nation within a nation".
+Tuscany is the second-most-popular Italian region for travelers in Italy, after Veneto. The main tourist spots are Florence, Pisa, San Gimignano, Siena and Lucca. Castiglione della Pescaia is the most visited seaside destination in the region, with seaside tourism accounting for approximately 40% of tourist arrivals. The Maremma region, the Chianti, Versilia, and Val d'Orcia are also internationally renowned and particularly popular among travelers.
+Eight Tuscan localities have been designated World Heritage Sites: the historic Centre of Florence (1982); the Cathedral square of Pisa (1987); the historical centre of San Gimignano (1990); the historical centre of Siena (1995); the historical centre of Pienza (1996); the Val d'Orcia (2004), the Medici Villas and Gardens (2013), and Montecatini Terme as part of the Great Spa Towns of Europe (2021). Tuscany has over 120 protected nature reserves, making Tuscany and its capital Florence popular tourist destinations. In 2018, Florence alone had over 5 million arrivals, making it the world's 51st most visited city.
+
+Source: <https://en.wikipedia.org/wiki/Tuscany>. Text from Wikipedia, licensed CC BY-SA 4.0.

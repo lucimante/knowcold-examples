@@ -1,0 +1,18 @@
+---
+title: "Evangelicalism"
+origin: "https://en.wikipedia.org/wiki/Evangelicalism"
+author: "Wikipedia contributors"
+date: "2026-12-19"
+tags: ["wikipedia"]
+license: "CC BY-SA 4.0"
+attribution: "From the Wikipedia article \"Evangelicalism\", revision 1392027871, by its contributors (https://en.wikipedia.org/w/index.php?title=Evangelicalism&action=history), under CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/). Only the introduction is kept."
+---
+
+# Evangelicalism
+
+Evangelicalism (), also called evangelical Christianity or evangelical Protestantism, is a worldwide, interdenominational movement within Protestant Christianity that emphasizes evangelism, or the preaching and spreading of the Christian gospel. The term evangelical is derived from the Koine Greek word εὐαγγέλιον (euangelion), meaning "good news," in reference to the message of salvation through Jesus Christ. Evangelicalism typically places a strong emphasis on personal conversion, often described as being "born again", and regards the Bible as the ultimate authority in matters of faith and practice. The definition and scope of evangelicalism are subjects of debate among theologians and scholars. Some critics argue that the term encompasses a wide and diverse range of beliefs and practices, making it difficult to define as a coherent or unified movement.
+The theological roots of evangelicalism can be traced to the Protestant Reformation in 16th-century Europe, which emphasized the authority of Scripture and the preaching of the gospel; historically, the term Evangelical referred to the Evangelical-Lutheran churches, which use this descriptor to emphasize "adherence to the pure evangelical or gospel doctrines, and to the Scriptures in general". The modern evangelical movement is generally dated to around 1734, influenced by theological currents such as Pietism, Puritanism, Quakerism, and Moravianism—notably the work of Nicolaus Zinzendorf and the Herrnhut community. Evangelicalism gained momentum during the First Great Awakening of the 1730s and 1740s, with figures like John Wesley and the early Methodists playing central roles.
+It has had a longstanding presence in the Anglosphere, particularly in the United Kingdom and the United States, before expanding globally in the 19th, 20th, and early 21st centuries. The movement grew substantially during the 18th and 19th centuries, notably through the series of religious revivals known as the Great Awakening in the United States and various revival movements and reform efforts in Britain. Today, evangelicals are found across many Protestant denominations and global contexts, without being confined to a single tradition. Notable evangelical leaders have included:     Nicolaus Zinzendorf, George Fox, John Wesley, George Whitefield, Jonathan Edwards, Billy Graham, Bill Bright, Harold Ockenga, Gudina Tumsa, John Stott, Francisco Olazábal, William J. Seymour, Luis Palau, Os Guinness and Martyn Lloyd-Jones.
+The World Evangelical Alliance claims 600 million believers in 2025, accounting for roughly one in four Christians. Evangelicals in the United States make up about a quarter of the population and represent the largest religious group. Evangelicalism is a transdenominational movement found across many Protestant denominations, including Reformed traditions such as Presbyterianism and Congregationalism, Anglicanism, Plymouth Brethren, Baptists, Methodism (especially in the Wesleyan–Arminian tradition), Lutheranism, Moravians, Free Church bodies, Mennonites, Quakers, Pentecostal and charismatic movements, and various non-denominational churches.
+
+Source: <https://en.wikipedia.org/wiki/Evangelicalism>. Text from Wikipedia, licensed CC BY-SA 4.0.

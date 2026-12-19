@@ -1,0 +1,18 @@
+---
+title: "Titian"
+origin: "https://en.wikipedia.org/wiki/Titian"
+author: "Wikipedia contributors"
+date: "2026-12-19"
+tags: ["wikipedia"]
+license: "CC BY-SA 4.0"
+attribution: "From the Wikipedia article \"Titian\", revision 1390175658, by its contributors (https://en.wikipedia.org/w/index.php?title=Titian&action=history), under CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/). Only the introduction is kept."
+---
+
+# Titian
+
+Tiziano Vecellio (Italian: [titˈtsjaːno veˈtʃɛlljo]; c. 1488/1490 – 27 August 1576), Latinized as Titianus, hence known in English as Titian (  TISH-ən), was an Italian Renaissance painter. The most important artist of Renaissance Venetian painting, he was born in Pieve di Cadore, near Belluno.
+Titian was one of the most versatile of Italian painters, equally adept with portraits, landscape backgrounds, and mythological and religious subjects. His painting methods, particularly in the application and use of colour, exerted a profound influence not only on painters of the late Italian Renaissance, but on future generations of Western artists.
+His career was successful from the start, and he became sought after by patrons, initially from Venice and its possessions, then joined by the north Italian princes, and finally the Habsburgs and the papacy. Along with Giorgione, he is considered a founder of the Venetian school of Italian Renaissance painting. In 1590, the painter and art theorist Giovanni Paolo Lomazzo described Titian as "the sun amidst small stars not only among the Italians but all the painters of the world".
+During his long life, Titian's artistic manner changed drastically, but he retained a lifelong interest in colour. Although his mature works may not contain the vivid, luminous tints of his early pieces, they are remarkable and original in their loose brushwork and subtlety of tone.
+
+Source: <https://en.wikipedia.org/wiki/Titian>. Text from Wikipedia, licensed CC BY-SA 4.0.

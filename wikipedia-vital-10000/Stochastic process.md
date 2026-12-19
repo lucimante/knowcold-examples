@@ -1,0 +1,18 @@
+---
+title: "Stochastic process"
+origin: "https://en.wikipedia.org/wiki/Stochastic_process"
+author: "Wikipedia contributors"
+date: "2026-12-19"
+tags: ["wikipedia"]
+license: "CC BY-SA 4.0"
+attribution: "From the Wikipedia article \"Stochastic process\", revision 1390799482, by its contributors (https://en.wikipedia.org/w/index.php?title=Stochastic_process&action=history), under CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/). Only the introduction is kept."
+---
+
+# Stochastic process
+
+In probability theory and related fields a stochastic () or random process is a mathematical object usually defined as a family of random variables in a probability space, where the index of the family often has the interpretation of time. Stochastic processes are widely used as mathematical models of systems and phenomena that appear to vary in a random manner. Examples include the growth of a bacterial population, an electrical current fluctuating due to thermal noise, or the movement of a gas molecule. Stochastic processes have applications in many disciplines such as biology, chemistry, ecology, neuroscience, physics, image processing, signal processing, control theory, information theory, computer science, and telecommunications. Furthermore, seemingly random changes in financial markets have motivated the extensive use of stochastic processes in finance.
+Applications and real-world phenomena have repeatedly motivated mathematicians to propose new stochastic processes. Two classic examples are the Wiener process (also called the Brownian motion process) and the Poisson process. Louis Bachelier used the Wiener process to model price changes on the Paris Bourse, while A. K. Erlang used the Poisson process to model the number of phone calls occurring in a given period of time. These two processes are widely treated as central to the theory of stochastic processes, and they were invented repeatedly and independently, both before and after Bachelier and Erlang, in different settings and countries.
+The term random function is also used to refer to a stochastic or random process, because a stochastic process can also be interpreted as a random element in a function space. The terms stochastic process and random process are used interchangeably, often with no specific mathematical space for the set that indexes the random variables. But often these two terms are used when the random variables are indexed by the integers or an interval of the real line. If the random variables are indexed by the Cartesian plane or some higher-dimensional Euclidean space, then the collection of random variables is usually called a random field instead. The values of a stochastic process are not always numbers and can be vectors or other mathematical objects.
+Based on their mathematical properties, stochastic processes can be grouped into various categories, which include random walks, martingales, Markov processes, Lévy processes, Gaussian processes, random fields, renewal processes, and branching processes. The study of stochastic processes uses mathematical knowledge and techniques from probability, calculus, linear algebra, set theory, and topology as well as branches of mathematical analysis such as real analysis, measure theory, Fourier analysis, and functional analysis. The theory of stochastic processes is considered to be an important contribution to mathematics and it continues to be an active topic of research for both theoretical reasons and applications.
+
+Source: <https://en.wikipedia.org/wiki/Stochastic_process>. Text from Wikipedia, licensed CC BY-SA 4.0.

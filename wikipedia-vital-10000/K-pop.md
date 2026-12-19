@@ -1,0 +1,20 @@
+---
+title: "K-pop"
+origin: "https://en.wikipedia.org/wiki/K-pop"
+author: "Wikipedia contributors"
+date: "2026-12-19"
+tags: ["wikipedia"]
+license: "CC BY-SA 4.0"
+attribution: "From the Wikipedia article \"K-pop\", revision 1387398259, by its contributors (https://en.wikipedia.org/w/index.php?title=K-pop&action=history), under CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/). Only the introduction is kept."
+---
+
+# K-pop
+
+K-pop (Korean: 케이팝; RR: Keipap; an abbreviation of "Korean popular music") is a form of popular music originating in South Korea. The music genre that the term is used to refer to colloquially emerged in the 1990s as a form of youth subculture, with Korean musicians influenced by Western dance music, hip-hop, R&B and rock. Today, K-pop commonly refers to the musical output of teen idol acts, chiefly girl groups and boy bands, who emphasize visual appeal and performance. As a pop genre, K-pop is characterized by its melodic quality and cultural hybridity.
+K-pop can trace its origins to "rap dance", a fusion of hip-hop, techno and rock popularized by the group Seo Taiji and Boys, whose experimentation helped to modernize South Korea's contemporary music scene in the early 1990s. Their popularity with teenagers led the music industry to focus on this demographic. Lee Soo-man of SM Entertainment, who developed the Korean idol system in the late 1990s, created H.O.T. and S.E.S., the "first generation" of K-pop. By the early 2000s, TVXQ and BoA had achieved success in Japan and gained traction for the genre overseas.
+In the 2010s, the Korean Wave and social media drove the international popularity of K-pop. In 2019, South Korea ranked sixth among music markets, led by artists BTS and Blackpink. The following year, South Korea's music market a record 44.8%, making it the year's fastest-growing major market.
+Despite heavy influence from American pop music, some have argued that K-pop is distinct in mood and energy. The "Koreanness" of K-pop has been debated in recent years, with an increasing share of Western songwriters, non-Korean artists, songs in English and marketing for a global audience. Some authors have called K-pop a new kind of "transnational culture" with "global dissemination".
+
+K-pop is known for its tight managerial control. It has been criticized for its commercialism and treatment of artists. The industry is dominated by four companies: SM, YG, JYP and Hybe. In the 2020s, the genre has seen greater artist autonomy and companies producing music overseas; groups like JO1 and Katseye have resulted from this globalization.
+
+Source: <https://en.wikipedia.org/wiki/K-pop>. Text from Wikipedia, licensed CC BY-SA 4.0.

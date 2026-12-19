@@ -1,0 +1,18 @@
+---
+title: "Tarot"
+origin: "https://en.wikipedia.org/wiki/Tarot"
+author: "Wikipedia contributors"
+date: "2026-12-19"
+tags: ["wikipedia"]
+license: "CC BY-SA 4.0"
+attribution: "From the Wikipedia article \"Tarot\", revision 1384871752, by its contributors (https://en.wikipedia.org/w/index.php?title=Tarot&action=history), under CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/). Only the introduction is kept."
+---
+
+# Tarot
+
+Tarot (, first known as trionfi and later as tarocchi or tarocks) is a set of playing cards used in Tarot card games and fortune-telling or divination. From at least the mid-15th century, the tarot was used to play trick-taking card games such as Tarocchini. From their Italian roots, tarot games spread to most of Europe, evolving into new forms including German Grosstarok and modern examples such as French Tarot and Austrian Königrufen.
+Tarot is commonly found in many countries, especially in English- and Spanish-speaking countries where tarot games are not as widely played,  in the form of specially designed cartomantic decks used primarily for tarot card reading, in which each card corresponds to an assigned archetype or interpretation for divination, fortune-telling or for other non-gaming uses.
+The emergence of custom decks for use in divination via tarot card reading and cartomancy began after French occultists made elaborate, but unsubstantiated, claims about their history and meaning in the late 18th century. Thus, there are two distinct types of tarot packs in circulation: those used for card games and those used for divination. However, some older patterns, such as the Tarot de Marseille and the Swiss 1JJ Tarot, originally intended for playing card games, are also used for cartomancy.
+Tarot has four suits that vary by region: French suits are used in western, central and eastern Europe, and Latin suits in southern Europe. Each suit has 14 cards: ten pip cards numbering from one (or Ace) to ten; and four face cards: King, Queen, Knight, and Jack/Knave/Page. In addition, the tarot also has a separate 21-card trump suit and a single card known as the Fool. Depending on the game, the Fool may act as the top trump or may be played to avoid following suit. These tarot cards are still used throughout much of Europe to play trick-taking card games.
+
+Source: <https://en.wikipedia.org/wiki/Tarot>. Text from Wikipedia, licensed CC BY-SA 4.0.

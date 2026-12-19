@@ -1,0 +1,16 @@
+---
+title: "Chemical engineering"
+origin: "https://en.wikipedia.org/wiki/Chemical_engineering"
+author: "Wikipedia contributors"
+date: "2026-12-19"
+tags: ["wikipedia"]
+license: "CC BY-SA 4.0"
+attribution: "From the Wikipedia article \"Chemical engineering\", revision 1392404961, by its contributors (https://en.wikipedia.org/w/index.php?title=Chemical_engineering&action=history), under CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/). Only the introduction is kept."
+---
+
+# Chemical engineering
+
+Chemical engineering is an engineering field which deals with the study of the operation and design of chemical plants as well as methods of improving production. Chemical engineers develop economical commercial processes to convert raw materials into useful products. Chemical engineering uses principles of chemistry, physics, mathematics, biology, and economics to efficiently use, produce, design, transport and transform energy and materials. The work of chemical engineers can range from the utilization of nanotechnology and nanomaterials in the laboratory to large-scale industrial processes that convert chemicals, raw materials, living cells, microorganisms, and energy into useful forms and products. Chemical engineers are involved in many aspects of plant design and operation, including safety and hazard assessments, process design and analysis, modeling, control engineering, chemical reaction engineering, nuclear engineering, biological engineering,  construction specification, and operating instructions.
+Chemical engineers typically hold a degree in Chemical Engineering or Process Engineering. Practicing engineers may have professional certification and be accredited members of a professional body. Such bodies include the Institution of Chemical Engineers (IChemE) or the American Institute of Chemical Engineers (AIChE) and respective states in the U.S., which ultimately confer licensure and title of Chartered Engineer or Professional Engineer. A degree in chemical engineering is directly linked with all of the other engineering disciplines, to various extents.
+
+Source: <https://en.wikipedia.org/wiki/Chemical_engineering>. Text from Wikipedia, licensed CC BY-SA 4.0.

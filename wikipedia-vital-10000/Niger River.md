@@ -1,0 +1,15 @@
+---
+title: "Niger River"
+origin: "https://en.wikipedia.org/wiki/Niger_River"
+author: "Wikipedia contributors"
+date: "2026-12-19"
+tags: ["wikipedia"]
+license: "CC BY-SA 4.0"
+attribution: "From the Wikipedia article \"Niger River\", revision 1390068579, by its contributors (https://en.wikipedia.org/w/index.php?title=Niger_River&action=history), under CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/). Only the introduction is kept."
+---
+
+# Niger River
+
+The Niger River ( NY-jər; French: (le) fleuve Niger [(lə) flœv niʒɛʁ]) is the main river of West Africa, extending about 4,180 kilometres (2,600 miles). Its drainage basin is 2,117,700 km2 (817,600 sq mi) in area. Its source is in the Guinea Highlands in south-eastern Guinea (Faranah Region) near the Sierra Leone border. It runs in a crescent shape through southwest Mali and through southwest Niger, on the border with Benin, and then through Nigeria, discharging through a massive delta, known as the Niger Delta, into the Gulf of Guinea in the Atlantic Ocean. The Niger is the 14th-longest river in the world, and the third-longest river in Africa, exceeded by the Nile and the Congo River. Its main tributary is the Benue River.
+
+Source: <https://en.wikipedia.org/wiki/Niger_River>. Text from Wikipedia, licensed CC BY-SA 4.0.

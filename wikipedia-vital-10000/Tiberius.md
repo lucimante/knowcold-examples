@@ -1,0 +1,18 @@
+---
+title: "Tiberius"
+origin: "https://en.wikipedia.org/wiki/Tiberius"
+author: "Wikipedia contributors"
+date: "2026-12-19"
+tags: ["wikipedia"]
+license: "CC BY-SA 4.0"
+attribution: "From the Wikipedia article \"Tiberius\", revision 1390816956, by its contributors (https://en.wikipedia.org/w/index.php?title=Tiberius&action=history), under CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/). Only the introduction is kept."
+---
+
+# Tiberius
+
+Tiberius Julius Caesar Augustus ( ty-BEER-ee-əs; Latin pronunciation: [tɪˈbɛriʊs]; 16 November 42 BC – 16 March AD 37) was the second Roman emperor from AD 14 until his death in 37, reigning as the second ruler of the Julio-Claudian dynasty. He succeeded his stepfather Augustus, the first Roman emperor. Tiberius was born in Rome in 42 BC to politician Tiberius Claudius Nero and his wife, Livia Drusilla. In 38 BC, Livia divorced Nero and married Augustus. Following the untimely deaths of Augustus's two grandsons and adopted heirs, Gaius and Lucius Caesar, Tiberius was designated Augustus's successor. Prior to this, Tiberius had proved himself an able diplomat and one of the most successful Roman generals. His conquests of Pannonia, Dalmatia, Raetia, and (temporarily) parts of Germania laid the foundations for the empire's northern frontier.
+Early in his career, Tiberius was happily married to Vipsania, daughter of Augustus's boyhood friend, distinguished general and intended heir, Marcus Vipsanius Agrippa. They had a son, Drusus Julius Caesar. After Agrippa died, Augustus had Tiberius divorce Vipsania and marry his step-sister Julia, Agrippa's widow and Augustus' daughter; Tiberius relented. This second marriage proved scandalous, deeply unhappy, and childless; ultimately, Julia was sent into exile by her father. Around 4 AD Augustus had Tiberius adopt his nephew, the able and popular Germanicus, as his son and heir, passing over Tiberius's son Drusus. On Augustus's death in AD 14, Tiberius became princeps at the age of 55. He seems to have taken on the responsibilities of head of state with great reluctance and perhaps a genuine sense of inadequacy in the role, compared to the capable, self-confident and charismatic Augustus.
+From the outset, Tiberius had a difficult, resentful relationship with the Senate and suspected many plots against him. Nevertheless, he proved to be an effective and efficient administrator. After the deaths of his nephew Germanicus in AD 19 and his son Drusus in 23, Tiberius became reclusive and aloof. In 26 he permanently removed himself from Rome and left administration largely in the hands of his ambitious praetorian prefect Sejanus. His authority in Rome on behalf of Tiberius came to an abrupt end in 31, when Tiberius had Sejanus executed for treason and replaced with Macro. When Tiberius died in 37, he was succeeded by his grand-nephew and adopted grandson, Germanicus's son Caligula, whose lavish building projects and varyingly successful military endeavours drained much of the wealth that Tiberius had accumulated in the public and Imperial coffers through good management.
+Tiberius allowed the worship of his divine Genius in only one temple, in Rome's eastern provinces, and promoted restraint in the empire-wide cult to the deceased Augustus. When Tiberius died, he was given a sumptuous funeral befitting his office, but no divine honours. He came to be remembered as a dark, reclusive and sombre ruler who never really wanted to be emperor; Pliny the Elder called him "the gloomiest of men".
+
+Source: <https://en.wikipedia.org/wiki/Tiberius>. Text from Wikipedia, licensed CC BY-SA 4.0.

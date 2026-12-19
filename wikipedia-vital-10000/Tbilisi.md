@@ -1,0 +1,17 @@
+---
+title: "Tbilisi"
+origin: "https://en.wikipedia.org/wiki/Tbilisi"
+author: "Wikipedia contributors"
+date: "2026-12-19"
+tags: ["wikipedia"]
+license: "CC BY-SA 4.0"
+attribution: "From the Wikipedia article \"Tbilisi\", revision 1392282819, by its contributors (https://en.wikipedia.org/w/index.php?title=Tbilisi&action=history), under CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/). Only the introduction is kept."
+---
+
+# Tbilisi
+
+Tbilisi (  tə-bil-EE-see, tə-BIL-iss-ee) is the capital and largest city of Georgia, located on the banks of the Kura River. With more than 1.3 million inhabitants, it contains almost one third of the country's population. Tbilisi was founded in the 5th century CE by Vakhtang I of Iberia and has since served as the capital of various Georgian kingdoms and republics. Between 1801 and 1917, then part of the Russian Empire, it was the seat of the Caucasus Viceroyalty, governing both the northern and southern sides of the Caucasus.
+Because of its location at the crossroads between Europe and Asia, and its proximity to the lucrative Silk Road, throughout history, Tbilisi has been a point of contention among various global powers. To this day, the city's location ensures its position as an important transit route for energy and trade projects. Tbilisi's history is reflected in its architecture, which is a mix of medieval, neoclassical, Beaux Arts, Art Nouveau, Stalinist, and Modern structures.
+Historically, Tbilisi has been home to people of diverse cultural, ethnic, and religious backgrounds, though its population is overwhelmingly Eastern Orthodox Christian. Notable tourist destinations include the Sameba and Sioni cathedrals, Freedom Square, Rustaveli Avenue and Aghmashenebeli Avenue, medieval Narikala Fortress, the pseudo-Moorish Opera Theater, and the Georgian National Museum. The climate in Tbilisi mostly ranges from 20 to 32 °C (68 to 90 °F) in summer and −1 to 7 °C (30 to 45 °F) in winter.
+
+Source: <https://en.wikipedia.org/wiki/Tbilisi>. Text from Wikipedia, licensed CC BY-SA 4.0.

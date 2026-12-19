@@ -1,0 +1,18 @@
+---
+title: "Pyu city-states"
+origin: "https://en.wikipedia.org/wiki/Pyu_city-states"
+author: "Wikipedia contributors"
+date: "2026-12-19"
+tags: ["wikipedia"]
+license: "CC BY-SA 4.0"
+attribution: "From the Wikipedia article \"Pyu city-states\", revision 1388485547, by its contributors (https://en.wikipedia.org/w/index.php?title=Pyu_city-states&action=history), under CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/). Only the introduction is kept."
+---
+
+# Pyu city-states
+
+The Pyu city-states (Burmese: ပျူ မြို့ပြ နိုင်ငံများ [pjù mjo̼.pjɑ̼ nàɪɴŋàɴ mjá]) were a group of city-states that existed from about the 2nd century BCE to the mid-11th century in present-day Upper Myanmar. These city-states were founded as part of the migration of the Pyu people from Tibet to Mainland Southeast Asia by the Tibeto-Burman-speaking Pyu settlers, the earliest inhabitants of Burma of whom records are extant. The thousand-year period, often referred to as the Pyu millennium, linked the Bronze Age to the beginning of the classical states period when the Pagan Kingdom emerged in the late 9th century.
+The major Pyu city-states were all located in the three main irrigated regions of Upper Burma: the Mu River Valley, the Kyaukse plains and Minbu region, around the confluence of the Irrawaddy and Chindwin Rivers. Five major walled cities- Beikthano, Maingmaw, Binnaka, Hanlin, and Sri Ksetra- and several smaller towns have been excavated throughout the Irrawaddy River basin. Halin, founded in the 1st century AD, was the largest and most important city until around the 7th or 8th century when it was superseded by Sri Ksetra (near modern Pyay) at the southern edge of the Pyu Realm. Twice as large as Halin, Sri Ksetra was eventually the largest and most influential Pyu centre. Only the city-states of Halin, Beikthano and Sri Ksetra are designated as UNESCO World Heritage Sites, where the other sites can be added in the future for an extension nomination.
+The Pyu realm was part of an overland trade route between China and India. The Pyu culture was heavily influenced by trade with India, importing Buddhism as well as other cultural, architectural and political concepts, which would have an enduring influence on the political organisation and culture of Burma. The Pyu calendar, based on the Buddhist calendar, later became the Burmese calendar. The Pyu script, based on the Brahmi script, may have been the source of the Burmese script used to write the Burmese language.
+The millennium-old civilisation came crashing down in the 9th century when the city-states were destroyed by repeated invasions from the Kingdom of Nanzhao. The Bamar people set up a garrison town at Bagan (Pagan) at the confluence of the Irrawaddy and Chindwin Rivers. Pyu settlements remained in Upper Burma for the next three centuries but the Pyu gradually were absorbed into the expanding Pagan Kingdom. The Pyu language still existed until the late 12th century. By the 13th century, the Pyu had assumed the Burman ethnicity. The histories and legends of the Pyu were also incorporated into those of the Bamar.
+
+Source: <https://en.wikipedia.org/wiki/Pyu_city-states>. Text from Wikipedia, licensed CC BY-SA 4.0.

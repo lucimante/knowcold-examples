@@ -1,0 +1,18 @@
+---
+title: "Medical ethics"
+origin: "https://en.wikipedia.org/wiki/Medical_ethics"
+author: "Wikipedia contributors"
+date: "2026-12-19"
+tags: ["wikipedia"]
+license: "CC BY-SA 4.0"
+attribution: "From the Wikipedia article \"Medical ethics\", revision 1383396326, by its contributors (https://en.wikipedia.org/w/index.php?title=Medical_ethics&action=history), under CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/). Only the introduction is kept."
+---
+
+# Medical ethics
+
+Medical ethics is an applied branch of ethics which analyzes the practice of clinical medicine and related scientific research. Medical ethics is based on a set of values that professionals can refer to in the case of any confusion or conflict. These values include the respect for autonomy, non-maleficence, beneficence, and justice. Such tenets may allow doctors, care providers, and families to create a treatment plan and work towards the same common goal. These four values are not ranked in order of importance or relevance and they all encompass values pertaining to medical ethics. However, a conflict may arise leading to the need for hierarchy in an ethical system, such that some moral elements overrule others with the purpose of applying the best moral judgement to a difficult medical situation. Medical ethics is particularly relevant in decisions regarding involuntary treatment and involuntary commitment.
+There are several codes of conduct. The Hippocratic Oath discusses basic principles for medical professionals. This document dates back to the fifth century BCE. Both the Declaration of Helsinki (1964) and the Nuremberg Code (1947) are two well-known and well respected documents contributing to medical ethics. Beyond these milestones, both the development of hemodialysis in the 1960's and the overturning of Roe v. Wade by the Supreme Court in 2022 made an impact on the history of medical ethics. In 1973, Roe v. Wade was passed and became legal under the Constitution of the United States. However, now the States hold the power to impose their own laws on access to abortion services. This reversal causes a conflict with moral judgment if a doctor should be legally punished for providing an abortion to save a patient's life. In the beginning stages of hemodialysis, initial concerns arose about the ethical reasoning behind choosing which patients were a priority in using hemodialysis due to the scarcity of equipment. These concerns evolved from scarcity to the dilemma of the contentious practice with patients who lack the decision-making mentality. Whether doctors should abandon treatment because of their behavioral issues, disregarding their life-or-death situations.
+As this field continues to develop and change throughout history, the focus remains on fair, balanced, and moral thinking across all cultural and religious backgrounds around the world. The field of medical ethics encompasses both practical application in clinical settings and scholarly work in philosophy, history, and sociology.
+Medical ethics encompasses beneficence, autonomy, and justice as they relate to conflicts such as euthanasia, patient confidentiality, informed consent, and conflicts of interest in healthcare. In addition, medical ethics and culture are interconnected as different cultures implement ethical values differently, sometimes placing more emphasis on family values and downplaying the importance of autonomy. This leads to an increasing need for culturally sensitive physicians and ethical committees in hospitals and other healthcare settings.
+
+Source: <https://en.wikipedia.org/wiki/Medical_ethics>. Text from Wikipedia, licensed CC BY-SA 4.0.

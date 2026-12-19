@@ -1,0 +1,15 @@
+---
+title: "Logogram"
+origin: "https://en.wikipedia.org/wiki/Logogram"
+author: "Wikipedia contributors"
+date: "2026-12-19"
+tags: ["wikipedia"]
+license: "CC BY-SA 4.0"
+attribution: "From the Wikipedia article \"Logogram\", revision 1387616002, by its contributors (https://en.wikipedia.org/w/index.php?title=Logogram&action=history), under CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/). Only the introduction is kept."
+---
+
+# Logogram
+
+In a written language, a logogram (from Ancient Greek logos 'word', and gramma 'that which is drawn or written'), also logograph or lexigraph, is a written character that represents a semantic component of a language, such as a word or morpheme. Chinese characters as used in Chinese as well as other languages are logograms, as are Egyptian hieroglyphs and characters in cuneiform script. A writing system that primarily uses logograms is called a logography. Non-logographic writing systems, such as alphabets and syllabaries, are phonemic: their individual symbols represent sounds directly and lack any inherent meaning. However, all known logographies have some phonetic component, generally based on the rebus principle, and the addition of a phonetic component to pure ideographs is considered to be a key innovation in enabling the writing system to adequately encode human language.
+
+Source: <https://en.wikipedia.org/wiki/Logogram>. Text from Wikipedia, licensed CC BY-SA 4.0.

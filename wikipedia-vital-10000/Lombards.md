@@ -1,0 +1,18 @@
+---
+title: "Lombards"
+origin: "https://en.wikipedia.org/wiki/Lombards"
+author: "Wikipedia contributors"
+date: "2026-12-19"
+tags: ["wikipedia"]
+license: "CC BY-SA 4.0"
+attribution: "From the Wikipedia article \"Lombards\", revision 1392361942, by its contributors (https://en.wikipedia.org/w/index.php?title=Lombards&action=history), under CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/). Only the introduction is kept."
+---
+
+# Lombards
+
+The Lombards, Longobards or Langobards (Latin: Langobardi) were a Germanic people who conquered most of the Italian Peninsula between 568 and 774 AD. They had previously settled in the Middle Danube in the 5th century, near what is now Austria, Slovenia and Hungary. Still earlier they lived further north, near present day Hamburg. Roman-era historians in the 1st and 2nd centuries AD mention the Lombards as one of the Suebian peoples, and report them living on the Lower Elbe in the early 1st century. Their legacy is apparent in Lombardy, northern Italy, the region deriving its name from them.
+Apart from a single mention in the Cosmographia of Julius Honorius, there are no contemporary accounts of the Lombards in the 3rd or 4th century. They reappear in historical records living near the Danube river in the late 5th century. Legendary accounts of the Lombard migration are found in several early medieval texts, the oldest being the Origo Gentis Langobardorum (Origin of the Lombard People). There are two other notable later adaptions, the Chronicon Gothanum and the more scholarly History of the Lombards by Paul the Deacon, written between 787 and 796 AD, which contain more information. All three describe the Lombards as a people who moved to the Danube from somewhere near the North Sea. The details, however, differ until they enter "Rugiland" soon after Odoacer's defeat in 487/488 AD of the Rugii, who had a kingdom near what is now Vienna.
+In the Danube region, the Lombards  came into conflict with other barbarian kingdoms, starting with the Heruls, neighbours of the Rugii, and culminating with their defeat of the Gepids. The Lombard king Audoin settled his people further south in Pannonia, in modern-day Hungary, and defeated the Gepid leader Thurisind in 551 or 552 AD. Audoin's successor Alboin eventually destroyed the Gepid kingdom in 567 AD. Near Szólád, archaeologists have unearthed burial sites of Lombard men and women being buried together as families, unusual among Germanic peoples at the time.
+Following Alboin's victory over the Gepids, he led his people into northeastern Italy, which had become severely depopulated and devastated by the long Gothic War (535–554) between the Byzantine Empire and the Ostrogothic Kingdom. The Lombards were joined by numerous Saxons, Suebi, Sarmatians, Heruls, Gepids, Bulgars, Thuringians and Ostrogoths, and their invasion of Italy was almost unopposed. By late 569 AD, they had conquered all of northern Italy and the principal cities north of the Po River except Pavia, which fell in 572 AD. At the same time, they occupied areas in central and southern Italy. They established a Lombard Kingdom in north and central Italy, which reached its zenith under the 8th century ruler Liutprand. In 774 AD, the kingdom was conquered by the Frankish king Charlemagne and integrated into the Frankish Empire. Lombard nobles, however, continued to rule the southern parts of the Italian Peninsula well into the 11th century, when they were conquered by the Normans and came under the County of Sicily.
+
+Source: <https://en.wikipedia.org/wiki/Lombards>. Text from Wikipedia, licensed CC BY-SA 4.0.

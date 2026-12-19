@@ -1,0 +1,22 @@
+---
+title: "Maharashtra"
+origin: "https://en.wikipedia.org/wiki/Maharashtra"
+author: "Wikipedia contributors"
+date: "2026-12-19"
+tags: ["wikipedia"]
+license: "CC BY-SA 4.0"
+attribution: "From the Wikipedia article \"Maharashtra\", revision 1391277628, by its contributors (https://en.wikipedia.org/w/index.php?title=Maharashtra&action=history), under CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/). Only the introduction is kept."
+---
+
+# Maharashtra
+
+Maharashtra is a state in the western peninsular region of India occupying a substantial portion of the Deccan Plateau. It is bordered by the Arabian Sea to the west, the Indian states of Karnataka and Goa to the south, Telangana to the southeast and Chhattisgarh to the east, Gujarat and Madhya Pradesh to the north, and the Indian union territory of Dadra and Nagar Haveli and Daman and Diu to the northwest. Maharashtra is the second-most populous state in India, the third-most populous country subdivision in South Asia, and the fourth-most populous in the world.
+The region that encompasses the modern state has a history going back many millennia. Notable dynasties that ruled the region include the Asmakas, the Mauryas, the Satavahanas, the Western Satraps, the Abhiras, the Vakatakas, the Chalukyas, the Rashtrakutas, the Western Chalukyas, the Seuna Yadavas, the Khaljis, the Tughlaqs, the Bahamanis and the Mughals. In the early 19th century, the region was divided between the Dominions of the Peshwa in the Maratha Confederacy and the Nizamate of Hyderabad.
+Early in the 19th century, the British East India Company defeated the Marathas and brought most of present-day Maharashtra under its control, both directly and indirectly through many princely states. After 1858, the British crown assumed control of the area from the company. During the periods of Company and British rule, the region was divided between the Bombay Presidency, the Central Provinces, Berar, and many princely states including Hyderabad.
+After Indian independence in 1947, the Bombay Presidency became Bombay State in the Indian Union. Between 1950 and 1956, Berar, the Deccan states and the Gujarat states were annexed into Bombay State. Aspirations of a separate state for Marathi-speaking peoples were pursued by the United Maharashtra Movement; their advocacy eventually borne fruit on 1 May 1960, when the State of Bombay was bifurcated into the modern states of Maharasthra and Gujarat.
+The state is divided into 6 divisions and 36 districts. Mumbai is the capital of Maharashtra and the most populous urban area in India, with Nagpur serving as the winter capital. The Godavari and Krishna are the state's two major rivers, and forests cover 16.47% of the state's geographical area.
+The economy of Maharashtra is the largest in India, with a gross state domestic product (GSDP) of ₹42.5 trillion (US$450 billion) and GSDP per capita of ₹335,247 (US$3,600); it is the single-largest contributor to India's economy, being accountable for 14% of all-India nominal GDP. The service sector dominates the state's economy, accounting for 69.3% of the value of the output of the country. Although agriculture accounts for 12% of the state GDP, it employs nearly half the population of the state.
+Maharashtra is one of the most industrialised states in India. It includes 395 municipal councils and 29 municipal corporations which are urban (cities) local bodies in the state. The state capital, Mumbai, is India's financial and commercial capital. The Bombay Stock Exchange, India's largest stock exchange and the oldest in Asia, is located in the city, as is the National Stock Exchange, which is the second-largest stock exchange in India and one of world's largest derivatives exchanges. The state has played a significant role in the country's social and political life and is widely considered a leader in terms of agricultural and industrial production, trade and transport, and education. Maharashtra is the ninth-highest ranking among Indian states in the human development index.
+The state is home to seven UNESCO World Heritage Sites: Ajanta Caves, Ellora Caves, Elephanta Caves, Chhatrapati Shivaji Terminus (formerly Victoria Terminus), the Victorian Gothic and Art Deco Ensembles of Mumbai, the Maratha Military Landscapes of India (shared with Tamil Nadu) and the Western Ghats, a heritage site made up of 39 individual properties, of which four are located in Maharashtra.
+
+Source: <https://en.wikipedia.org/wiki/Maharashtra>. Text from Wikipedia, licensed CC BY-SA 4.0.

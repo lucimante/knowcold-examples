@@ -1,0 +1,18 @@
+---
+title: "Space Shuttle"
+origin: "https://en.wikipedia.org/wiki/Space_Shuttle"
+author: "Wikipedia contributors"
+date: "2026-12-19"
+tags: ["wikipedia"]
+license: "CC BY-SA 4.0"
+attribution: "From the Wikipedia article \"Space Shuttle\", revision 1390737690, by its contributors (https://en.wikipedia.org/w/index.php?title=Space_Shuttle&action=history), under CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/). Only the introduction is kept."
+---
+
+# Space Shuttle
+
+The Space Shuttle is a retired, partially reusable low Earth orbital spacecraft system that went to the International Space Station (ISS) and performed other orbital missions. It was operated from 1981 to 2011 by the U.S. National Aeronautics and Space Administration (NASA) as part of the Space Shuttle program. It was the only item funded for development from the proposed Space Transportation System (STS), a 1969 plan led by Vice President Spiro Agnew for a system of reusable spacecraft.
+The first of four orbital test flights occurred in 1981 with STS-1, leading to operational flights beginning in 1982 with STS-5. Five complete Space Shuttle Orbiter Vehicles (OV) were built and flown on a total of 135 missions from 1981 to 2011. They launched from the Kennedy Space Center (KSC) in Florida. Operational missions launched numerous satellites, interplanetary probes, and the Hubble Space Telescope (HST), conducted science experiments in orbit, participated in the Shuttle-Mir program with Russia, and participated in the construction and servicing of the ISS. The Space Shuttle fleet's total mission time was 1,323 days.
+Space Shuttle components include the orbiter with three clustered Rocketdyne RS-25 main engines, a pair of recoverable solid rocket boosters (SRBs), and the expendable external tank (ET) containing liquid hydrogen and liquid oxygen. The Space Shuttle was launched vertically, like a conventional rocket, with the two SRBs operating in parallel with the orbiter's three RS-25 main engines, which were fueled from the ET. The SRBs were jettisoned before the vehicle reached orbit, while the main engines continued to operate, and the ET was jettisoned after main engine cutoff and just before orbit insertion, which used the orbiter's two Orbital Maneuvering System (OMS) engines. At the conclusion of the mission, the orbiter fired its OMS to deorbit and reenter the atmosphere, protected by its thermal protection system tiles, then glided as a spaceplane to a runway landing, usually to the Shuttle Landing Facility at KSC, Florida, or to Rogers Dry Lake in Edwards Air Force Base, California. If the landing occurred at Edwards, the orbiter was flown back to KSC atop the Shuttle Carrier Aircraft (SCA), a specially modified Boeing 747 designed to carry the orbiter above it.
+The first orbiter, Enterprise, was built in 1976 and used in Approach and Landing Tests (ALT), but had no orbital capability. Four fully operational orbiters were initially built: Columbia, Challenger, Discovery, and Atlantis. Of these, two were lost in mission accidents: Challenger in 1986 and Columbia in 2003, with a total of 14 astronauts killed. A fifth operational (and sixth in total) orbiter, Endeavour, was built in 1991 to replace Challenger. The three surviving operational vehicles were retired from service following Atlantis's final flight on July 21, 2011. The U.S. relied on the Russian Soyuz spacecraft to transport astronauts to the ISS from the last Shuttle flight until the launch of the Crew Dragon Demo-2 mission in May 2020.
+
+Source: <https://en.wikipedia.org/wiki/Space_Shuttle>. Text from Wikipedia, licensed CC BY-SA 4.0.

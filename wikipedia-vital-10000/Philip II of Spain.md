@@ -1,0 +1,18 @@
+---
+title: "Philip II of Spain"
+origin: "https://en.wikipedia.org/wiki/Philip_II_of_Spain"
+author: "Wikipedia contributors"
+date: "2026-12-19"
+tags: ["wikipedia"]
+license: "CC BY-SA 4.0"
+attribution: "From the Wikipedia article \"Philip II of Spain\", revision 1391998788, by its contributors (https://en.wikipedia.org/w/index.php?title=Philip_II_of_Spain&action=history), under CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/). Only the introduction is kept."
+---
+
+# Philip II of Spain
+
+Philip II (21 May 1527 – 13 September 1598), sometimes known in Spain as Philip the Prudent (Spanish: Felipe el Prudente), was King of Spain from 1556, King of Portugal from 1580, and King of Naples and Sicily from 1554 until his death in 1598. He was also jure uxoris King of England and Ireland from his marriage to Queen Mary I in 1554 until her death in 1558. Further, he was Duke of Milan from 1540. From 1555, he was Lord of the Seventeen Provinces of the Netherlands.
+Philip was born and raised in Spain. The son of Emperor Charles V and Isabella of Portugal, he inherited his father's Spanish Empire in 1556, and succeeded to the Portuguese throne in 1580 following a dynastic crisis, forming the Iberian Union. The Spanish conquest of the Inca Empire and of the Philippines, named in his honour by Ruy López de Villalobos, were completed during his reign. He finished building the royal palace El Escorial in 1584. Under Philip II, Spain reached the height of its influence and power, advancing into the Spanish Golden Age, and ruled territories in every continent then known to Europeans. Deeply devout, Philip saw himself as the defender of Catholic Europe against the Ottoman Empire and the Protestant Reformation, and invested Spain's position as the leading European power in multiple simultaneous warring efforts.
+During his reign, Spain participated in notable victories against the Ottomans in Oran, Malta and Lepanto. In 1584, during the Eighty Years' War, Philip signed the Treaty of Joinville, funding the French Catholic League over the following decade against the French Huguenots. In 1588, he sent an armada to invade Protestant England, with the strategic aim of overthrowing his former sister-in-law Elizabeth I and re-establishing Catholicism there, but his fleet was repulsed in a skirmish and wrecked by storms as it returned to Spain. He sent additional Armadas in 1596 and 1597, (and his son who succeeded him as Phillip III sent a fourth in 1601), but these similarly failed. Philip's naval power recovered after the defeat of a similarly sized English Armada sent against Spain. As a consequence of these conflicts, Philip led a highly debt-leveraged regime, seeing state defaults in 1557, 1560, 1569, 1575, and 1596. An ambitious plan to extend his conquests to China and across Asia was also considered and abandoned.
+Historical reception of Philip II became heavily influenced by enemy propaganda, which he refused to answer or defend himself against, even prohibiting biographical accounts of his life. His negative foreign reputation eventually developed into the Spanish Black Legend. As a result, historian Helmut Koenigsberger would write about Philip, "there has, perhaps, been no personality in modern history, not even Napoleon or Stalin, who has been both as enigmatic and controversial as Philip II of Spain... Neither his own contemporaries nor later historians have been able to agree on his character, his aims or even the degree of success he achieved."
+
+Source: <https://en.wikipedia.org/wiki/Philip_II_of_Spain>. Text from Wikipedia, licensed CC BY-SA 4.0.

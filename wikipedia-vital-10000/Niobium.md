@@ -1,0 +1,18 @@
+---
+title: "Niobium"
+origin: "https://en.wikipedia.org/wiki/Niobium"
+author: "Wikipedia contributors"
+date: "2026-12-19"
+tags: ["wikipedia"]
+license: "CC BY-SA 4.0"
+attribution: "From the Wikipedia article \"Niobium\", revision 1389933818, by its contributors (https://en.wikipedia.org/w/index.php?title=Niobium&action=history), under CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/). Only the introduction is kept."
+---
+
+# Niobium
+
+Niobium is a chemical element; it has symbol Nb (formerly columbium, Cb) and atomic number 41. It is a light grey, crystalline transition metal. Pure niobium has a Mohs hardness rating similar to pure titanium, and it has similar ductility to iron. Niobium oxidizes in Earth's atmosphere very slowly, hence its application in jewelry as a hypoallergenic alternative to nickel. Niobium is found in the minerals pyrochlore and columbite, as well as other minerals. Its name comes from Greek mythology: Niobe, daughter of Tantalus, the namesake of tantalum. The name reflects the great similarity between the two elements in their physical and chemical properties, which makes them difficult to distinguish.
+English chemist Charles Hatchett reported a new element similar to tantalum in 1801 and named it columbium. In 1809, English chemist William Hyde Wollaston wrongly concluded that tantalum and columbium were identical. German chemist Heinrich Rose determined in 1846 that tantalum ores contain a second element, which he named niobium. In 1864 and 1865, a series of scientific findings clarified that niobium and columbium were the same element (as distinguished from tantalum), and for a century both names were used interchangeably. Niobium was officially adopted as the name of the element in 1949, but the name columbium remains in use in metallurgy in the United States.
+It was not until the early 20th century that niobium was first used commercially. Niobium is an important addition to high-strength low-alloy steels. Brazil is the leading producer of niobium and ferroniobium, an alloy of 60–70% niobium with iron. Niobium is used mostly in alloys, the largest part in special steel such as that used in gas pipelines. Although these alloys contain a maximum of 0.1%, the small percentage of niobium enhances the strength of the steel by scavenging carbide and nitride. The temperature stability of niobium-containing superalloys is important for its use in jet and rocket engines.
+Niobium is used in various superconducting materials. These alloys, also containing titanium and tin, are widely used in the superconducting magnets of MRI scanners. Other applications of niobium include welding, nuclear industries, electronics, optics, and jewelry. In the last application, the low toxicity and iridescence produced by anodization are highly desired properties.
+
+Source: <https://en.wikipedia.org/wiki/Niobium>. Text from Wikipedia, licensed CC BY-SA 4.0.

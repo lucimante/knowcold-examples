@@ -1,0 +1,16 @@
+---
+title: "Rolling (metalworking)"
+origin: "https://en.wikipedia.org/wiki/Rolling_(metalworking)"
+author: "Wikipedia contributors"
+date: "2026-12-19"
+tags: ["wikipedia"]
+license: "CC BY-SA 4.0"
+attribution: "From the Wikipedia article \"Rolling (metalworking)\", revision 1381019834, by its contributors (https://en.wikipedia.org/w/index.php?title=Rolling_%28metalworking%29&action=history), under CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/). Only the introduction is kept."
+---
+
+# Rolling (metalworking)
+
+In metalworking, rolling is a metal forming process in which metal stock is passed through one or more pairs of rolls to reduce the thickness, to make the thickness uniform, and/or to impart a desired mechanical property. The concept is similar to the rolling of dough. Rolling is classified according to the temperature of the metal rolled. If the temperature of the metal is above its recrystallization temperature, then the process is known as hot rolling. If the temperature of the metal is below its recrystallization temperature, the process is known as cold rolling. In terms of usage, hot rolling processes more tonnage than any other manufacturing process, and cold rolling processes the most tonnage out of all cold working processes. Roll stands holding pairs of rolls are grouped together into rolling mills that can quickly process metal, typically steel, into products such as structural steel (I-beams, angle stock, channel stock), bar stock, and rails. Most steel mills have rolling mill divisions that convert the semi-finished casting products into finished products.
+There are many types of rolling processes, including ring rolling, roll bending, roll forming, profile rolling, and controlled rolling.
+
+Source: <https://en.wikipedia.org/wiki/Rolling_(metalworking)>. Text from Wikipedia, licensed CC BY-SA 4.0.

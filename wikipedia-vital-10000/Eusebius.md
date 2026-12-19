@@ -1,0 +1,16 @@
+---
+title: "Eusebius"
+origin: "https://en.wikipedia.org/wiki/Eusebius"
+author: "Wikipedia contributors"
+date: "2026-12-19"
+tags: ["wikipedia"]
+license: "CC BY-SA 4.0"
+attribution: "From the Wikipedia article \"Eusebius\", revision 1388566700, by its contributors (https://en.wikipedia.org/w/index.php?title=Eusebius&action=history), under CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/). Only the introduction is kept."
+---
+
+# Eusebius
+
+Eusebius of Caesarea (c. AD 260/265 – 30 May AD 339), also known as Eusebius Pamphilius, was a historian of Christianity, exegete, and Christian polemicist from the Roman province of Syria Palaestina. In about AD 314 he became the bishop of Caesarea Palaestina.
+Together with Pamphilus, Eusebius was a scholar of the biblical canon and is regarded as one of the most learned Christians during late antiquity. He wrote the Demonstrations of the Gospel, Preparations for the Gospel and On Discrepancies between the Gospels, studies of the biblical text. His work Onomasticon is an early geographical lexicon of places in the Holy Land mentioned in the Bible. As "Father of Church history" (not to be confused with the title of Church Father), he produced the Ecclesiastical History, On the Life of Pamphilus, the Chronicle and On the Martyrs. He also produced a biographical work on Constantine the Great, the first Christian Roman emperor, who was Augustus between AD 306 and AD 337.
+
+Source: <https://en.wikipedia.org/wiki/Eusebius>. Text from Wikipedia, licensed CC BY-SA 4.0.

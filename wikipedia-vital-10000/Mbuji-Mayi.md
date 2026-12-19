@@ -1,0 +1,16 @@
+---
+title: "Mbuji-Mayi"
+origin: "https://en.wikipedia.org/wiki/Mbuji-Mayi"
+author: "Wikipedia contributors"
+date: "2026-12-19"
+tags: ["wikipedia"]
+license: "CC BY-SA 4.0"
+attribution: "From the Wikipedia article \"Mbuji-Mayi\", revision 1384529760, by its contributors (https://en.wikipedia.org/w/index.php?title=Mbuji-Mayi&action=history), under CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/). Only the introduction is kept."
+---
+
+# Mbuji-Mayi
+
+Mbuji-Mayi (known until end-1962 as Bakwanga) is a city and the capital of Kasai-Oriental Province in the south-central Democratic Republic of Congo. It is thought to be the second largest city in the country, after the capital Kinshasa and ahead of Lubumbashi, Kisangani and Kananga, though its exact population is not known. Estimates range from a 2010 CIA World Factbook estimated population of 1,480,000 to as many as 3,500,000 estimated by the United Nations in 2008.
+Mbuji-Mayi lies in Luba country on the Mbuji-Mayi River. The name Mbuji-Mayi comes from the local language, Tshiluba, and translates as "Goat-Water," a name deriving from the great number of goats in the region. Despite its large population, the city remains remote, having little connection to surrounding provinces or to Kinshasa and Lubumbashi. However, Mbuji-Mayi is the traditional centre of industrial diamond mining in Congo, being located on top of one of the largest known deposits in the world. Air travel is provided through the Mbuji Mayi Airport.
+
+Source: <https://en.wikipedia.org/wiki/Mbuji-Mayi>. Text from Wikipedia, licensed CC BY-SA 4.0.

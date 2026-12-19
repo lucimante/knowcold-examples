@@ -1,0 +1,18 @@
+---
+title: "Madonna"
+origin: "https://en.wikipedia.org/wiki/Madonna"
+author: "Wikipedia contributors"
+date: "2026-12-19"
+tags: ["wikipedia"]
+license: "CC BY-SA 4.0"
+attribution: "From the Wikipedia article \"Madonna\", revision 1392318319, by its contributors (https://en.wikipedia.org/w/index.php?title=Madonna&action=history), under CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/). Only the introduction is kept."
+---
+
+# Madonna
+
+Madonna Louise Ciccone ( chih-KOH-nee, Italian: [tʃikˈkoːne]; born August 16, 1958) is an American singer, songwriter, record producer, and actress. Dubbed the "Queen of Pop", she is known for her continual reinvention and versatility in music production, songwriting, and visual presentation. Her works, which concern social, political, sexual, and religious themes, have drawn acclaim and controversy. Regarded as one of the most influential musicians in history, Madonna broke gender barriers in popular music and has had a significant socio-cultural impact across her career.
+Born and raised in Michigan, Madonna moved to New York City in 1978 to pursue a career in dance. After performing as a drummer, guitarist, and vocalist in the rock bands Breakfast Club and Emmy, she rose to fame with her debut album, Madonna (1983). Her eighteen multi-platinum albums include Like a Virgin (1984), True Blue (1986), and The Immaculate Collection (1990), some of the best-selling albums of all time. Rolling Stone ranked Like a Prayer (1989), Ray of Light (1998), and Music (2000) among the greatest albums of all time. Madonna's top-charting singles include "Like a Virgin", "Papa Don't Preach", "La Isla Bonita", "Like a Prayer", "Vogue", "Take a Bow", "Frozen", "Music", "Hung Up", and "4 Minutes".
+Madonna has starred in films such as Desperately Seeking Susan (1985), Dick Tracy (1990), A League of Their Own (1992), and Evita (1996). Although many of her films were not well-received, she won the Golden Globe Award for Best Actress for portraying Eva Perón in Evita. Her business endeavors encompass the entertainment company Maverick (1992–2009), which included Maverick Records—one of the most successful artist-run labels. Madonna has also pursued fashion brands, written works, health clubs, and filmmaking. She contributes to various charities, having founded the Ray of Light Foundation in 1998 and Raising Malawi in 2006, and advocates for gender equality and LGBTQ rights.
+Madonna is the best-selling female music artist of all time, and the first female performer to accumulate US$1 billion from her concerts. She has twelve number-one singles on the US Billboard Hot 100 and ten number-one albums on the US Billboard 200. Her accolades include seven Grammy Awards, two Golden Globe Awards, twenty-seven MTV Video Music Awards, and an induction into the Rock and Roll Hall of Fame in her first year of eligibility. Madonna was the world's highest-paid female musician for a record eleven years across four decades (1980s–2010s). She has become the subject of various scholarly, literary, and artistic works, giving rise to an academic subfield known as Madonna studies.
+
+Source: <https://en.wikipedia.org/wiki/Madonna>. Text from Wikipedia, licensed CC BY-SA 4.0.

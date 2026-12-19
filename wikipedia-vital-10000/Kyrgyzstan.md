@@ -1,0 +1,18 @@
+---
+title: "Kyrgyzstan"
+origin: "https://en.wikipedia.org/wiki/Kyrgyzstan"
+author: "Wikipedia contributors"
+date: "2026-12-19"
+tags: ["wikipedia"]
+license: "CC BY-SA 4.0"
+attribution: "From the Wikipedia article \"Kyrgyzstan\", revision 1390086278, by its contributors (https://en.wikipedia.org/w/index.php?title=Kyrgyzstan&action=history), under CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/). Only the introduction is kept."
+---
+
+# Kyrgyzstan
+
+Kyrgyzstan, officially the Kyrgyz Republic, and formerly known as Kirghizia, is a landlocked country located in Central Asia, lying in the Tian Shan and Pamir mountain ranges. It is bordered by Kazakhstan to the north, Uzbekistan to the west, Tajikistan to the south, and China to the east and southeast. The capital and largest city is Bishkek which lies on the northern border with Kazakhstan. Ethnic Kyrgyz make up the majority of the 7.5 million people, followed by significant minorities of Uzbeks and Russians.
+The region encompassing modern-day Kyrgyzstan has historically been at the crossroads of several civilizations along the Silk Road. From the early medieval period onwards, it was inhabited by a variety of Turkic nomads after the rise of the First Turkic Khaganate. In the 13th century it was conquered by the Mongol Empire and remained under several Mongol dynasties; Kyrgyz regained independence but were then invaded by the Dzungar Khanate. After the Dzungar genocide by the Qing dynasty, Kyrgyz and Kipchaks were an integral part of the Kokand Khanate and still later, the Kara-Kyrgyz Khanate.
+In 1876, Kyrgyzstan became part of the Russian Empire, and in 1936 the Kirghiz Soviet Socialist Republic was created and made a constituent republic of the Soviet Union. On 31 August 1991, Kyrgyzstan declared independence from the USSR, and attained sovereignty as a nation state after the breakup of the Soviet Union in 1991. After independence, Kyrgyzstan transitioned from a unitary presidential republic to a unitary parliamentary republic following the Tulip Revolution in 2005; however, it gradually turned into a semi-presidential republic before reverting to a presidential system in 2021. Throughout its existence, the country has continued to endure ethnic conflicts, revolts, economic troubles, transitional governments and political conflict.
+Kyrgyzstan is a member of the Commonwealth of Independent States, the Eurasian Economic Union, the Collective Security Treaty Organization, the Shanghai Cooperation Organisation, the Organisation of Islamic Cooperation, the Organization for Security and Cooperation in Europe, the Organization of Turkic States, the Türksoy community, and the United Nations. It is a developing country ranked 117th in the Human Development Index. The transition economy relies mainly on re-exporting Chinese goods and gold production.
+
+Source: <https://en.wikipedia.org/wiki/Kyrgyzstan>. Text from Wikipedia, licensed CC BY-SA 4.0.

@@ -1,0 +1,17 @@
+---
+title: "Feather"
+origin: "https://en.wikipedia.org/wiki/Feather"
+author: "Wikipedia contributors"
+date: "2026-12-19"
+tags: ["wikipedia"]
+license: "CC BY-SA 4.0"
+attribution: "From the Wikipedia article \"Feather\", revision 1390594778, by its contributors (https://en.wikipedia.org/w/index.php?title=Feather&action=history), under CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/). Only the introduction is kept."
+---
+
+# Feather
+
+Feathers are epidermal growths that form a distinctive outer covering, or plumage, on both avian (bird) and some non-avian dinosaurs and other archosaurs. They are the most complex integumentary structures found in vertebrates and an example of a complex evolutionary novelty. They are among the characteristics that distinguish the extant birds from other living groups.
+Although feathers cover most of the bird's body, they arise only from certain well-defined tracts on the skin. They aid in flight, thermal insulation, and waterproofing. In addition, coloration helps in communication and protection. The study of feathers is called plumology (or plumage science).
+People use feathers in many ways that are practical, cultural, and religious. Feathers are both soft and excellent at trapping heat; thus, they are sometimes used in high-class bedding, especially pillows, blankets, and mattresses. They are also used as filling for winter clothing and outdoor bedding, such as quilted coats and sleeping bags. Goose and eider down have great loft, the ability to expand from a compressed, stored state to trap large amounts of compartmentalized, insulating air. Feathers of large birds (most often geese) have been and are used to make quill pens. Historically, the hunting of birds for decorative and ornamental feathers has endangered some species and helped to contribute to the extinction of others. Today, feathers used in fashion and in military headdresses and clothes are obtained as a waste product of poultry farming, including chickens, geese, turkeys, pheasants, and ostriches. These feathers are dyed and manipulated to enhance their appearance, as poultry feathers are naturally often dull in appearance compared to the feathers of wild birds.
+
+Source: <https://en.wikipedia.org/wiki/Feather>. Text from Wikipedia, licensed CC BY-SA 4.0.

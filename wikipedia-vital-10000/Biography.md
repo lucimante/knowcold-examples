@@ -1,0 +1,17 @@
+---
+title: "Biography"
+origin: "https://en.wikipedia.org/wiki/Biography"
+author: "Wikipedia contributors"
+date: "2026-12-19"
+tags: ["wikipedia"]
+license: "CC BY-SA 4.0"
+attribution: "From the Wikipedia article \"Biography\", revision 1377326147, by its contributors (https://en.wikipedia.org/w/index.php?title=Biography&action=history), under CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/). Only the introduction is kept."
+---
+
+# Biography
+
+A biography, or simply bio, is a detailed description or account of a person's life. It involves more than just basic facts like education, work, relationships, and death. It portrays a person's experience of these life events. Unlike a profile or curriculum vitae (résumé), a biography presents a subject's life story, highlighting various aspects of their life, including intimate details of experience, and may include an analysis of the subject's personality.
+Biographical works are usually non-fiction, but fiction can also be used to portray a person's life. One in-depth form of biographical coverage is called legacy writing. Works in diverse media, from literature to film, form the genre known as biography.
+An authorized biography is written with the permission, cooperation, and at times, participation of a subject or a subject's heirs. An unauthorized biography is one written without such permission or participation. An autobiography is written by its subject, sometimes with the assistance of a collaborator or ghostwriter.
+
+Source: <https://en.wikipedia.org/wiki/Biography>. Text from Wikipedia, licensed CC BY-SA 4.0.

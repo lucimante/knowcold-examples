@@ -1,0 +1,18 @@
+---
+title: "Shinzo Abe"
+origin: "https://en.wikipedia.org/wiki/Shinzo_Abe"
+author: "Wikipedia contributors"
+date: "2026-12-19"
+tags: ["wikipedia"]
+license: "CC BY-SA 4.0"
+attribution: "From the Wikipedia article \"Shinzo Abe\", revision 1389973206, by its contributors (https://en.wikipedia.org/w/index.php?title=Shinzo_Abe&action=history), under CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/). Only the introduction is kept."
+---
+
+# Shinzo Abe
+
+Shinzo Abe (21 September 1954 – 8 July 2022) was a Japanese politician and statesman who served as Prime Minister of Japan and President of the Liberal Democratic Party (LDP) from 2006 to 2007 and again from 2012 to 2020. With a total non-consecutive tenure of 8 years and 267 days, he is the longest serving prime minister in Japanese history.
+Abe was born in Tokyo into the prominent Satō–Kishi–Abe family, the son of LDP politician Shintaro Abe and grandson of prime minister Nobusuke Kishi. He graduated from Seikei University and also attended the University of Southern California. After graduating from university, Abe worked in industry and party posts before being elected to the House of Representatives in 1993. Abe served as LDP Secretary-General from 2003 to 2004 and Chief Cabinet Secretary under Prime Minister Junichiro Koizumi from 2005 to 2006, when he replaced Koizumi as LDP President and Prime Minister. Abe became Japan's youngest post-war premier, and the first born after World War II. A staunch conservative and member of the ultranationalist organization Nippon Kaigi, which holds negationist views on Japanese history, Abe took right-wing stances including downplaying Japanese atrocities in textbooks, denying government coercion in the recruitment of comfort women during the war, and seeking revision of Article 9 of the Constitution. In 2007, he initiated the Quadrilateral Security Dialogue with the US, Australia, and India, aimed at resisting China's rise as a superpower. He resigned as premier that year due to his government's unpopularity and illness.
+After recovering from his illness, Abe staged a political comeback in 2012, when he was again elected LDP President, leading the party to a landslide victory in that year's election. He became the first former Prime Minister to return to office since Shigeru Yoshida in 1948. In Abe's second term, he attempted to counter Japan's economic stagnation with "Abenomics", with mixed results. He was credited with reinstating the Trans-Pacific Partnership with a new agreement in 2018. In 2015, he passed the Legislation for Peace and Security which allowed deployment of the Japan Self-Defense Forces overseas under certain strict conditions, which was controversial and met with protests by Students Emergency Action for Liberal Democracy. Abe led the LDP to further victories in the 2014 and 2017 elections, becoming Japan's longest-serving Prime Minister. In 2020, he again resigned, citing a relapse of his illness, and was succeeded by Yoshihide Suga.
+In 2022, Abe was assassinated in Nara while delivering a campaign speech for the upper house elections. The killer, Tetsuya Yamagami, confessed he was motivated by Abe's ties with the Unification Church. This was the first assassination of a former Japanese Prime Minister since 1936. A polarizing figure in Japan, Abe was praised by his supporters for strengthening Japan's security and international stature, while opponents criticized him for nationalistic policies and historical negationism, which they viewed as threatening Japanese pacifism and damaging relations with China and South Korea.
+
+Source: <https://en.wikipedia.org/wiki/Shinzo_Abe>. Text from Wikipedia, licensed CC BY-SA 4.0.

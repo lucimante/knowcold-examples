@@ -1,0 +1,18 @@
+---
+title: "Enzyme"
+origin: "https://en.wikipedia.org/wiki/Enzyme"
+author: "Wikipedia contributors"
+date: "2026-12-19"
+tags: ["wikipedia"]
+license: "CC BY-SA 4.0"
+attribution: "From the Wikipedia article \"Enzyme\", revision 1390020059, by its contributors (https://en.wikipedia.org/w/index.php?title=Enzyme&action=history), under CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/). Only the introduction is kept."
+---
+
+# Enzyme
+
+An enzyme is a biological macromolecule, usually a protein, that acts as a biological catalyst, accelerating chemical reactions without being consumed in the process. The molecules on which enzymes act are called substrates, which are converted into products. Nearly all metabolic processes within a cell depend on enzyme catalysis to occur at biologically relevant rates. A metabolic pathway is typically composed of a series of enzyme-catalyzed steps. The study of enzymes is known as enzymology, and a related field focuses on pseudoenzymes—proteins that have lost catalytic activity but may retain regulatory or scaffolding functions, often indicated by alterations in their amino acid sequences or unusual 'pseudocatalytic' behavior.
+Enzymes are known to catalyze over 5,000 types of biochemical reactions. Other biological catalysts include catalytic RNA molecules, or ribozymes, which are sometimes classified as enzymes despite being composed of RNA rather than protein. More recently, biomolecular condensates have been recognized as a third category of biocatalysts, capable of catalyzing reactions by creating interfaces and gradients—such as ionic gradients—that drive biochemical processes, even when their component proteins are not intrinsically catalytic.
+Enzymes increase the reaction rate by lowering a reaction's activation energy, often by factors of millions. A striking example is orotidine 5′-phosphate decarboxylase, which accelerates a reaction that would otherwise take millions of years to occur in milliseconds. Like all catalysts, enzymes do not affect the overall equilibrium of a reaction and are regenerated at the end of each cycle. What distinguishes them is their high specificity, determined by their unique three-dimensional structure, and their sensitivity to factors such as temperature and pH. Enzyme activity can be enhanced by activators or diminished by inhibitors, many of which serve as drugs or poisons. Outside optimal conditions, enzymes may lose their structure through denaturation, leading to loss of function.
+Enzymes have widespread practical applications. In industry, they are used to catalyze the production of antibiotics and other complex molecules. In everyday life, enzymes in biological washing powders break down protein, starch, and fat stains, enhancing cleaning performance. Papain and other proteolytic enzymes are used in meat tenderizers to hydrolyze proteins, improving texture and digestibility. Their specificity and efficiency make enzymes indispensable in both biological systems and commercial processes.
+
+Source: <https://en.wikipedia.org/wiki/Enzyme>. Text from Wikipedia, licensed CC BY-SA 4.0.

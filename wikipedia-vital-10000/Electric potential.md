@@ -1,0 +1,19 @@
+---
+title: "Electric potential"
+origin: "https://en.wikipedia.org/wiki/Electric_potential"
+author: "Wikipedia contributors"
+date: "2026-12-19"
+tags: ["wikipedia"]
+license: "CC BY-SA 4.0"
+attribution: "From the Wikipedia article \"Electric potential\", revision 1382839761, by its contributors (https://en.wikipedia.org/w/index.php?title=Electric_potential&action=history), under CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/). Only the introduction is kept."
+---
+
+# Electric potential
+
+Electric potential, also known as the electrostatic potential or electric field potential, is a field of scalar quantities through space, often denoted with the letter φ or V, that gives, for each point in space, the electric potential energy per unit of electric charge that a point charge would have if it was located at that point: at every point, a particle of charge q would have the electric potential energy U=qV. The difference in electric potential energy U, ΔU=UB−UA, that a charged particle of charge q would have between two points A and B in a static electric field, equals q times the difference VB−VA of the electric potentials at A and B: UB−UA=q(VB−VA). More precisely, electric potential is the amount of work needed to move a test charge from a reference point to a specific point in a static electric field, normalized to a unit of charge. The test charge used is small enough that disturbance to the field-producing charges is unnoticeable, and its motion across the field is supposed to proceed with negligible acceleration, so as to avoid the test charge acquiring kinetic energy or producing radiation. By definition, the electric potential at the reference point is zero units. Typically, the reference point is earth or a point at infinity, although any point can be used.
+In classical electrostatics, the electrostatic field is a vector quantity expressed as the gradient of the electrostatic potential, which is a scalar quantity denoted by V or occasionally φ, equal to the electric potential energy of any charged particle at any location (measured in joules) divided by the charge of that particle (measured in coulombs). By dividing out the charge on the particle a quotient is obtained that is a property of the electric field itself. In short, an electric potential is the electric potential energy per unit charge.
+This value can be calculated in either a static (time-invariant) or a dynamic (time-varying) electric field at a specific time with the unit joules per coulomb (J⋅C−1) or volt (V). The electric potential at infinity is assumed to be zero.
+In electrodynamics, when time-varying fields are present, the electric field cannot be expressed only as a scalar potential. Instead, the electric field can be expressed as both the scalar electric potential and the magnetic vector potential. The electric potential and the magnetic vector potential together form a four-vector, so that the two kinds of potential are mixed under Lorentz transformations.
+Practically, the electric potential is a continuous function in all space, because a spatial derivative of a discontinuous electric potential yields an electric field of impossibly infinite magnitude. Notably, the electric potential due to an idealized point charge (proportional to 1 ⁄ r, with r the distance from the point charge) is continuous in all space except at the location of the point charge. Though electric field is not continuous across an idealized surface charge, it is not infinite at any point. Therefore, the electric potential is continuous across an idealized surface charge. Additionally, an idealized line of charge has electric potential (proportional to ln(r), with r the radial distance from the line of charge) is continuous everywhere except on the line of charge.
+
+Source: <https://en.wikipedia.org/wiki/Electric_potential>. Text from Wikipedia, licensed CC BY-SA 4.0.

@@ -1,0 +1,18 @@
+---
+title: "Ferdowsi"
+origin: "https://en.wikipedia.org/wiki/Ferdowsi"
+author: "Wikipedia contributors"
+date: "2026-12-19"
+tags: ["wikipedia"]
+license: "CC BY-SA 4.0"
+attribution: "From the Wikipedia article \"Ferdowsi\", revision 1391624395, by its contributors (https://en.wikipedia.org/w/index.php?title=Ferdowsi&action=history), under CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/). Only the introduction is kept."
+---
+
+# Ferdowsi
+
+Abul-Qāsem Mansur bin Hasan Tosi (940–1025), better known by his pen name Ferdowsi, was a Persian poet who is notable for being the author of the Shahnameh ("Book of Kings"), which is one of the world's longest epic poems created by a single poet, and the greatest epic of the Persian-speaking countries. Ferdowsi is celebrated as one of the most influential figures of Persian literature and one of the greatest in the history of literature.
+Born in 940, Ferdowsi came from a family of landed gentry. He spent the beginning of his life in the Samanid era and at the same time as the movement for independence and identity among Iranians. The Samanid kings, with the support of the Persian language, prepared a brilliant time for the cultivation of the Persian language and thought, and Ferdowsi is clearly indebted to his predecessors and all those who reached the pinnacle of the Persian language in the ninth and tenth centuries, and he was able to use that capital to express his speech so brilliantly. In a comprehensive look at Ferdowsi's knowledge and learnings, it can be said that he knew the Arabic language, but he did not dominate Arabic literature. In the "Baysunghur Shahnameh", Ferdowsi's name is associated with the title of "Hakim", which according to some refers to the wisdom of Khusrawani.
+Researchers believe that Ferdowsi began composing the Shahnameh based on the Abu-Mansuri Shahnameh at the age of 30. The only poem that has been clarified about him is the Shahnameh itself. The Shahnameh is Ferdowsi's most famous poem and one of the greatest writings of ancient Persian literature. Ferdowsi completed the Shahnameh in 995, three years before Sultan Mahmud of Ghazni's accession to the throne. In 1010, Ferdowsi completed the second edition. Other poems have also been attributed to Ferdowsi, though most of these claims are considered baseless. The most famous of them is the masnavi of Yusuf and Zulaikha. Another poem that is known to be by Ferdowsi is a satire in condemnation of Sultan Mahmud.
+In the Shahnameh, Ferdowsi links the culture of pre-Islamic Iran with the culture of post-Islamic Iran. It can be concluded from the Shahnameh that Ferdowsi was influenced by ancient Iranian religions such as Zoroastrianism, Zurvanism, Manichaeism, Mazdakism and Mithraism, although some researchers consider the source of these influences to be the themes of Ferdowsi's work, to which he was very loyal. Also, due to his peasant origins, he was familiar with the ancient culture and rituals of Iran, and later increased the scope of this knowledge, so that this knowledge established his poetic worldview. What Ferdowsi was dealing with was not only poetic, but also intellectual; he did not write fiction. Ferdowsi considers wisdom as the source and capital of all goodness. He believes that a person with wisdom recognizes good and evil from each other, and in this way, he reaches the happiness of this world and the salvation of that world. Ferdowsi carefully examined his motifs, most of which were from the Abu-Mansuri Shahnameh. He was able to gather an excerpt from the vast wealth of knowledge he had at his disposal to have a legacy carried by the Persians, Turks, and Indians.
+
+Source: <https://en.wikipedia.org/wiki/Ferdowsi>. Text from Wikipedia, licensed CC BY-SA 4.0.

@@ -1,0 +1,19 @@
+---
+title: "Hindustani language"
+origin: "https://en.wikipedia.org/wiki/Hindustani_language"
+author: "Wikipedia contributors"
+date: "2026-12-19"
+tags: ["wikipedia"]
+license: "CC BY-SA 4.0"
+attribution: "From the Wikipedia article \"Hindustani language\", revision 1392308574, by its contributors (https://en.wikipedia.org/w/index.php?title=Hindustani_language&action=history), under CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/). Only the introduction is kept."
+---
+
+# Hindustani language
+
+Hindustani is an Indo-Aryan language from the Indo-European language family native to the Hindi-Urdu Belt, and spoken across North, Central, West, and East India, as well as in Pakistan, as a lingua franca of the region. It is also spoken by a minority Deccani-speaking community which extends into South India. Hindustani is a pluricentric language with two standard registers, known as Hindi (Prakritised and Sanskritised register written in the Devanagari script) and Urdu (Persianised and Arabised register written in the Perso-Arabic script), both of which are official languages of India, with the latter also serving as the national language of Pakistan. Thus, it is also called Hindi–Urdu. Colloquial registers of the language fall on a spectrum between these standards.
+The concept of a Hindustani language as a "unifying language" or "fusion language" that could transcend communal and religious divisions across the subcontinent was endorsed by Mahatma Gandhi, as it was not seen to be associated with either the Hindu or Muslim communities as was the case with Hindi and Urdu respectively, and it was also considered a simpler language for people to learn. The conversion from Hindi to Urdu (or vice versa) is generally achieved by merely transliterating between the two scripts. Translation, on the other hand, is generally only required for religious and literary texts.
+Scholars trace the language's first written poetry, in the form of Old Hindi, to the Delhi Sultanate era around the twelfth and thirteenth century. During the period of the Delhi Sultanate, which covered most of today's India, eastern Pakistan, southern Nepal and Bangladesh and which resulted in the Hindu-Muslim cultures, the Prakrit base of Old Hindi became enriched with loanwords from Persian, Arabic and Turkic, evolving into the present form of Hindustani. The Hindustani vernacular became an expression of Indian national unity during the Indian Independence movement, and continues to be spoken as the common language of the people of the northern Indian subcontinent, which is reflected in the Hindustani vocabulary of Bollywood films and songs.
+The language's core vocabulary is derived from Prakrit and Sanskrit (via Prakrit), with substantial loanwords from Persian and Arabic (via Persian). It is often written in the Devanagari script or Nastaliq script in the case of Hindi and Urdu respectively, with romanisation increasingly employed in modern times as a neutral script.
+As of 2025, Hindi and Urdu together constitute the 3rd-most-spoken language in the world after English and Mandarin, with 855 million native and second-language speakers, according to Ethnologue, though this includes millions who self-reported their language as 'Hindi' on the Indian census but speak a number of other Hindi languages than Hindustani. The total number of Hindustani speakers was reported to be over 300 million in 1995, making Hindustani the third- or fourth-most spoken language in the world.
+
+Source: <https://en.wikipedia.org/wiki/Hindustani_language>. Text from Wikipedia, licensed CC BY-SA 4.0.

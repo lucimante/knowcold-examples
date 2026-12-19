@@ -1,0 +1,18 @@
+---
+title: "Pope"
+origin: "https://en.wikipedia.org/wiki/Pope"
+author: "Wikipedia contributors"
+date: "2026-12-19"
+tags: ["wikipedia"]
+license: "CC BY-SA 4.0"
+attribution: "From the Wikipedia article \"Pope\", revision 1392112183, by its contributors (https://en.wikipedia.org/w/index.php?title=Pope&action=history), under CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/). Only the introduction is kept."
+---
+
+# Pope
+
+The pope is the bishop of Rome and the head of the worldwide Catholic Church. He is also known as the supreme pontiff, Roman pontiff, or sovereign pontiff. From the 8th century until 1870, the pope was the sovereign or head of state of the Papal States, and since 1929 of the much smaller Vatican City State. From a Catholic viewpoint, the primacy of the bishop of Rome is largely derived from his role as the apostolic successor to Saint Peter, to whom primacy was conferred by Jesus, who gave Peter the Keys of Heaven and the powers of "binding and loosing", naming him as the "rock" upon which the Church would be built. The current pope is Leo XIV, who was elected on 8 May 2025 on the second day of the 2025 papal conclave.
+While his office is called the papacy, the jurisdiction of the episcopal see is called the Holy See. The word see comes from the Latin for 'seat' or 'chair' (sede, referring in particular to the one on which the newly elected pope sits during the enthronement ceremony). The Holy See is a sovereign entity under international law; it is headquartered in the distinctively independent Vatican City, a city-state which forms a geographical enclave within the conurbation of Rome. It was established by the Lateran Treaty in 1929 between Fascist Italy and the Holy See to ensure its political and spiritual independence. The Holy See is recognized by its adherence at various levels to international organizations and by means of its diplomatic relations and political accords with many independent states.
+According to Catholic tradition, the apostolic see of Rome was founded by Saint Peter and Saint Paul in the first century. The papacy is one of the longest enduring institutions in the world and has been a prominent force in human history. In ancient times, the popes helped spread Christianity and intervened to find resolutions in various doctrinal disputes. In the Middle Ages, they played a role of secular importance in Western Europe, often acting as arbitrators between Christian monarchs. In addition to the expansion of Christian faith and doctrine, modern popes are involved in ecumenism and interfaith dialogue, charitable work, and the defence of human rights.
+Over time, the papacy accrued broad secular and political influence, eventually rivalling those of territorial rulers. In recent centuries, the temporal authority of the papacy has declined and the office is now largely focused on religious matters. By contrast, papal claims of spiritual authority have been increasingly firmly expressed over time, culminating in 1870 with the proclamation of the dogma of papal infallibility for rare occasions when the pope speaks ex cathedra—literally 'from the chair (of Saint Peter)'—to issue a formal definition of faith or morals. The pope is considered one of the world's most powerful people due to the extensive diplomatic, cultural, and spiritual influence of his position on both 1.4 billion Catholics and those outside the Catholic faith, and because he heads the world's largest non-government provider of education and health care, with a vast network of charities.
+
+Source: <https://en.wikipedia.org/wiki/Pope>. Text from Wikipedia, licensed CC BY-SA 4.0.

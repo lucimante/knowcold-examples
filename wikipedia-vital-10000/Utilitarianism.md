@@ -1,0 +1,17 @@
+---
+title: "Utilitarianism"
+origin: "https://en.wikipedia.org/wiki/Utilitarianism"
+author: "Wikipedia contributors"
+date: "2026-12-19"
+tags: ["wikipedia"]
+license: "CC BY-SA 4.0"
+attribution: "From the Wikipedia article \"Utilitarianism\", revision 1391930469, by its contributors (https://en.wikipedia.org/w/index.php?title=Utilitarianism&action=history), under CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/). Only the introduction is kept."
+---
+
+# Utilitarianism
+
+Utilitarianism is a family of theories in normative ethics that prescribe actions that maximize happiness and well-being for all affected individuals. Utilitarian ideas encourage actions that lead to the greatest good for the greatest number. Although different varieties of utilitarianism admit different characterizations, the basic idea that underpins them all is, in some sense, to maximize utility, which is often defined in terms of well-being or related concepts. For instance, Jeremy Bentham, the founder of utilitarianism, described utility as the capacity of actions or objects to produce benefits, such as pleasure, happiness, and good, or to prevent harm, such as pain and unhappiness, to those affected.
+Utilitarianism is a version of consequentialism, which states that the consequences of any action are the only standard of right and wrong. Unlike other forms of consequentialism, such as egoism and altruism, egalitarian utilitarianism considers either the interests of all humanity or all sentient beings equally. Proponents of utilitarianism have disagreed on a number of issues, such as whether actions should be chosen based on their likely results (act utilitarianism), or whether agents should conform to rules that maximize utility (rule utilitarianism). There is also disagreement as to whether total utility (total utilitarianism) or average utility (average utilitarianism) should be maximized.
+The seeds of the theory can be found in the hedonists Aristippus and Epicurus who viewed happiness as the only good, the state consequentialism of the ancient Chinese philosopher Mozi who developed a theory to maximize benefit and minimize harm, and in the work of the medieval Indian philosopher Shantideva. The tradition of modern utilitarianism began with Jeremy Bentham, and continued with such philosophers as John Stuart Mill, Henry Sidgwick, R. M. Hare, and Peter Singer. The concept has been applied towards social welfare economics, questions of justice, the crisis of global poverty, the ethics of raising animals for food, and the importance of avoiding existential risks to humanity.
+
+Source: <https://en.wikipedia.org/wiki/Utilitarianism>. Text from Wikipedia, licensed CC BY-SA 4.0.

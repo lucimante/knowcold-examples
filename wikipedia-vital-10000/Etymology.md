@@ -1,0 +1,17 @@
+---
+title: "Etymology"
+origin: "https://en.wikipedia.org/wiki/Etymology"
+author: "Wikipedia contributors"
+date: "2026-12-19"
+tags: ["wikipedia"]
+license: "CC BY-SA 4.0"
+attribution: "From the Wikipedia article \"Etymology\", revision 1392065236, by its contributors (https://en.wikipedia.org/w/index.php?title=Etymology&action=history), under CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/). Only the introduction is kept."
+---
+
+# Etymology
+
+Etymology ( ET-ih-MOL-ə-jee) is the study of the origin and evolution of words—including their constituent units of sound and meaning—across time. In the 21st century, as a subfield within linguistics, etymology has become an increasingly rigorous scientific field of study. It is most directly tied to historical linguistics, philology, and semiotics, and additionally draws upon comparative semantics, morphology, pragmatics, and phonetics in order to construct a comprehensive and chronological catalogue of all meanings that a word (and its related parts) has carried throughout its history. The origin of any particular word is also known as its etymology.
+For languages with a long written history, etymologists make use of texts, particularly texts about the language itself, to gather knowledge about how words were used during earlier periods, how they developed in meaning and form, or when and how they entered the language. Etymologists also apply the methods of comparative linguistics to reconstruct information about forms that are too old for any direct information to be available. By analyzing related languages with a technique known as the comparative method, linguists can make inferences about their shared parent language and its vocabulary. In this way, word roots in many European languages, for example, can be traced back to the origin of the Indo-European language family.
+Even though etymological research originated from the philological tradition, much current etymological research is done on language families where little or no early documentation is available, such as Uralic and Austronesian.
+
+Source: <https://en.wikipedia.org/wiki/Etymology>. Text from Wikipedia, licensed CC BY-SA 4.0.

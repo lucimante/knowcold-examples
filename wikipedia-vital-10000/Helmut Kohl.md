@@ -1,0 +1,18 @@
+---
+title: "Helmut Kohl"
+origin: "https://en.wikipedia.org/wiki/Helmut_Kohl"
+author: "Wikipedia contributors"
+date: "2026-12-19"
+tags: ["wikipedia"]
+license: "CC BY-SA 4.0"
+attribution: "From the Wikipedia article \"Helmut Kohl\", revision 1392410131, by its contributors (https://en.wikipedia.org/w/index.php?title=Helmut_Kohl&action=history), under CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/). Only the introduction is kept."
+---
+
+# Helmut Kohl
+
+Helmut Josef Michael Kohl (3 April 1930 – 16 June 2017) was a German politician who served as chancellor of Germany from 1982 to 1998. He was leader of the Christian Democratic Union (CDU) from 1973 to 1998 and oversaw the end of the Cold War, German reunification, and the creation of the European Union (EU). Kohl's 16-year tenure is the longest in German post-war history, lasting just nine days longer than Angela Merkel's tenure, and is the longest for any elected chancellor of Germany.
+Born in Ludwigshafen to a Catholic family, Kohl joined the CDU in 1946 at the age of 16. He earned a PhD in history at Heidelberg University in 1958 and worked as a business executive before becoming a full-time politician. He was elected as the youngest member of the Parliament of Rhineland-Palatinate in 1959 and from 1969 to 1976 was minister president of the Rhineland-Palatinate state. Viewed during the 1960s and the early 1970s as a progressive within the CDU, he was elected national chairman of the party in 1973. After he had become party leader, Kohl was increasingly seen as a more conservative figure. In the 1976 and 1980 federal elections, his party performed well, but the social-liberal government of social democrat Helmut Schmidt was able to remain in power. After Schmidt had lost the support of the liberal FDP in 1982, Kohl was elected Chancellor through a constructive vote of no confidence, forming a coalition government with the FDP. Kohl chaired the G7 in 1985 and 1992.
+As Chancellor, Kohl was committed to European integration and especially to the Franco-German relationship; he was also a steadfast ally of the United States and supported Ronald Reagan's more aggressive policies to weaken the Soviet Union. Following the Revolutions of 1989, his government acted decisively, culminating in the German reunification in 1990. Kohl and French president François Mitterrand were the architects of the Maastricht Treaty, which established the European Union and the Euro currency. Kohl was also a central figure in the eastern enlargement of the EU, and his government led the effort to push for international recognition of Croatia, Slovenia, and Bosnia and Herzegovina when the states declared independence. He played a controversial role in resolving the Bosnian War. Domestically Kohl's policies from 1990 focused on integrating former East Germany into reunified Germany, and he moved the federal capital from the "provisional capital" Bonn back to Berlin, although he never resided there because the government offices were only relocated in 1999. Kohl also greatly increased federal spending on arts and culture. After his chancellorship, Kohl became honorary chairman of the CDU in 1998 but resigned from the position in 2000 in the wake of the CDU donations scandal, which damaged his reputation domestically.
+Kohl received the 1988 Charlemagne Prize and was named Honorary Citizen of Europe by the European Council in 1998. Following his death, Kohl was honoured with the first-ever European act of state in Strasbourg. Kohl was described as "the greatest European leader of the second half of the 20th century" by US presidents George H. W. Bush and Bill Clinton.
+
+Source: <https://en.wikipedia.org/wiki/Helmut_Kohl>. Text from Wikipedia, licensed CC BY-SA 4.0.

@@ -1,0 +1,18 @@
+---
+title: "Tin"
+origin: "https://en.wikipedia.org/wiki/Tin"
+author: "Wikipedia contributors"
+date: "2026-12-19"
+tags: ["wikipedia"]
+license: "CC BY-SA 4.0"
+attribution: "From the Wikipedia article \"Tin\", revision 1391896531, by its contributors (https://en.wikipedia.org/w/index.php?title=Tin&action=history), under CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/). Only the introduction is kept."
+---
+
+# Tin
+
+Tin is a chemical element; it has the symbol Sn (from Latin  stannum) and atomic number 50. A metallic-gray metal, tin is soft enough to be cut with little force, and a bar of tin can be bent by hand with little effort. When bent, a bar of tin makes a sound, the so-called "tin cry", as a result of twinning in tin crystals.
+Tin is a post-transition metal in group 14 of the periodic table of elements. It is obtained chiefly from the mineral cassiterite, which contains stannic oxide, SnO2. Tin shows a chemical similarity to both of its neighbors in group 14, germanium and lead, and has two main oxidation states, +2 and the slightly more stable +4. Tin is estimated as the 49th most abundant element on Earth, making up 0.00022% of its crust, and with 10 stable isotopes, it has the largest number of stable isotopes in the periodic table, due to its magic number of protons.
+It has two main allotropes: at room temperature, the stable allotrope is β-tin, a silvery-white, malleable metal; at low temperatures it is less dense grey α-tin, which has the diamond cubic structure. Metallic tin does not easily oxidize in air or water.
+The first tin alloy used on a large scale was bronze, made of 1⁄8 tin and 7⁄8 copper (12.5% and 87.5% respectively), from as early as 3000 BC. After 600 BC, pure metallic tin was produced. Pewter, which is an alloy of 85–90% tin with the remainder commonly consisting of copper, antimony, bismuth, and sometimes lead and silver, has been used for flatware since the Bronze Age. In modern times, tin is used in many alloys, most notably tin-lead soft solders, which are typically 60% or more tin, and in the manufacture of transparent, electrically conducting films of indium tin oxide in optoelectronic applications. Another large application is corrosion-resistant tin plating of steel. Because of the low toxicity of inorganic tin, tin-plated steel is widely used for food packaging as "tin cans". Some organotin compounds can be extremely toxic.
+
+Source: <https://en.wikipedia.org/wiki/Tin>. Text from Wikipedia, licensed CC BY-SA 4.0.

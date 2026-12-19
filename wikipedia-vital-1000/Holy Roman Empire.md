@@ -1,0 +1,18 @@
+---
+title: "Holy Roman Empire"
+origin: "https://en.wikipedia.org/wiki/Holy_Roman_Empire"
+author: "Wikipedia contributors"
+date: "2026-12-19"
+tags: ["wikipedia"]
+license: "CC BY-SA 4.0"
+attribution: "From the Wikipedia article \"Holy Roman Empire\", revision 1391256503, by its contributors (https://en.wikipedia.org/w/index.php?title=Holy_Roman_Empire&action=history), under CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/). Only the introduction is kept."
+---
+
+# Holy Roman Empire
+
+The Holy Roman Empire, also known as the Holy Roman Empire of the German Nation after 1512, was a polity comprising and controlling much of Central Europe and Western Europe, headed by the Holy Roman Emperor and characterized by a decentralized political structure. It developed in the Early Middle Ages (beginning in either 800 or 962) and lasted for a millennium until its dissolution in 1806 during the Napoleonic Wars. Initially, it consisted of three constituent kingdoms—Germany, Italy, and (from 1032) Burgundy—held together by the emperor's overlordship. By the 15th century, imperial governance had become concentrated in and upon the Kingdom of Germany, as the empire's effective control over Italy and Burgundy had largely disappeared.
+On 25 December 800, Pope Leo III crowned Charlemagne (the Frankish king) as Roman Emperor, reviving the title more than three centuries after the fall of the Western Roman Empire in 476. The title had again lapsed by 924 but was revived again in 962 with the crowning of Otto of Saxony as emperor by Pope John XII. Otto the Great (as he became known) was King of the Germans but as emperor he became Charlemagne's successor, ruling in lands that had been first brought together as the Carolingian Empire. From 962 until the 13th century, the empire was one of the most powerful monarchies in Europe. It depended on continuing cooperation between emperors and still relatively powerful and independent vassals. The empire reached its apex in terms of territorial expansion and power in the mid-13th century, under the House of Hohenstaufen, but this was an overextension and led to a partial collapse.
+The imperial office was traditionally elected: mostly by a handful of (predominantly German) prince-electors and electors-spiritual (archbishops). In theory and diplomacy, the emperors were considered first amongst equals of Europe's (at least its Catholic) monarchies.
+A process of Imperial Reform in the late 15th and early 16th centuries transformed the empire, creating a set of institutions which endured until its final demise in the 19th century. On 6 August 1806, Emperor Francis II abdicated and formally dissolved the empire following the creation by French emperor Napoleon of the Confederation of the Rhine from German client states loyal to France. For most of its history, the Empire primarily consisted of the entirety of the modern countries of the Czech Republic, Belgium, the Netherlands, Luxembourg, Liechtenstein, Monaco, Switzerland, Slovenia, Germany, Austria, and large swathes of what is now eastern France, northern and central Italy, and western Poland.
+
+Source: <https://en.wikipedia.org/wiki/Holy_Roman_Empire>. Text from Wikipedia, licensed CC BY-SA 4.0.

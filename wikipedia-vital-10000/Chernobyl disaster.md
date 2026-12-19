@@ -1,0 +1,18 @@
+---
+title: "Chernobyl disaster"
+origin: "https://en.wikipedia.org/wiki/Chernobyl_disaster"
+author: "Wikipedia contributors"
+date: "2026-12-19"
+tags: ["wikipedia"]
+license: "CC BY-SA 4.0"
+attribution: "From the Wikipedia article \"Chernobyl disaster\", revision 1392120376, by its contributors (https://en.wikipedia.org/w/index.php?title=Chernobyl_disaster&action=history), under CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/). Only the introduction is kept."
+---
+
+# Chernobyl disaster
+
+On 26 April 1986, reactor 4 of the Chernobyl Nuclear Power Plant, located near Pripyat in the Ukrainian SSR of the Soviet Union, exploded. The accident resulted in dozens of direct deaths and a major release of radioactive material into the environment, causing widespread health effects and requiring the establishment of the Chernobyl exclusion zone. The response involved more than 500,000 personnel and cost an estimated 18 billion rubles (about $80 billion in 2026). It remains the most destructive nuclear disaster and the most expensive disaster in history, with an estimated cost of US$700 billion. It is one of only two nuclear accidents rated at the maximum severity on the International Nuclear Event Scale, the other being the 2011 Fukushima nuclear accident in Japan.
+The disaster occurred while conducting a test to simulate the cooling of the reactor during a serious accident in blackout conditions. The operators carried out the test following an accidental drop in reactor power. Upon shutting down the reactor in an unstable condition, underlying design flaws led to a huge uncontrollable power surge. The reactor components ruptured and lost coolant, and the resulting steam explosions and meltdown destroyed the reactor building. That was followed by a core fire that dispersed radioactive contaminants across the Soviet Union and Europe. The Soviet government established an exclusion zone with a 10-kilometre (6.2 mi) radius 36 hours after the accident, initially evacuating around 49,000 people. That was later expanded to 30 kilometres (19 mi), resulting in the evacuation of approximately 68,000 more people. The government did not publicly acknowledge the disaster until two days after the explosion, when elevated radiation levels were detected in Sweden.
+Following the explosion, which killed 2 engineers and severely burned 2 others, an emergency operation began to put out the fires and stabilize the reactor. Of the 237 workers hospitalized, 134 showed symptoms of acute radiation syndrome (ARS); 28 of them died within three months. Over the next decade, 14 more workers (9 of whom had ARS) died of various causes, some related and some unrelated to radiation exposure. As of 2005, 6,000 cases of childhood thyroid cancer occurred within the affected populations (15 of them fatal), "a large fraction" being attributed to the accident. Long-term death estimates range from up to 4,000 in Ukraine, Belarus, and Russia (per the United Nations) to 16,000 in total across Europe.
+Pripyat was abandoned and replaced by the purpose-built city of Slavutych. The Chernobyl Nuclear Power Plant sarcophagus, completed in December 1986, reduced the spread of radioactive contamination and provided radiological protection for the crews of the undamaged reactors. In 2016–2018, the Chernobyl New Safe Confinement was constructed around the old sarcophagus to enable the removal of the reactor debris, and clean-up is scheduled for completion by 2065.
+
+Source: <https://en.wikipedia.org/wiki/Chernobyl_disaster>. Text from Wikipedia, licensed CC BY-SA 4.0.

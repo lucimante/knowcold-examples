@@ -1,0 +1,18 @@
+---
+title: "Census"
+origin: "https://en.wikipedia.org/wiki/Census"
+author: "Wikipedia contributors"
+date: "2026-12-19"
+tags: ["wikipedia"]
+license: "CC BY-SA 4.0"
+attribution: "From the Wikipedia article \"Census\", revision 1391740863, by its contributors (https://en.wikipedia.org/w/index.php?title=Census&action=history), under CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/). Only the introduction is kept."
+---
+
+# Census
+
+A census (from the Latin censere, 'to assess') is the procedure of systematically acquiring, recording, and calculating information about the members of a given population, which is then usually presented through statistics. This term is used mostly in connection with national population and housing censuses. Other common censuses include censuses of agriculture, traditional culture, businesses, supplies, and traffic censuses. The United Nations (UN) defines the essential features of population and housing censuses as "individual enumeration, universality within a defined territory, simultaneity, and defined periodicity", and recommends that population censuses be conducted at least every ten years. UN recommendations also cover census topics to be collected, official definitions, classifications, and other information to coordinate international practices.
+The UN's Food and Agriculture Organization (FAO), in turn, defines the census of agriculture as "a statistical operation for collecting, processing and disseminating data on the structure of agriculture, covering the whole or a significant part of a country." "In a census of agriculture, data are collected at the holding level."
+The word is of Latin origin: during the Roman Republic, the census was a list of all adult males fit for military service. The modern census is essential for international comparisons of all types of statistics, and censuses collect data on many attributes of a population, not just the number of individuals. Censuses typically began as the only method of collecting national demographic data and are now part of a larger system of different surveys. Although population and citizenship estimates remain an important function of a census, including the exact geographic distribution of the population or the agricultural population, statistics can be produced on combinations of attributes, e.g., education by age and sex in different regions. Current administrative data systems allow for other approaches to enumeration with the same level of detail but raise concerns about privacy and the possibility of biased estimates.
+A census can be contrasted with sampling, in which information is obtained only from a subset of a population. Typically, the main population estimates are updated through such intercensal estimates. Modern census data are commonly used for research, business marketing, and planning, and as well as a baseline for designing sample surveys by providing a sampling frame, such as an address register. Census counts are necessary to adjust samples to be representative of a population by weighting them as is common in opinion polling. Similarly, stratification requires knowledge of the relative sizes of different population strata, which can be derived from census enumerations. In some countries, the census provides the official counts used to apportion the number of elected representatives to regions (sometimes controversially – e.g., Utah v. Evans). In many cases, a carefully chosen random sample can provide more accurate information than attempts to conduct a population census.
+
+Source: <https://en.wikipedia.org/wiki/Census>. Text from Wikipedia, licensed CC BY-SA 4.0.

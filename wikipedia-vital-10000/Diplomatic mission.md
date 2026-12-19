@@ -1,0 +1,17 @@
+---
+title: "Diplomatic mission"
+origin: "https://en.wikipedia.org/wiki/Diplomatic_mission"
+author: "Wikipedia contributors"
+date: "2026-12-19"
+tags: ["wikipedia"]
+license: "CC BY-SA 4.0"
+attribution: "From the Wikipedia article \"Diplomatic mission\", revision 1392207229, by its contributors (https://en.wikipedia.org/w/index.php?title=Diplomatic_mission&action=history), under CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/). Only the introduction is kept."
+---
+
+# Diplomatic mission
+
+A diplomatic mission or foreign mission is a group of people from a state or organization present in another state to represent the sending state or organization officially in the receiving or host state. In practice, the phrase usually denotes an embassy or high commission, which is the main office of a country's diplomatic representatives to another country; it is usually, but not necessarily, based in the receiving state's capital city.
+Consulates, on the other hand, are smaller diplomatic missions that are normally located in major cities of the receiving state (but can be located in the capital, typically when the sending country has no embassy in the receiving state). In addition to being a diplomatic mission to the country in which it is located, an embassy may also be a non-resident permanent mission to one or more other countries.
+The term embassy is sometimes used interchangeably with chancery, the physical office or site of a diplomatic mission. Consequently, the terms "embassy residence" and "embassy office" are used to distinguish between the ambassador's residence and the chancery.
+
+Source: <https://en.wikipedia.org/wiki/Diplomatic_mission>. Text from Wikipedia, licensed CC BY-SA 4.0.

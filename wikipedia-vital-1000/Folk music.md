@@ -1,0 +1,16 @@
+---
+title: "Folk music"
+origin: "https://en.wikipedia.org/wiki/Folk_music"
+author: "Wikipedia contributors"
+date: "2026-12-19"
+tags: ["wikipedia"]
+license: "CC BY-SA 4.0"
+attribution: "From the Wikipedia article \"Folk music\", revision 1390119787, by its contributors (https://en.wikipedia.org/w/index.php?title=Folk_music&action=history), under CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/). Only the introduction is kept."
+---
+
+# Folk music
+
+Folk music is a music genre that includes traditional folk music and the contemporary genre that evolved from the former during the 20th-century folk revival (American folk music revival). Some types of folk music may be called world music. Traditional folk music has been defined in several ways: as music transmitted orally, music with unknown composers, music that is played on traditional instruments, music about cultural or national identity, music that changes between generations (folk process), music associated with a people's folklore, or music performed by custom over a long period of time. It has been contrasted with commercial and classical styles. The term originated in the 19th century, but folk music extends beyond that.
+Starting in the mid-20th century, a new form of popular folk music evolved from traditional folk music. This process and period is sometimes called the second folk revival and reached a zenith in the 1960s. This form of music is also called contemporary folk music or folk revival music to distinguish it from earlier folk forms. Smaller similar revivals have occurred elsewhere in the world at other times, but the term folk music has typically not been applied to the new music created during those revivals. This type of folk music also includes fusion genres such as folk rock, folk metal, and others. While contemporary folk music is a genre generally distinct from traditional folk music, in U.S. English it shares the same name, and it often shares the same performers and venues as traditional folk music.
+
+Source: <https://en.wikipedia.org/wiki/Folk_music>. Text from Wikipedia, licensed CC BY-SA 4.0.

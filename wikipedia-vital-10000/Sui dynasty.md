@@ -1,0 +1,18 @@
+---
+title: "Sui dynasty"
+origin: "https://en.wikipedia.org/wiki/Sui_dynasty"
+author: "Wikipedia contributors"
+date: "2026-12-19"
+tags: ["wikipedia"]
+license: "CC BY-SA 4.0"
+attribution: "From the Wikipedia article \"Sui dynasty\", revision 1378031675, by its contributors (https://en.wikipedia.org/w/index.php?title=Sui_dynasty&action=history), under CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/). Only the introduction is kept."
+---
+
+# Sui dynasty
+
+The Sui dynasty ( SWAY) was a Chinese imperial dynasty that ruled from 581 to 618 AD. The re-unification of China proper under the Sui brought the Northern and Southern dynasties era to a close, ending a prolonged period of political division since the War of the Eight Princes. The Sui endeavoured to rebuild the state, re-establishing and reforming many imperial institutions; in so doing, the Sui laid much of the foundation for the subsequent Tang dynasty, which after toppling the Sui would ultimately preside over a new golden age in Chinese history. Often compared to the Qin dynasty (221–206 BC), the Sui likewise unified China after a prolonged period of division, undertook wide-ranging reforms and construction projects to consolidate state power, and collapsed after a brief period.
+The dynasty was founded by Yang Jian (Emperor Wen), who had been a member of the military aristocracy that had developed in the northwest during the prolonged period of division. The Sui capital was initially based in Daxing (Chang'an, modern Xi'an), but later moved to Luoyang in 605 AD, which had been re-founded as a planned city. Wen and his successor Emperor Yang undertook various centralising reforms, most notably among them the equal-field system that aimed to reduce economic inequality and improve agricultural productivity, the Five Departments and Six Boards system, which preceded the Three Departments and Six Ministries system, and the standardisation and re-unification of the coinage. The Sui also encouraged the spread of Buddhism throughout the empire. By the dynasty's mid-point, the state experienced considerable prosperity, enjoying a vast agricultural surplus that supported rapid population growth.
+The Sui engaged in many construction mega-projects, including the Grand Canal, the extension of the Great Wall, and the reconstruction of Luoyang. The canal linked Luoyang in the east with Chang'an in the west, with the eastern economic and agricultural centres towards Jiangdu (now Yangzhou, Jiangsu) and Yuhang (now Hangzhou), and with the northern frontiers (near modern Beijing). While the initial motivations of the canal were improving grain shipments to the capital and military logistics—including the transportation of troops—the new, reliable inland route would ultimately facilitate domestic trade, the flow of people, and cultural exchange for centuries. These mega-projects were led by an efficient centralised bureaucracy, but forcibly conscripted millions of workers at a heavy human cost.
+After a series of military campaigns against the Goguryeo in the Korean Peninsula, which had ended in defeat by 614 AD, the dynasty disintegrated amid popular revolts that culminated in the assassination of Emperor Yang by a minister named Yuwen Huaji in 618 AD. The dynasty, which lasted for only 37 years, was undermined by ambitious wars and construction projects, which overstretched its resources. Particularly, under Emperor Yang, heavy taxation and compulsory labour duties would eventually induce widespread revolts and brief civil war following the fall of the dynasty.
+
+Source: <https://en.wikipedia.org/wiki/Sui_dynasty>. Text from Wikipedia, licensed CC BY-SA 4.0.

@@ -1,0 +1,17 @@
+---
+title: "Circumcision"
+origin: "https://en.wikipedia.org/wiki/Circumcision"
+author: "Wikipedia contributors"
+date: "2026-12-19"
+tags: ["wikipedia"]
+license: "CC BY-SA 4.0"
+attribution: "From the Wikipedia article \"Circumcision\", revision 1391878697, by its contributors (https://en.wikipedia.org/w/index.php?title=Circumcision&action=history), under CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/). Only the introduction is kept."
+---
+
+# Circumcision
+
+Circumcision is a surgical procedure that removes the foreskin from the human penis. In the procedure's most common form, the foreskin is extended with forceps, then a circumcision device may be placed, after which the foreskin is excised. Topical or locally injected anesthesia is generally used to reduce pain and physiologic stress. Circumcision is undertaken for religious, cultural, social, and medical reasons. It may be medically necessary in cases of phimosis, chronic urinary tract infections (UTIs), and other pathologies of the penis that do not resolve with other treatments. The procedure is contraindicated in cases of certain genital structure abnormalities or poor general health.
+The procedure is associated with reduced rates of urinary tract infections and sexually transmitted infections including incidence of cancer-causing forms of human papillomavirus (HPV), and is known to reduce HIV transmission among heterosexual men in high-risk populations by up to 60%; its prophylactic efficacy against HIV transmission in the developed world or among men who have sex with men is debated. Neonatal circumcision decreases the risk of penile cancer, though the disease is considered rare. Complication rates increase significantly with age. Bleeding, infection, and the removal of either too much or too little foreskin are the most common acute complications, while meatal stenosis is the most common long-term. There are various cultural, social, legal, religious and ethical views on circumcision. Major medical organizations hold differing views on circumcision's prophylactic efficacy in developed countries. Some medical organizations take the position that it carries prophylactic health benefits that outweigh the risks, while others hold that its medical benefits are not sufficient to justify it.
+Circumcision is one of the world's most common and oldest medical procedures, with 37–39% of men globally circumcised. Non-religious circumcision originated in England during the 1850s. The procedure has since spread globally, becoming established as a way to prevent sexually transmitted infections with varying prevalence by country. Beyond use as a prophylactic or treatment option in healthcare, circumcision plays a major role in many of the world's cultures and religions, most prominently Judaism and Islam. Brit milah, which involves circumcision, is among the most important commandments in Judaism and considered obligatory. In some African and Eastern Christian denominations male circumcision is required. It is widespread in the United States, South Korea, the Philippines, Israel, Muslim-majority countries, and most of Africa. It is relatively rare for non-religious reasons in Latin America, Europe, Australia, New Zealand, most of Asia, and parts of Southern Africa. The origin of circumcision is not known with certainty, but the oldest documentation comes from ancient Egypt.
+
+Source: <https://en.wikipedia.org/wiki/Circumcision>. Text from Wikipedia, licensed CC BY-SA 4.0.

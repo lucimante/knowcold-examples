@@ -1,0 +1,18 @@
+---
+title: "Samuel Beckett"
+origin: "https://en.wikipedia.org/wiki/Samuel_Beckett"
+author: "Wikipedia contributors"
+date: "2026-12-19"
+tags: ["wikipedia"]
+license: "CC BY-SA 4.0"
+attribution: "From the Wikipedia article \"Samuel Beckett\", revision 1392200562, by its contributors (https://en.wikipedia.org/w/index.php?title=Samuel_Beckett&action=history), under CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/). Only the introduction is kept."
+---
+
+# Samuel Beckett
+
+Samuel Barclay Beckett ( ; 13 April 1906 – 22 December 1989) was an Irish playwright, novelist, and poet. Written in both English and French, his literary and theatrical works feature bleak, impersonal, and tragicomic episodes of life, coupled with black comedy and literary nonsense. As a key proponent of Irish literature, he is best known for his tragicomedy play Waiting for Godot (1953), and is widely regarded as one of the most influential and important writers of the 20th century, credited with transforming modern theatre. For his foundational contribution to both literature and theatre, Beckett received the 1969 Nobel Prize in Literature, "for his writing, which—in new forms for the novel and drama—in the destitution of modern man acquires its elevation."
+During his early career, Beckett worked as a literary critic and commentator, and in 1930 he took up a role as a lecturer in Dublin. He wrote his first novel Dream of Fair to Middling Women in 1932, but it was not published until after his death. Around this time, Beckett also began studying artistic expressions and art history, particularly of paintings displayed at the National Gallery of Ireland. He was a close friend of the Irish writer James Joyce, and cited him as a major inspiration for his works. As a resident of Paris for most of his adult life, Beckett wrote in both French and English, sometimes under the pseudonym Andrew Belis. His later literary works, especially his plays, became increasingly austere and minimalistic as his career progressed, involving more aesthetic and linguistic experimentation, with techniques of stream of consciousness, repetition and self-reference. During the Second World War, Beckett became a member of the French Resistance group Gloria SMH (Réseau Gloria) and was awarded the Croix de Guerre in 1945.
+His works were well received by critics and theatre audiences during his own lifetime, and his career spanned both Ireland and France, with short stints in Germany and Italy. During these terms, Beckett collaborated with many leading actors, actresses and theatre directors for his plays. Beckett's works are known for their existential themes, and these made them an important part of 20th-century plays and dramas. In 1961, he shared the inaugural Prix International with Jorge Luis Borges. He was also the first Saoi of the Aosdána, having been elected to the position in 1984.
+Beckett is considered to be one of the last modernist writers and a key figure in what Martin Esslin called the "Theatre of the Absurd." He died in 1989 and was buried at the Cimetière du Montparnasse. He posthumously became one of the most prized and widely discussed Irish authors, and several landmarks have been named in his honour, with the most notable being the Samuel Beckett Bridge in Dublin. His best-known play, Waiting for Godot, has since become a centrepiece of modernist literature, and in a public poll by London's Royal National Theatre in 1998, it was voted as "the most significant English-language play of the 20th century."
+
+Source: <https://en.wikipedia.org/wiki/Samuel_Beckett>. Text from Wikipedia, licensed CC BY-SA 4.0.

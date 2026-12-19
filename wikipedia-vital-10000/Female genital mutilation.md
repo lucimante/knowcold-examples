@@ -1,0 +1,18 @@
+---
+title: "Female genital mutilation"
+origin: "https://en.wikipedia.org/wiki/Female_genital_mutilation"
+author: "Wikipedia contributors"
+date: "2026-12-19"
+tags: ["wikipedia"]
+license: "CC BY-SA 4.0"
+attribution: "From the Wikipedia article \"Female genital mutilation\", revision 1388587673, by its contributors (https://en.wikipedia.org/w/index.php?title=Female_genital_mutilation&action=history), under CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/). Only the introduction is kept."
+---
+
+# Female genital mutilation
+
+Female genital mutilation (FGM) (also known as female genital cutting, female genital mutilation/cutting (FGM/C) and female circumcision) is the cutting or removal of some or all of the vulva for non-medical reasons. FGM prevalence varies worldwide, but is significantly present in some countries of Africa, Asia, and the Middle East, and within their diasporas. As of 2024, UNICEF estimates that more than 230 million girls and women worldwide had been subjected to one or more types of FGM, including over 144 million in Africa, over 80 million in Asia, over 6 million in the Middle East, and another 1–2 million in small practising communities and countries of migration elsewhere. This total was 30 million (15%) higher than UNICEF's 2016 estimate; although FGM is not becoming more common globally, UNICEF notes that progress towards eliminating the practice remains too slow and is being outpaced by population growth, particularly where FGM is most prevalent.
+Typically carried out by a traditional cutter using a blade, FGM is conducted from days after birth to puberty and beyond. In half of the countries for which national statistics are available, most girls are cut before the age of five. Procedures differ according to the country or ethnic group. They include removal of the clitoral hood (type 1-a) and clitoral glans (1-b); removal of the inner labia (2-a); and removal of the inner and outer labia and closure of the vulva (type 3). In this last procedure, known as infibulation, a small hole is left for the passage of urine and menstrual fluid, the vagina is opened for intercourse and opened further for childbirth. FGM is commonly performed without any form of anesthesia or analgesia and with non-medical equipment such as razor blades.
+The practice is rooted in gender inequality, attempts to control female sexuality, religious beliefs and ideas about purity, modesty, and beauty. It is usually initiated and carried out by women, who see it as a source of honour, and who fear that failing to have their daughters and granddaughters cut will expose the girls to social exclusion. Adverse health effects depend on the type of procedure; they can include recurrent infections, difficulty urinating and passing menstrual flow, chronic pain, the development of cysts, an inability to get pregnant, complications during childbirth, and fatal bleeding. There are no known health benefits.
+There have been international efforts since the 1970s to persuade practitioners to abandon FGM, and it has been outlawed or restricted in most of the countries in which it occurs, although the laws are often poorly enforced. Since 2010, the United Nations has called upon healthcare providers to stop performing all forms of the procedure, including reinfibulation after childbirth and symbolic "nicking" of the clitoral hood. The opposition to the practice is not without its critics, particularly among anthropologists, who have raised questions about cultural relativism and the universality of human rights.
+
+Source: <https://en.wikipedia.org/wiki/Female_genital_mutilation>. Text from Wikipedia, licensed CC BY-SA 4.0.

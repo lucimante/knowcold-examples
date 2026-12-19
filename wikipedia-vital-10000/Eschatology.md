@@ -1,0 +1,18 @@
+---
+title: "Eschatology"
+origin: "https://en.wikipedia.org/wiki/Eschatology"
+author: "Wikipedia contributors"
+date: "2026-12-19"
+tags: ["wikipedia"]
+license: "CC BY-SA 4.0"
+attribution: "From the Wikipedia article \"Eschatology\", revision 1391306225, by its contributors (https://en.wikipedia.org/w/index.php?title=Eschatology&action=history), under CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/). Only the introduction is kept."
+---
+
+# Eschatology
+
+Eschatology ( ; from Ancient Greek  ἔσχατος (éskhatos) 'last' and  -logy) concerns expectations of the end of the present age, human history, or the world itself. The end of the world or end times is predicted by several world religions, which teach that negative world events will reach a climax. Belief that the end of the world is imminent is known as apocalypticism, and over time has been held both by members of mainstream religions and by doomsday cults. In the context of mysticism, the term refers metaphorically to the end of ordinary reality and to reunion with the divine. Many religions treat eschatology as a future event prophesied in sacred texts or in folklore, while other religions may have concepts of renewal or transformation after significant events.
+The Abrahamic religions maintain a linear cosmology, with end-time scenarios containing themes of transformation and redemption. In Judaism, the term "end of days" makes reference to the Messianic Age and includes an in-gathering of the exiled Jewish diaspora, the coming of the Messiah, the resurrection of the righteous, and the world to come. Christianity depicts the end time as a period of tribulation that precedes the second coming of Christ, who will face the rise of the Antichrist along with his power structure and false prophets, and usher in the Kingdom of God. The explicit description of a new earth is primarily found in Christian teachings (this description can be found in Chapter 21 of the Book of Revelation). In Islam, numerous Shia and Sunni hadiths describe various events preceding the Day of Judgment. Among these are the emergence of the Mahdi, the appearance of the Masih ad-Dajjal (Antichrist), and the subsequent descent of Isa (Jesus), who will accompany the Mahdi and defeat the Antichrist. This will be followed by a sequence of events culminating in the sun rising from the west and the beginning of the Qiyāmah (Judgment Day).
+Indian religions tend to have more cyclical worldviews, with end-time eschatologies characterized by decay, redemption, and rebirth (though some believe transitions between cycles are relatively uneventful). In Hinduism, the end time occurs when Kalki, the final incarnation of Vishnu, descends atop a white horse and brings an end to the current Kali Yuga, completing a cycle that starts again with the regeneration of the world. In Buddhism, the Buddha predicted his teachings would be forgotten after 5,000 years, followed by turmoil. It says a bodhisattva named Maitreya will appear and rediscover the teachings of the Buddha Dharma, and that the ultimate destruction of the world will then come through seven suns.
+Since the development of the concept of deep time in the 18th century and the calculation of the estimated age of planet Earth, scientific discourse about end times has considered the ultimate fate of the universe. Theories have included the Big Rip, Big Crunch, Big Bounce, and Big Freeze (heat death). Social and scientific commentators also worry about global catastrophic risks and scenarios that could result in human extinction.
+
+Source: <https://en.wikipedia.org/wiki/Eschatology>. Text from Wikipedia, licensed CC BY-SA 4.0.

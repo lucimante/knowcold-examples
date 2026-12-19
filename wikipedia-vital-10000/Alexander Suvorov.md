@@ -1,0 +1,18 @@
+---
+title: "Alexander Suvorov"
+origin: "https://en.wikipedia.org/wiki/Alexander_Suvorov"
+author: "Wikipedia contributors"
+date: "2026-12-19"
+tags: ["wikipedia"]
+license: "CC BY-SA 4.0"
+attribution: "From the Wikipedia article \"Alexander Suvorov\", revision 1388152570, by its contributors (https://en.wikipedia.org/w/index.php?title=Alexander_Suvorov&action=history), under CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/). Only the introduction is kept."
+---
+
+# Alexander Suvorov
+
+Count Alexander Vasilyevich Suvorov-Rymniksky, Prince of Italy (24 November [O.S. 13 November] 1729 or 1730 – 18 May [O.S. 6 May] 1800) was a Russian general and military theorist in the service of the Russian Empire.
+Born in Moscow, he studied military history as a young boy and joined the Imperial Russian Army at the age of 17. Promoted to colonel in 1762 for his successes during the Seven Years' War, his victories during the War of the Bar Confederation included the capture of Kraków and victories at Orzechowo, Lanckorona, and Stołowicze. His reputation rose further when, in the Russo-Turkish War of 1768–1774, he captured Turtukaya twice and won a decisive victory at Kozludzha. After a period of little progress, he was promoted to general and led Russian forces in the Russo-Turkish War of 1787–1792, participating in the siege of Ochakov, as well as victories at Kinburn and Focșani.
+Suvorov won a decisive victory at the Battle of Rymnik, and afterwards decisively defeated the Ottomans in the storming of Izmail. His victories at Focșani and Rymnik established him as the most brilliant general in Russia, if not in all of Europe. In 1794, he put down the Polish uprising, defeating them at the battle of Praga and elsewhere. After Catherine the Great died in 1796, her successor Paul I often quarrelled with Suvorov. After a period of ill-favour, Suvorov was recalled to a field marshal position at the outbreak of the French Revolutionary Wars. He was given command of the Austro-Russian army, and after a series of victories, such as the battle of the Trebbia, he captured Milan and Turin, and nearly erased all of Napoleon's Italian conquests of 1796–97. After an Austro-Russian army was defeated in Switzerland, Suvorov, ordered to reinforce them, was cut off by André Masséna and later surrounded in the Swiss Alps. Suvorov's successful extraction of the exhausted, ill-supplied, and heavily-outnumbered Russian army was rewarded by a promotion to generalissimo (Russian: генералиссимус, romanized: generalissimus). The most prominent battle was in the Muottental. According to one statement, Masséna himself would later confess that he would exchange all of his victories for Suvorov's passage of the Alps; as per another, Masséna said that he would never forgive him for the crossing accomplished by him in Switzerland. Suvorov died in 1800 of illness in Saint Petersburg. He was instrumental in expanding the Russian Empire, as his success ensured Russia's conquering of Kuban, Crimea, and New Russia.
+He was one of the foremost generals in all of military history, and considered the greatest military commander in Russian history. Undefeated in major engagements, he has been described as the best general Republican France ever fought against, and noted as "one of those rare generals who were consistently successful despite suffering from considerable disadvantages and lack of support and resources." Suvorov was also admired by his soldiers throughout his whole military life, and was respected for his honest service and truthfulness.
+
+Source: <https://en.wikipedia.org/wiki/Alexander_Suvorov>. Text from Wikipedia, licensed CC BY-SA 4.0.

@@ -1,0 +1,18 @@
+---
+title: "Martin Scorsese"
+origin: "https://en.wikipedia.org/wiki/Martin_Scorsese"
+author: "Wikipedia contributors"
+date: "2026-12-19"
+tags: ["wikipedia"]
+license: "CC BY-SA 4.0"
+attribution: "From the Wikipedia article \"Martin Scorsese\", revision 1391215923, by its contributors (https://en.wikipedia.org/w/index.php?title=Martin_Scorsese&action=history), under CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/). Only the introduction is kept."
+---
+
+# Martin Scorsese
+
+Martin Charles Scorsese (  skor-SESS-ee; Italian: [skorˈseːze, -se]; born November 17, 1942) is an American filmmaker. One of the major figures of the New Hollywood era, he is widely considered one of the greatest and most influential directors in the history of cinema. He has received numerous accolades, including an Academy Award, four British Academy Film Awards, three Emmy Awards, a Grammy Award, and three Golden Globes. Scorsese has also been honored with the AFI Life Achievement Award in 1997, the Film Society of Lincoln Center tribute in 1998, the Kennedy Center Honor in 2007, the Golden Globe Cecil B. DeMille Award in 2010, and the BAFTA Fellowship in 2012. Six of his films have been inducted into the National Film Registry by the Library of Congress as "culturally, historically or aesthetically significant".
+Scorsese received a Master of Arts degree from New York University in 1968. His directorial debut, Who's That Knocking at My Door (1967), was accepted into the Chicago International Film Festival. In the 1970s and 1980s, Scorsese's films, much influenced by his Italian-American background and upbringing in New York City, centered on macho-posturing men and explored crime, machismo, nihilism and Catholic concepts of guilt and redemption. His trademark styles of extensive use of slow motion and freeze frames, voice-over narration, graphic depictions of extreme violence, liberal use of profanity and collaboration with Robert De Niro were first shown in Mean Streets (1973).
+Scorsese continued his association with De Niro directing him in nine more films, including Taxi Driver (1976), New York, New York (1977), Raging Bull (1980), The King of Comedy (1982), Goodfellas (1990), Cape Fear (1991), Casino (1995), and The Irishman (2019). In the following decades, he also garnered box office success with a series of six collaborations with Leonardo DiCaprio, including Gangs of New York (2002), The Aviator (2004), The Departed (2006)—which won him the Academy Award for Best Director—Shutter Island (2010), and The Wolf of Wall Street (2013). He worked with both De Niro and DiCaprio on Killers of the Flower Moon (2023). He also directed After Hours (1985), The Color of Money (1986), The Last Temptation of Christ (1988), The Age of Innocence (1993), Kundun (1997), Hugo (2011), and Silence (2016).
+In television, Scorsese has directed episodes for the HBO series Boardwalk Empire (2010–2014) and Vinyl (2016), as well as the HBO documentary Public Speaking (2010) and the Netflix docu-series Pretend It's a City (2021). He has also made several documentaries focusing on rock music such as The Last Waltz (1978), No Direction Home (2005), and Shine a Light (2008) as well as film history with A Personal Journey with Martin Scorsese Through American Movies (1995) and My Voyage to Italy (1999). An advocate for film preservation and restoration, he has founded three nonprofit organizations including The Film Foundation in 1990. His life was profiled in the Apple TV+ docuseries Mr. Scorsese (2025).
+
+Source: <https://en.wikipedia.org/wiki/Martin_Scorsese>. Text from Wikipedia, licensed CC BY-SA 4.0.

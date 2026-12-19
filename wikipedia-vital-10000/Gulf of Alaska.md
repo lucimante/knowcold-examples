@@ -1,0 +1,20 @@
+---
+title: "Gulf of Alaska"
+origin: "https://en.wikipedia.org/wiki/Gulf_of_Alaska"
+author: "Wikipedia contributors"
+date: "2026-12-19"
+tags: ["wikipedia"]
+license: "CC BY-SA 4.0"
+attribution: "From the Wikipedia article \"Gulf of Alaska\", revision 1390415986, by its contributors (https://en.wikipedia.org/w/index.php?title=Gulf_of_Alaska&action=history), under CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/). Only the introduction is kept."
+---
+
+# Gulf of Alaska
+
+The Gulf of Alaska (Tlingit: Yéil T'ooch’)   is an arm of the Pacific Ocean defined by the curve of the southern coast of Alaska, stretching from Kabuch Point in the Alaska Peninsula and Kodiak Island in the west to the Cape Spencer in the east, where Glacier Bay is found and start the Inside Passage (Coastal Waters of Southeast Alaska and British Columbia).
+The Gulf shoreline is a combination of forest, mountain and a number of tidewater glaciers.  Alaska's largest glaciers, the Malaspina Glacier and Bering Glacier, spill out onto the coastal line along the Gulf of Alaska. The coast is heavily indented with Cook Inlet and Prince William Sound, the two largest connected bodies of water. It includes Yakutat Bay. Lituya Bay (a fjord north of Cross Sound, and south of Mount Fairweather) is the site of the largest recorded tsunami in history. It serves as a sheltered anchorage for fishing boats.
+
+The Gulf of Alaska is considered a Class I, productive ecosystem with more than 300 grams of carbon per square meter per year based on SeaWiFS data.
+Deep water corals can be found in the Gulf of Alaska. Primnoa pacifica has contributed to the location being labeled as Habitat Areas of Particular Concern. P. pacifica is a deep water coral typically found between 150 metres (490 ft) and 900 metres (3,000 ft) here.
+Due to the North Pacific Current, which is in turn fed by the warm Kuroshio Current, the Gulf of Alaska remains ice-free throughout the year. In 1977, the Gulf of Alaska started to manifest an unexpected and at that time inexplicable shift on its normal climate regime, resulting in a growth of the mean temperature of the sea surface and in an increased availability and variety of commercial fish species. A similar volatile climate change was observed during the 1970s in the North Pacific seas.
+
+Source: <https://en.wikipedia.org/wiki/Gulf_of_Alaska>. Text from Wikipedia, licensed CC BY-SA 4.0.

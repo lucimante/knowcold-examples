@@ -1,0 +1,19 @@
+---
+title: "Auckland"
+origin: "https://en.wikipedia.org/wiki/Auckland"
+author: "Wikipedia contributors"
+date: "2026-12-19"
+tags: ["wikipedia"]
+license: "CC BY-SA 4.0"
+attribution: "From the Wikipedia article \"Auckland\", revision 1389868130, by its contributors (https://en.wikipedia.org/w/index.php?title=Auckland&action=history), under CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/). Only the introduction is kept."
+---
+
+# Auckland
+
+Auckland is a large metropolitan city in the North Island of New Zealand. It has an urban population of approximately 1,568,800 (June 2026). It is located in the greater Auckland Region, the area governed by Auckland Council, which includes outlying rural areas and the islands of the Hauraki Gulf, and which has a total population of 1,841,200 as of June 2026. It is the most populous city of New Zealand and the fifth-most populous city in Oceania.
+The city lies between the Hauraki Gulf to the east, the Hunua Ranges to the south-east, the Manukau Harbour to the south-west, and the Waitākere Ranges and smaller ranges to the west and north-west. The surrounding hills are covered in rainforest and the landscape is dotted with 53 volcanic centres that make up the Auckland Volcanic Field. The central part of the urban area occupies a narrow isthmus between the Manukau Harbour on the Tasman Sea and the Waitematā Harbour on the Pacific Ocean. Auckland is one of the few cities in the world to have a harbour on each of two separate major bodies of water.
+The Auckland isthmus was first settled c. 1350 and was valued for its rich and fertile land. The Māori population in the area is estimated to have peaked at tens of thousands before the arrival of Europeans. After a British colony was established in New Zealand in 1840, William Hobson, then Lieutenant-Governor of New Zealand, chose Auckland as its new capital. Ngāti Whātua Ōrākei made a strategic gift of land to Hobson for the new capital. During the New Zealand wars many fencibles and soldiers were stationed in and around Auckland. In 1865, Auckland was replaced by Wellington as the capital, but continued to grow, initially because of its port and the logging and gold-mining activities in its hinterland, and later because of pastoral farming (especially dairy farming) in the surrounding area, and manufacturing in the city itself. It has been the nation's largest city throughout most of its history. Today, Auckland's central business district is New Zealand's leading economic hub.
+While Europeans continue to make up the plurality of Auckland's population, the city became multicultural and cosmopolitan in the late 20th century, with Asians accounting for 34.9% of the city's population in 2023. In 2023 Auckland had the fourth largest foreign-born population in the world, with 43% of its residents born overseas. With its sizeable population of Pasifika New Zealanders, the city is also home to the largest ethnic Polynesian population in the world.
+The University of Auckland, founded in 1883, is the largest university in New Zealand. The city's significant tourist attractions include national historic sites, festivals, performing arts, sports activities and a variety of cultural institutions, such as the Auckland War Memorial Museum, the Museum of Transport and Technology, and the Auckland Art Gallery. Its architectural landmarks include the Harbour Bridge, the Town Hall, the Ferry Building and the Sky Tower, which is the second-tallest building in the Southern Hemisphere after Thamrin Nine. The city is served by Auckland Airport, which handled 18.5 million passengers in 2024. Auckland is one of the world's most liveable cities, ranking fifth in the 2024 Mercer Quality of Living Survey and ninth in the 2024 Global Liveability Ranking by The Economist.
+
+Source: <https://en.wikipedia.org/wiki/Auckland>. Text from Wikipedia, licensed CC BY-SA 4.0.

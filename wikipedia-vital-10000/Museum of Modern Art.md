@@ -1,0 +1,18 @@
+---
+title: "Museum of Modern Art"
+origin: "https://en.wikipedia.org/wiki/Museum_of_Modern_Art"
+author: "Wikipedia contributors"
+date: "2026-12-19"
+tags: ["wikipedia"]
+license: "CC BY-SA 4.0"
+attribution: "From the Wikipedia article \"Museum of Modern Art\", revision 1392426005, by its contributors (https://en.wikipedia.org/w/index.php?title=Museum_of_Modern_Art&action=history), under CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/). Only the introduction is kept."
+---
+
+# Museum of Modern Art
+
+The Museum of Modern Art (MoMA) is an art museum located in Midtown Manhattan, New York City, on 53rd Street between Fifth and Sixth Avenues. MoMA's collection spans the late 19th century to the present, and includes over 200,000 works of architecture and design, drawing, painting, sculpture, photography, prints, illustrated and artist's books, film, as well as electronic media. The museum has been instrumental in shaping the history of modern art, particularly modern art from Europe.
+The idea of founding a modern art museum was conceived in 1929 by Abby Aldrich Rockefeller, Lillie P. Bliss, and Mary Quinn Sullivan. Initially located in the Heckscher Building on Fifth Avenue, it opened just days after the Wall Street Crash. The museum was led by A. Conger Goodyear as president and Abby Rockefeller as treasurer, with Alfred H. Barr Jr. as its first director. Under Barr's leadership, the museum's collection rapidly expanded, beginning with an inaugural exhibition of works by European modernists. Due to financial challenges, including initial opposition from John D. Rockefeller Jr., the museum moved to several temporary locations until Rockefeller donated funds for  the construction of a permanent site. In 1939, the museum moved to its current location on West 53rd Street designed by architects Philip L. Goodwin and Edward Durell Stone. A new sculpture garden, designed by Barr and curator John McAndrew, also opened that year.
+From the 1930s through the 1950s, MoMA  hosted several landmark exhibitions, including Barr's influential "Cubism and Abstract Art" in 1936. Nelson Rockefeller became  president in 1939, playing a key role in  expansion and publicity. David Rockefeller joined the board in 1948 and continued the family association with the museum until his death in 2017. In 1953, Philip Johnson redesigned the garden, which became the Abby Aldrich Rockefeller Sculpture Garden. In 1958, a fire at MoMA destroyed a painting by Claude Monet and led to the evacuation of other artworks. In later decades, the CIA used the museum to promote American propaganda during the Cold War. Major expansions in the 1980s and the early 21st century, including the selection of Japanese architect Yoshio Taniguchi for a significant renovation, nearly doubled MoMA's space for exhibitions and programs. The 2000s saw the formal merger with the P.S. 1 Contemporary Art Center, and in 2019, another major renovation added significant gallery space.
+MoMA has expanded its collection and programming to include works by traditionally underrepresented groups. In the 1970s, the museum was involved in controversy over its labor practices. In 1971, the workers formed a  labor union described as the first of its kind in the U.S. The MoMA Library includes about 300,000 books and exhibition catalogs, more than 1,000 periodical titles and more than 40,000 files of ephemera about individual artists and groups. The archives hold primary source material related to the history of modern and contemporary art.
+
+Source: <https://en.wikipedia.org/wiki/Museum_of_Modern_Art>. Text from Wikipedia, licensed CC BY-SA 4.0.

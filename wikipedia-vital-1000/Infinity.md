@@ -1,0 +1,18 @@
+---
+title: "Infinity"
+origin: "https://en.wikipedia.org/wiki/Infinity"
+author: "Wikipedia contributors"
+date: "2026-12-19"
+tags: ["wikipedia"]
+license: "CC BY-SA 4.0"
+attribution: "From the Wikipedia article \"Infinity\", revision 1391093808, by its contributors (https://en.wikipedia.org/w/index.php?title=Infinity&action=history), under CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/). Only the introduction is kept."
+---
+
+# Infinity
+
+Infinity is something which is boundless, limitless, or endless. It is denoted by ∞, called the infinity symbol.
+From the time of the ancient Greeks, the philosophical nature of infinity has been the subject of debate. In the 17th century, with the introduction of the infinity symbol and infinitesimal calculus, mathematicians began to work with infinite series and what some mathematicians (including l'Hôpital and Bernoulli) regarded as infinitely small quantities, but infinity continued to be associated with endless processes. As mathematicians struggled with the foundation of calculus, it remained unclear whether infinity could be considered as a number or magnitude and, if so, how this could be done. At the end of the 19th century, Georg Cantor enlarged the mathematical study of infinity by studying infinite sets and infinite numbers, showing that they can be of various sizes.  For example, if a line is viewed as the set of all of its points, their infinite number (i.e., the cardinality of the line) is larger than the number of integers. In this usage, infinity is a mathematical concept, and infinite mathematical objects can be studied, manipulated, and used just like any other mathematical object.
+The mathematical concept of infinity refines and extends the old philosophical concept, in particular by introducing infinitely many different sizes of infinite sets. Among the axioms of Zermelo–Fraenkel set theory, on which most of modern mathematics can be developed, is the axiom of infinity, which guarantees the existence of infinite sets. The mathematical concept of infinity and the manipulation of infinite sets are widely used in mathematics, even in areas such as combinatorics that may seem to have nothing to do with them.
+In physics and cosmology, it is an open question whether the universe is spatially infinite or not.
+
+Source: <https://en.wikipedia.org/wiki/Infinity>. Text from Wikipedia, licensed CC BY-SA 4.0.

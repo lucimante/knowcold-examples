@@ -1,0 +1,18 @@
+---
+title: "Great Purge"
+origin: "https://en.wikipedia.org/wiki/Great_Purge"
+author: "Wikipedia contributors"
+date: "2026-12-19"
+tags: ["wikipedia"]
+license: "CC BY-SA 4.0"
+attribution: "From the Wikipedia article \"Great Purge\", revision 1387279303, by its contributors (https://en.wikipedia.org/w/index.php?title=Great_Purge&action=history), under CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/). Only the introduction is kept."
+---
+
+# Great Purge
+
+The Great Purge or Great Terror (Russian: Большой террор, romanized: Bol'shoy terror), also known as the Year of '37 (37-й год, Tridtsat' sed'moy god) and the Yezhovshchina (ежовщина [(j)ɪˈʐofɕːɪnə], lit. 'period of Yezhov'), was a political purge in the Soviet Union from 1936 to 1939. After the assassination of Sergei Kirov by Leonid Nikolaev in 1934, Joseph Stalin launched a series of show trials known as the Moscow trials to remove suspected dissenters from the Communist Party of the Soviet Union (especially those aligned with the Bolshevik party).
+The purges were largely conducted by the NKVD (People's Commissariat for Internal Affairs), which functioned as the interior ministry and secret police of the USSR. In 1936, the NKVD under Genrikh Yagoda began the removal of the central party leadership, Old Bolsheviks, government officials, and regional party bosses. Soviet politicians who opposed or criticized Stalin were removed from office and imprisoned, or executed, by the NKVD, including Nikolai Bukharin, Lev Kamenev, and Grigory Zinoviev. The purges were eventually expanded to the Red Army high command, which had a disastrous effect on the military, including Marshal of the Soviet Union Mikhail Tukhachevsky. The campaigns also affected many other segments of society: the intelligentsia, wealthy peasants—especially those lending money or other wealth (kulaks)—and professionals sometimes in the form of specialist-baiting. As the scope of the purge widened, the omnipresent suspicion of saboteurs and counter-revolutionaries (known collectively as wreckers) began affecting civilian life.
+The purge reached its peak between September 1936 and August 1938, when the NKVD was under chief Nikolai Yezhov (hence the name Yezhovshchina). The campaigns were carried out according to the general line of the party, often by direct orders by the Politburo headed by Stalin. Hundreds of thousands of people were accused of political crimes, including espionage, wrecking, sabotage, anti-Soviet agitation, and conspiracies to prepare uprisings and coups. They were executed by shooting, or sent to Gulag labor camps. The NKVD targeted certain ethnic minorities with particular force (such as Volga Germans or Soviet citizens of Polish origin), who were subjected to forced deportation and extreme repression. Throughout the purge, the NKVD sought to strengthen control over civilians through fear and frequently used imprisonment, torture, violent interrogation, and executions during its mass operations.
+Stalin reversed his stance on the purges in 1938, criticizing the NKVD for carrying out mass executions and overseeing the execution of NKVD chiefs Yagoda and Yezhov. Scholars estimate the death toll of the Great Purge at 700,000 to 1.2 million. Despite the end of the purge, widespread surveillance and an atmosphere of mistrust continued for decades. Similar purges took place in Mongolia and Xinjiang. The Soviet government wanted to put Leon Trotsky on trial during the purge, but his exile prevented this. Trotsky survived the purge, but was assassinated in 1940 by the NKVD in Mexico on orders from Stalin.
+
+Source: <https://en.wikipedia.org/wiki/Great_Purge>. Text from Wikipedia, licensed CC BY-SA 4.0.

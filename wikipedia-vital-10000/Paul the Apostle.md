@@ -1,0 +1,18 @@
+---
+title: "Paul the Apostle"
+origin: "https://en.wikipedia.org/wiki/Paul_the_Apostle"
+author: "Wikipedia contributors"
+date: "2026-12-19"
+tags: ["wikipedia"]
+license: "CC BY-SA 4.0"
+attribution: "From the Wikipedia article \"Paul the Apostle\", revision 1392101099, by its contributors (https://en.wikipedia.org/w/index.php?title=Paul_the_Apostle&action=history), under CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/). Only the introduction is kept."
+---
+
+# Paul the Apostle
+
+Paul (born Saul of Tarsus; c. 5 – c. 64/65 AD), commonly known as Paul the Apostle or Saint Paul, was a Christian apostle who spread the teachings of Jesus in the first century AD. For his contributions to the New Testament, he is generally regarded as one of the most important figures of the Apostolic Age, and he also founded several Christian communities in Asia Minor and Europe from the mid-40s to the mid-50s AD.
+The main sources of information on Paul's life and works are Paul's letters and the Acts of the Apostles in the New Testament. Approximately half of their contents document his travels, preaching, and miracles. While he  was not one of the Twelve Apostles and did not know Jesus during his lifetime, but claims to have met him post-resurrection, Paul was a contemporary of Jesus and personally knew eyewitnesses of Jesus such as his closest disciples (Peter and John) and brother James since the mid 30s AD, within a few years of the crucifixion (c. 30–33 AD). He had knowledge of the life of Jesus and his teachings. Paul argued over issues such as the circumcision of gentiles, while his exalted Christology was taken for granted and widely accepted in the early church. According to Acts, Paul was a Pharisee and participated in the persecution of early disciples of Jesus before his conversion. On his way to arrest Christians in Damascus, Paul saw a bright light, heard Christ speak, was blinded, and later healed by Ananias. After these events, Paul was baptized, beginning immediately to proclaim that Jesus of Nazareth was the Jewish messiah and the Son of God. He made three missionary journeys to spread the Christian message to non-Jewish communities.
+Fourteen of the 27 books in the New Testament have traditionally been attributed to Paul. Seven of the Pauline epistles are undisputed by scholars as being authentic.  Of the other six, Ephesians, 1 and 2 Timothy, and Titus are generally considered pseudepigraphical, while Colossians and 2 Thessalonians are debated. Pauline authorship of the Epistle to the Hebrews is almost universally rejected by scholars. The other six are believed by some scholars to have come from followers writing in his name, using material from Paul's surviving letters and letters written by him that no longer survive.
+Today, Paul's epistles continue to be vital roots of the theology, worship, and pastoral life in the Latin and Protestant traditions of the West, as well as the Eastern Catholic and Orthodox traditions of the East. Paul's influence on Christian thought and practice is pervasive in scope and profound in impact. Christians, particularly in the Lutheran tradition, have read Paul as saying that people are saved through faith rather than by following Jewish law. He has been accused of corrupting or hijacking Christianity, often by introducing pagan or Hellenistic themes to the early church. There has been increasing acceptance of Paul as a fundamentally Jewish figure in line with the original disciples in Jerusalem over past interpretations, manifested through movements like "Paul Within Judaism".
+
+Source: <https://en.wikipedia.org/wiki/Paul_the_Apostle>. Text from Wikipedia, licensed CC BY-SA 4.0.

@@ -1,0 +1,18 @@
+---
+title: "Chinese philosophy"
+origin: "https://en.wikipedia.org/wiki/Chinese_philosophy"
+author: "Wikipedia contributors"
+date: "2026-12-19"
+tags: ["wikipedia"]
+license: "CC BY-SA 4.0"
+attribution: "From the Wikipedia article \"Chinese philosophy\", revision 1390736519, by its contributors (https://en.wikipedia.org/w/index.php?title=Chinese_philosophy&action=history), under CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/). Only the introduction is kept."
+---
+
+# Chinese philosophy
+
+Chinese philosophy (traditional Chinese: 中國哲學; simplified Chinese: 中国哲学) refers to the philosophical traditions that originated and developed within the historical and cultural context of China. It encompasses systematic reflections on issues such as existence, knowledge, ethics, and politics. Evolving over more than two millennia, Chinese philosophy includes classical traditions such as Confucianism, Daoism, and Buddhism, as well as modern responses to Western philosophical currents. As a cultural form of philosophy, it addresses universal philosophical concerns while also reflecting the specific historical and social conditions of China.
+The historical development of Chinese philosophy began during the Spring and Autumn and Warring States periods, a time known as the "Hundred Schools of Thought". Major schools such as Confucianism, Daoism, Mohism, and Legalism emerged with distinct views on human nature, social order, and political authority. During the Han dynasty, Confucianism was established as the official ideology, shaping China's intellectual and political systems for centuries. In subsequent eras, Chinese philosophy integrated influences from Indian Buddhism, giving rise to new developments such as Neo-Confucianism in the Song and Ming dynasties. In the modern period, Chinese thinkers engaged with Western thought, resulting in the emergence of Three Principles of the People, Chinese Marxism, New Confucianism, and other philosophical movements. Throughout the 20th century, these traditions were reshaped by political upheaval and continue to evolve today.
+Chinese philosophy, like other philosophical traditions, engages with fundamental questions in metaphysics, epistemology, ethics, and political philosophy. Thinkers across various schools explored debates about the nature of human goodness, the source of moral knowledge, and the foundations of social order. Confucianism emphasizes ethical cultivation and political responsibility; Daoism advocates a life in accordance with nature and spontaneity; and Buddhist and Neo-Confucian thinkers developed detailed theories of consciousness and moral practice. Beyond abstract theorizing, Chinese philosophy has played a significant role in shaping Chinese education, governance, and cultural life. In the modern era, Chinese philosophers continue to reinterpret classical ideas while engaging with global philosophical discourse.
+Chinese philosophy has exerted significant influence across East Asia. Buddhist thought and Neo-Confucian philosophy spread to Korea, Japan, and Vietnam, where they shaped local intellectual and educational traditions. During the 17th and 18th centuries, Confucianism attracted the interest of European Enlightenment thinkers—often through idealized or inaccurate interpretations—which nonetheless played a role in debates about reason, morality, and secular governance. In the contemporary era, Chinese philosophy is gaining greater visibility in global academia, though challenges remain regarding its integration into broader philosophical discourse beyond cultural or regional frameworks.
+
+Source: <https://en.wikipedia.org/wiki/Chinese_philosophy>. Text from Wikipedia, licensed CC BY-SA 4.0.

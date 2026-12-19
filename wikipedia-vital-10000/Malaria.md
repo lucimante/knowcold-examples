@@ -1,0 +1,18 @@
+---
+title: "Malaria"
+origin: "https://en.wikipedia.org/wiki/Malaria"
+author: "Wikipedia contributors"
+date: "2026-12-19"
+tags: ["wikipedia"]
+license: "CC BY-SA 4.0"
+attribution: "From the Wikipedia article \"Malaria\", revision 1391336239, by its contributors (https://en.wikipedia.org/w/index.php?title=Malaria&action=history), under CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/). Only the introduction is kept."
+---
+
+# Malaria
+
+Malaria is a mosquito-borne infectious disease that is spread by the bite of Anopheles mosquitoes. The symptoms typically include fever, fatigue, vomiting, and headaches. In severe cases, jaundice, seizures, coma, or death may occur. Symptoms usually begin 10 to 15 days after contracting the infection. Those who survive may develop partial immunity, being susceptible to reinfection although with milder symptoms. This partial resistance disappears over months to years if there is no continuing exposure.
+Malaria is caused by single-celled parasites of the genus Plasmodium, generally spread through the bites of an infected female Anopheles mosquito. The mosquito bite introduces the parasites from the mosquito's saliva into the blood. The parasites initially reproduce and mature in the liver without causing symptoms. After a few days the mature parasites spread into the bloodstream, where they infect and destroy red blood cells, causing the symptoms of infection. Five species of Plasmodium commonly infect humans. The three species associated with more severe cases are P. falciparum (which is responsible for the vast majority of malaria deaths), P. vivax and P. knowlesi (a simian malaria that spills over into thousands of people a year). P. ovale and P. malariae generally cause a milder form of malaria. Malaria is typically diagnosed by the microscopic examination of blood using blood films, or with antigen-based rapid diagnostic tests. Methods that use the polymerase chain reaction to detect the parasite's DNA have been developed, and are now considered the gold standard, but they are not widely available or used in areas where malaria is common, due to their cost and complexity.
+The risk of disease can be reduced by preventing mosquito bites through the use of mosquito nets and insect repellents or with mosquito-control measures such as spraying insecticides and draining standing water. Several medications are available to prevent malaria in areas where the disease is common. As of 2023, two malaria vaccines have been endorsed by the World Health Organization. The parasites have evolved resistance to several antimalarial medications; for example, chloroquine-resistant P. falciparum has spread to most malaria-prone areas and resistance to artemisinin has become a problem in some parts of Southeast Asia. Because of this, drug treatment for malaria infection should be tailored to best fit the Plasmodium species involved and the geographical location where the infection was acquired.
+The disease is widespread in the tropical and subtropical regions that exist in a broad band around the equator. This includes much of sub-Saharan Africa, Asia and Latin America. In 2024, some 282 million cases of malaria worldwide resulted in an estimated 610,000 deaths, up from 273 million cases in 2023. The WHO African Region accounted approximately 94% of global malaria cases and 95% of total deaths occurred in 2024. Malaria is commonly associated with poverty and has a significant negative effect on economic development; in 2005 it was estimated that Africa loses US$12 billion a year due to increased healthcare costs, lost ability to work and adverse effects on tourism.
+
+Source: <https://en.wikipedia.org/wiki/Malaria>. Text from Wikipedia, licensed CC BY-SA 4.0.

@@ -1,0 +1,17 @@
+---
+title: "Maxim Gorky"
+origin: "https://en.wikipedia.org/wiki/Maxim_Gorky"
+author: "Wikipedia contributors"
+date: "2026-12-19"
+tags: ["wikipedia"]
+license: "CC BY-SA 4.0"
+attribution: "From the Wikipedia article \"Maxim Gorky\", revision 1388168285, by its contributors (https://en.wikipedia.org/w/index.php?title=Maxim_Gorky&action=history), under CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/). Only the introduction is kept."
+---
+
+# Maxim Gorky
+
+Alexei Maximovich Peshkov (Russian: Алексей Максимович Пешков; 28 March [O.S. 16 March] 1868 – 18 June 1936), popularly known as Maxim Gorky (; Максим Горький), was a Russian and Soviet writer, journalist, and proponent of socialism. He was nominated five times for the Nobel Prize in Literature. Before his success as an author, he travelled widely across the Russian Empire, changing jobs frequently; these experiences would later influence his writing. He associated with fellow Russian writers Leo Tolstoy and Anton Chekhov, both mentioned by Gorky in his memoirs.
+Gorky was active in the emerging Marxist socialist movement and later supported the Bolsheviks. He publicly opposed the Tsarist regime and for a time closely associated himself with Vladimir Lenin and Alexander Bogdanov's Bolshevik wing of the Russian Social Democratic Labour Party. During World War I, Gorky supported pacifism and internationalism and anti-war protests. For a significant part of his life, he was exiled from Russia and later the Soviet Union, being critical both of Tsarism and of the Bolsheviks during the Russian Civil War and the 1920s, condemning the latter for political repressions. In 1928 he returned to the USSR on Joseph Stalin's personal invitation and lived there from 1932 until his death in June 1936. After his return he was officially declared the "founder of Socialist Realism". Despite this, Gorky's relations with the Soviet regime were rather difficult: while being Stalin's public supporter, he maintained friendships with Lev Kamenev and Nikolai Bukharin, the leaders of the anti-Stalin opposition executed after Gorky's death; he also hoped to ease the Soviet cultural policies and made some efforts to defend the writers who disobeyed them, which resulted in him spending his last days under unannounced house arrest.
+Gorky's most famous works are his early short stories written in the 1890s marked by romanticism and Nietzscheanism (such as "Chelkash", "Old Izergil", and "Twenty-six Men and a Girl"), the play The Lower Depths (1902), his fictional autobiographical trilogy, My Childhood, In the World, My Universities (1913–1923), and the novel Mother (1906). Gorky regarded the latter as one of his biggest failures, and it received broad criticism in literary circles and from later scholars, yet, it remains one of his best-known books. However, there have been warmer appraisals of some of his lesser-known post-revolutionary works such as the novels The Artamonov Business (1925), said by some to be Gorky's finest novel, and The Life of Klim Samgin (1925–1936), which was Gorky's most ambitious project; the latter, although unfinished, is considered by some as Gorky's masterpiece and has been viewed by some critics as a modernist work. Unlike his pre-revolutionary writings (known for their "anti-psychologism") Gorky's later works differ, with an ambivalent portrayal of the Russian Revolution and interest in human psychology.
+
+Source: <https://en.wikipedia.org/wiki/Maxim_Gorky>. Text from Wikipedia, licensed CC BY-SA 4.0.

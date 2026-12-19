@@ -1,0 +1,18 @@
+---
+title: "Benjamin Disraeli"
+origin: "https://en.wikipedia.org/wiki/Benjamin_Disraeli"
+author: "Wikipedia contributors"
+date: "2026-12-19"
+tags: ["wikipedia"]
+license: "CC BY-SA 4.0"
+attribution: "From the Wikipedia article \"Benjamin Disraeli\", revision 1392158756, by its contributors (https://en.wikipedia.org/w/index.php?title=Benjamin_Disraeli&action=history), under CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/). Only the introduction is kept."
+---
+
+# Benjamin Disraeli
+
+Benjamin Disraeli, 1st Earl of Beaconsfield (born Benjamin D'Israeli; 21 December 1804 – 19 April 1881), was a British statesman, Conservative politician and writer who twice served as Prime Minister of the United Kingdom. He played a central role in the creation of the modern Conservative Party, defining its policies and its broad outreach. Disraeli is remembered for his influential voice in world affairs, his political battles with the Liberal Party leader William Ewart Gladstone, and his one-nation conservatism or "Tory democracy". He made the Conservatives the party most identified with the British Empire and military action to expand it, both of which were popular among British voters. He is the only British prime minister to have been ethnically Jewish.
+Disraeli was born in Bloomsbury, at that time a part of Middlesex. His father left Judaism after a dispute at his synagogue; Benjamin became an Anglican at the age of 11. After several unsuccessful attempts, Disraeli entered the House of Commons in 1837. In 1846, Prime Minister Robert Peel split the party over his proposal to repeal the Corn Laws, which involved ending the tariff on imported grain. Disraeli clashed with Peel in the House of Commons, becoming a major figure in the party. When Lord Derby, the party leader, thrice formed governments in the 1850s and 1860s, Disraeli served as Chancellor of the Exchequer and Leader of the House of Commons.
+Upon Derby's retirement in 1868, Disraeli became prime minister briefly before losing that year's general election. He returned to the opposition before leading the party to a majority in the 1874 general election. He maintained a close friendship with Queen Victoria who, in 1876, elevated him to the peerage as Earl of Beaconsfield. Disraeli's second term was dominated by the Eastern question—the slow decay of the Ottoman Empire and the desire of other European powers, such as Russia, to gain at its expense. Disraeli arranged for the British to purchase a major interest in the Suez Canal Company in Egypt. In 1878, faced with Russian victories against the Ottomans, he worked at the Congress of Berlin to obtain peace in the Balkans at terms favourable to Britain and unfavourable to Russia, its longstanding enemy. This diplomatic victory established Disraeli as one of Europe's leading statesmen.
+World events thereafter moved against the Conservatives. Controversial wars in Afghanistan and South Africa undermined his public support. He angered farmers by refusing to reinstitute the Corn Laws in response to poor harvests and cheap imported grain. With Gladstone conducting a massive speaking campaign, the Liberals defeated Disraeli's Conservatives at the 1880 general election. In his final months, Disraeli led the Conservatives in opposition. Disraeli wrote novels throughout his career, beginning in 1826, and published his last completed novel, Endymion, shortly before he died at the age of 76.
+
+Source: <https://en.wikipedia.org/wiki/Benjamin_Disraeli>. Text from Wikipedia, licensed CC BY-SA 4.0.

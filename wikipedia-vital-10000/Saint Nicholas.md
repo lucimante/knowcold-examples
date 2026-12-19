@@ -1,0 +1,18 @@
+---
+title: "Saint Nicholas"
+origin: "https://en.wikipedia.org/wiki/Saint_Nicholas"
+author: "Wikipedia contributors"
+date: "2026-12-19"
+tags: ["wikipedia"]
+license: "CC BY-SA 4.0"
+attribution: "From the Wikipedia article \"Saint Nicholas\", revision 1390031791, by its contributors (https://en.wikipedia.org/w/index.php?title=Saint_Nicholas&action=history), under CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/). Only the introduction is kept."
+---
+
+# Saint Nicholas
+
+Saint Nicholas of Myra (traditionally 15 March 270 – 6 December 343), also known as Nicholas of Bari, was an early Christian bishop of Greek descent from the maritime city of Patara in Anatolia (in modern-day Antalya Province, Turkey) during the time of the Roman Empire. Because of the many miracles attributed to his intercession, he is also known as Nicholas the Wonderworker.  Saint Nicholas is the patron saint of sailors, merchants, archers, repentant thieves, children, brewers, pawnbrokers, toymakers, unmarried people, and students in various cities and countries around Europe. His reputation evolved among the pious, as was common for early Christian saints, and his legendary habit of secret gift-giving gave rise to the folklore of Santa Claus ("Saint Nick") through Sinterklaas.
+Little is known about the historical Saint Nicholas. The earliest accounts of his life were written centuries after his death and probably contain legendary elaborations. He is said to have been born in the Anatolian seaport of Patara, Lycia, in Asia Minor to wealthy Christian parents. In one of the earliest attested and most famous incidents from his life, he is said to have rescued three girls from being forced into prostitution by dropping a sack of gold coins through the window of their house each night for three nights so their father could pay a dowry for each of them. Other early stories tell of him calming a storm at sea, saving three innocent soldiers from wrongful execution, and chopping down a tree possessed by a demon. In his youth, he is said to have made a pilgrimage to Egypt and Syria Palaestina. Shortly after his return, he became Bishop of Myra. He was later cast into prison during the persecution of Diocletian, but was released after the accession of Constantine.
+An early list makes him an attendee at the First Council of Nicaea in 325, but he is never mentioned in any writings by people who were at the council. Late, unsubstantiated legends claim that he was temporarily defrocked and imprisoned during the council for slapping the heretic Arius. Another famous late legend tells how he resurrected three children, who had been murdered and pickled in brine by a butcher planning to sell them as pork during a famine.
+Less than 200 years after Nicholas's death, the St. Nicholas Church was built in Myra under the orders of Theodosius II over the site of the church where he had served as bishop, and his remains were moved to a sarcophagus in that church. In 1087, while the Greek Christian inhabitants of the region were subjugated by the newly arrived Muslim Seljuk Turks, and soon after the beginning of the East–West Schism, a group of merchants from the Italian city of Bari removed the major bones of Nicholas's skeleton from his sarcophagus in the church without authorization and brought them to their hometown, where they are now enshrined in the Basilica di San Nicola. The remaining bone fragments from the sarcophagus were later removed by Venetian sailors and taken to Venice during the First Crusade.
+
+Source: <https://en.wikipedia.org/wiki/Saint_Nicholas>. Text from Wikipedia, licensed CC BY-SA 4.0.

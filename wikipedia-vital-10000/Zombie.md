@@ -1,0 +1,19 @@
+---
+title: "Zombie"
+origin: "https://en.wikipedia.org/wiki/Zombie"
+author: "Wikipedia contributors"
+date: "2026-12-19"
+tags: ["wikipedia"]
+license: "CC BY-SA 4.0"
+attribution: "From the Wikipedia article \"Zombie\", revision 1392199862, by its contributors (https://en.wikipedia.org/w/index.php?title=Zombie&action=history), under CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/). Only the introduction is kept."
+---
+
+# Zombie
+
+A zombie (Haitian French: zombi; Haitian Creole: zonbi; Kikongo: zumbi) is a legendary undead being created through the reanimation of a cadaver, a corporeal manifestation of the revenant type. In modern popular culture, zombies often appear in horror genre works. The term comes from Haitian folklore, in which a zombie is a dead body reanimated through magic by a bokor sorcerer. Modern media depictions of the reanimation of the dead often do not involve magic but rather science fictional methods such as infection, diseases, fungi, radiation, gases, plants, bacteria, viruses, etc.
+The English word zombie was first recorded in the 18th century; dictionaries trace its origins to Bantu languages, such as Kimbundu nzumbi 'ghost, spirit'. One of the first books to expose Western culture to the concept of the voodoo zombie was W. B. Seabrook's The Magic Island (1929), which includes a purportedly-true paranormal account of zombies being forced to work on a Haitian sugar plantation.
+A new version of the zombie, distinct from that described in Haitian folklore, emerged in popular culture during the latter half of the 20th century. This interpretation of the zombie, as an undead person that attacks and eats the flesh of living people, is drawn largely from George A. Romero's film Night of the Living Dead (1968), which was partly inspired by Richard Matheson's novel I Am Legend (1954). The word zombie is not used in Night of the Living Dead, but was applied later by fans. Following the release of such zombie films as Dawn of the Dead (1978) and The Return of the Living Dead (1985)—the latter of which introduced the concept of zombies that eat brains—as well as Michael Jackson's music video Thriller (1983), the genre waned for some years.
+The mid-1990s saw the introduction of Resident Evil and The House of the Dead, two break-out successes of video games featuring zombie enemies which would later go on to become highly influential and well-known. These games were initially followed by a wave of low-budget Asian zombie films such as the zombie comedy Bio Zombie (1998) and action film Versus (2000), and then a new wave of popular Western zombie films in the early 2000s, the Resident Evil and House of the Dead films, the 2004 Dawn of the Dead remake, and the British zombie comedy Shaun of the Dead (2004). The "zombie apocalypse" concept, in which the civilized world is brought low by a global zombie infestation, has since become a staple of modern zombie media, seen in such media as The Walking Dead franchise.
+The late 2000s and 2010s saw the humanization and romanticization of the zombie archetype, with the zombies increasingly portrayed as friends and love interests for humans. Notable examples of the latter include movies Warm Bodies and Zombies, novels American Gods by Neil Gaiman, Generation Dead by Daniel Waters, and Bone Song by John Meaney, animated movie Corpse Bride, TV series iZombie and Santa Clarita Diet, manga series Sankarea: Undying Love, and the light novel Is This a Zombie? In this context, zombies are often seen as stand-ins for discriminated groups struggling for equality, and the human–zombie romantic relationship is interpreted as a metaphor for sexual liberation and taboo breaking (given that zombies are subject to wild desires and free from social conventions).
+
+Source: <https://en.wikipedia.org/wiki/Zombie>. Text from Wikipedia, licensed CC BY-SA 4.0.

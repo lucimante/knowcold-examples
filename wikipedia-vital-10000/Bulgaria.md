@@ -1,0 +1,19 @@
+---
+title: "Bulgaria"
+origin: "https://en.wikipedia.org/wiki/Bulgaria"
+author: "Wikipedia contributors"
+date: "2026-12-19"
+tags: ["wikipedia"]
+license: "CC BY-SA 4.0"
+attribution: "From the Wikipedia article \"Bulgaria\", revision 1392026992, by its contributors (https://en.wikipedia.org/w/index.php?title=Bulgaria&action=history), under CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/). Only the introduction is kept."
+---
+
+# Bulgaria
+
+Bulgaria, officially the Republic of Bulgaria, is a country in Southeastern Europe. Situated directly below the Danube River, on the western shore of the Black Sea, it is bordered by Greece and Turkey to the south, Serbia and North Macedonia to the west, and Romania to the north. It covers a territory of 110,994 square kilometres (42,855 sq mi), making it the tenth-largest country within the European Union and the sixteenth-largest in Europe by area. The capital, Sofia, is the nation's largest city and economic hub. Other major urban centres include Plovdiv, Varna, and Burgas.
+Neolithic populations of the Karanovo culture founded one of the earliest settlements on the territory of modern-day Bulgaria around 6200 BC. Between the 6th and 3rd centuries BC, the area provided a battleground for Thracians, Persians, Macedonians and Celts until the Roman Empire absorbed it in 45 AD and initiated a period of stability and urbanization. Once the Roman state had splintered, the early Slavs settled in the region around the 6th century. The Bulgars, led by Asparuh, advanced from the lands of Old Great Bulgaria and took hold of the Danubian Plain in the late 7th century.
+They established the First Bulgarian Empire, which gained recognition through a treaty with Byzantium in 681 while the Bulgar community gradually assimilated into the local Slavic majority. The empire became a dominant power across the Balkan Peninsula and significantly influenced Slavic cultures through the development of the Cyrillic script. Byzantine emperor Basil II conquered it in the early 11th century, but a successful revolt in 1185 established a Second Bulgarian Empire that reached its apex under Ivan Asen II (1218–1241). After fracturing from prolonged internal strife, it formally came under Ottoman rule following the Battle of Nicopolis.
+The Russo-Turkish War of 1877–78 marked the creation of the modern Bulgarian state, first as a principality under Alexander of Battenberg, and later as a kingdom headed by Ferdinand I. Many ethnic Bulgarians were left outside the nation's borders, which stoked irredentist sentiments and drove alliances with Germany in both world wars, with Boris III at the helm in the latter. In 1946, the monarchy was abolished as the country was drawn into the Eastern Bloc and became a one-party socialist state. After the revolutions of 1989, Bulgaria held multiparty elections and adopted a democratic constitution in 1991, becoming a unitary parliamentary republic that is heavily centralised and presently divided into 28 provinces.
+Bulgaria is a developed country with an advanced, high-income economy that is part of the European single market and largely based on services, manufacturing, mining, and agriculture. The country occupies a strategic position on the Black Sea and serves as a major transit route for natural gas pipelines, which has shaped its geopolitical character. It is a member of the European Union, including the Schengen Area and the eurozone, alongside NATO, the United Nations, the Council of Europe, and the Organization for Security and Co-operation in Europe as well as the International Monetary Fund and the World Trade Organization. Bulgaria also participates in regional frameworks such as the Bucharest Nine and the Three Seas Initiative.
+
+Source: <https://en.wikipedia.org/wiki/Bulgaria>. Text from Wikipedia, licensed CC BY-SA 4.0.

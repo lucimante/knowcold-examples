@@ -1,0 +1,18 @@
+---
+title: "First Sino-Japanese War"
+origin: "https://en.wikipedia.org/wiki/First_Sino-Japanese_War"
+author: "Wikipedia contributors"
+date: "2026-12-19"
+tags: ["wikipedia"]
+license: "CC BY-SA 4.0"
+attribution: "From the Wikipedia article \"First Sino-Japanese War\", revision 1390708769, by its contributors (https://en.wikipedia.org/w/index.php?title=First_Sino-Japanese_War&action=history), under CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/). Only the introduction is kept."
+---
+
+# First Sino-Japanese War
+
+The First Sino-Japanese War (25 July 1894 – 17 April 1895) was a conflict between the Qing dynasty of China and the Empire of Japan primarily for influence over Korea. In China it is commonly known as the Jiawu War. After roughly 7 months of sustained military gains by Japanese land and naval forces and the loss of the ports of Lüshunkou (Port Arthur) and Weihaiwei, the Qing government sued for peace in February 1895 and signed the Treaty of Shimonoseki two months later, ending the war.
+In the late 19th century, Korea remained one of the Qing tributary states, while Japan viewed it as a target of imperial expansion. In June 1894, the Qing government, at the request of the Korean emperor Gojong, sent 2,700 to 2,800 troops to aid in suppressing the Tonghak Peasant Revolution. The Japanese considered this a violation of the 1885 Convention of Tientsin, which required each side to notify the other of military action near Korea, consequently sending an expeditionary force of 8,000 troops, which landed at Incheon. This army moved to Seoul, seized the Korean emperor, and set up a pro-Japanese government on 23 July 1894 in the occupation of Gyeongbokgung. The Qing government decided to withdraw its troops, but rejected recognition of the pro-Japanese government, which had granted the Imperial Japanese Army the right to expel the Qing's Huai Army from Korea. About 3,000 Qing troops still remained in Korea, and could be supplied only by sea; on 25 July, the Japanese Navy won the Battle of Pungdo and sank the steamer Kowshing, which was carrying 1,200 Qing reinforcements. A declaration of war followed on 1 August.
+Following the Battle of Pyongyang on 15 September, Qing troops retreated to Manchuria, allowing the Japanese to take over Korea. Two days later, the Beiyang Fleet suffered a decisive defeat at the Battle of the Yalu River, with its surviving ships retreating to Port Arthur. In October 1894, the Japanese Army invaded Manchuria, and captured Port Arthur on 21 November. Japan next captured Weihaiwei on the Shandong Peninsula on 12 February 1895. This gave them control over the approaches to Beijing, and the Qing court began negotiations with Japan in early March. The war concluded with the Treaty of Shimonoseki on 17 April, which required the Qing to pay a massive indemnity and to cede the island of Taiwan to Japan. Japan also gained a predominant position in Korea.
+The war demonstrated the failure of the Qing dynasty's attempts to modernise its military and fend off threats to its sovereignty, especially when compared with Japan's successful Meiji Restoration. For the first time, regional dominance in East Asia shifted from China to Japan; the prestige of the Qing dynasty, along with the classical tradition in China, suffered a major blow. Within China, the defeat was a catalyst for a series of political upheavals led by Sun Yat-sen and Kang Youwei, culminating in the 1911 Revolution and ultimate end of dynastic rule in China.
+
+Source: <https://en.wikipedia.org/wiki/First_Sino-Japanese_War>. Text from Wikipedia, licensed CC BY-SA 4.0.

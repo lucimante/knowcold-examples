@@ -1,0 +1,20 @@
+---
+title: "South Asia"
+origin: "https://en.wikipedia.org/wiki/South_Asia"
+author: "Wikipedia contributors"
+date: "2026-12-19"
+tags: ["wikipedia"]
+license: "CC BY-SA 4.0"
+attribution: "From the Wikipedia article \"South Asia\", revision 1391865854, by its contributors (https://en.wikipedia.org/w/index.php?title=South_Asia&action=history), under CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/). Only the introduction is kept."
+---
+
+# South Asia
+
+South Asia is the southern sub-region of Asia that is defined in both geographical and ethnic-cultural terms. South Asia, with a population of 2.04 billion, contains a quarter (25%) of the world's population. As commonly conceptualised, the modern states of South Asia include Bangladesh, Bhutan, India, the Maldives, Nepal, Pakistan, and Sri Lanka, with Afghanistan also often included, but it may also be classified as part of Central Asia. South Asia borders East Asia to the northeast, Central Asia to the northwest, West Asia to the west and Southeast Asia to the east. Southeast Asia and Maritime South Asia are the only subregions of Asia that lie partly within the Southern Hemisphere. The British Indian Ocean Territory and two out of 26 atolls of the Maldives in South Asia lie entirely within the Southern Hemisphere. Topographically, it is dominated by the Indian subcontinent and is bounded by the Indian Ocean in the south, and the Himalayas, Karakoram, and Pamir Mountains in the north.
+Settled life emerged on the Indian subcontinent in the western margins of the Indus River Basin 9,000 years ago, evolving gradually into the Indus Valley Civilisation of the third millennium BCE. By 1200 BCE, an archaic form of Sanskrit, an Indo-European language, had diffused into India from the northwest, with the Dravidian languages being supplanted in the northern and western regions. By 400 BCE, stratification and exclusion by caste had emerged within Hinduism, and Buddhism and Jainism had arisen, proclaiming social orders unlinked to heredity.
+In the early medieval era, Christianity, Islam, Judaism, and Zoroastrianism became established on South Asia's southern and western coasts. Muslim armies from Central Asia intermittently overran the plains of northern India, eventually founding the Delhi Sultanate in the 13th century, and drawing the region into the cosmopolitan networks of medieval Islam. The Islamic Mughal Empire, in 1526, ushered in two centuries of relative peace, leaving a legacy of luminous architecture. Gradually expanding rule of the British East India Company followed, turning most of South Asia into a colonial economy, but also consolidating its sovereignty. British Crown rule began in 1858. The rights promised to Indians were granted slowly, but technological changes were introduced, and modern ideas of education and the public life took root. In 1947, the British Indian Empire was partitioned into two independent dominions, a Hindu-majority Dominion of India and a Muslim-majority Dominion of Pakistan, amid large-scale loss of life and an unprecedented migration. The 1971 Bangladesh Liberation War, a Cold War episode resulting in East Pakistan's secession, was the most recent instance of a new nation being formed in the region.
+South Asia has a total area of 5.2 million km2 (2 million sq mi), which is 10% of the Asian continent. The population of South Asia is estimated to be 2.04 billion or about one-fourth of the world's population, making it both the most populous and the most densely populated geographical region in the world.
+In 2022, South Asia had the world's largest populations of Hindus, Muslims, Sikhs, Jains, and Zoroastrianism. South Asia alone accounts for 90.47% of Hindus, 95.5% of Sikhs, and 31% of Muslims worldwide, as well as 35 million Christians and 25 million Buddhists.
+The South Asian Association for Regional Cooperation (SAARC) is an economic cooperation organisation in the region which was established in 1985 and includes all of the South Asian nations.
+
+Source: <https://en.wikipedia.org/wiki/South_Asia>. Text from Wikipedia, licensed CC BY-SA 4.0.
