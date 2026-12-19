@@ -11,8 +11,8 @@ collection before you add your own.
 
 Each one finds its article by what it means: the words of the search are not the article's words.
 
-- "what makes a loaf puff up" finds [Bread](Bread.md)
-- "a harmless jab that trains your body's defenses" finds [Vaccine](Vaccine.md)
+- "what makes a bun swell in the oven" finds [Bread](Bread.md)
+- "a safe injection that teaches the body to fend off a germ" finds [Vaccine](Vaccine.md)
 - "digging up ruins to see how people once lived" finds [Archaeology](Archaeology.md)
 
 ## Where it comes from

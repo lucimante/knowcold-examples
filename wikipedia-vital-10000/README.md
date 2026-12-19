@@ -11,7 +11,7 @@ collection before you add your own.
 
 Each one finds its article by what it means: the words of the search are not the article's words.
 
-- "a dummy capsule that makes people feel better" finds [Placebo](Placebo.md)
+- "a pretend capsule that still makes people feel better" finds [Placebo](Placebo.md)
 - "giant upright rocks arranged in a field in the south of Britain" finds [Stonehenge](Stonehenge.md)
 - "a tall seaside spire that sweeps a beam over the waves at night" finds [Lighthouse](Lighthouse.md)
 

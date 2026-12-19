@@ -22,7 +22,7 @@ cd my-index
 knowcold meaning --setup
 knowcold add /path/to/knowcold-examples/wikipedia-vital-1000 --link --exclude README.md
 knowcold index
-knowcold search "what makes a loaf puff up"
+knowcold search "what makes a bun swell in the oven"
 ```
 
 Search by meaning needs KnowCold's `meaning` add-on, set up once with `knowcold meaning --setup`.
