@@ -1,0 +1,33 @@
+{
+  "name": "Larkfield Bike Share",
+  "description": "Made-up documents in every kind KnowCold reads: PDF, Word, Excel, PowerPoint, web page and text.",
+  "files": 14,
+  "date": "2026-12-19",
+  "license": "CC0 1.0",
+  "index_exclude": [
+    "README.md"
+  ],
+  "suggested_searches": [
+    {
+      "search": "is there anything cheaper for low income people",
+      "target": "Reduced fare program",
+      "passage": "Residents on food or housing assistance pay $5 a month for unlimited 45 minute trips. Enrollment needs a benefits letter and takes two days to approve. 3,100 riders are enrolled.",
+      "file": "Reduced fare program.pdf",
+      "where": "Page 1"
+    },
+    {
+      "search": "how much time off do I get when my baby is born",
+      "target": "Employee handbook",
+      "passage": "Sixteen weeks at full salary for any new parent, after six months of employment. It can be split in two blocks within the first year.",
+      "file": "Employee handbook.docx",
+      "where": "Parental leave"
+    },
+    {
+      "search": "someone forgot their bag, what now",
+      "target": "Lost property",
+      "passage": "Things left in baskets are kept at the central depot for 60 days. About forty items arrive each week. Wallets are handed to the police.",
+      "file": "Lost property.txt",
+      "where": "Lost property"
+    }
+  ]
+}

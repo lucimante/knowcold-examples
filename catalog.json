@@ -1,0 +1,42 @@
+{
+  "about": "What the KnowCold app shows of each example, in this order. tools/make_catalog.py in the app's repository joins it with each folder's knowcold-example.json into the release's examples.json, with one .tar.gz per folder. read_seconds: a new index from nothing to ready for search by meaning, measured on an M-series Mac mini with KnowCold 0.1.3 on 2026-12-19 (tools/measure_example.py), rounded up.",
+  "release": "v2",
+  "examples": [
+    {
+      "id": "larkfield-bike-share",
+      "name": "Larkfield Bike Share",
+      "title": "Example: Larkfield Bike Share",
+      "line": "Made-up documents in every kind KnowCold reads: PDF, Word, Excel, PowerPoint, web page and text",
+      "index_description": "Made-up documents that come with KnowCold, for trying it out.",
+      "install_as": "Example",
+      "tag": "Comes with KnowCold",
+      "first_run": {"offered": true, "ticked": true},
+      "read_seconds": 4,
+      "replaces": []
+    },
+    {
+      "id": "wikipedia-vital-1000",
+      "name": "Wikipedia\u2019s vital articles",
+      "title": "Example: Wikipedia\u2019s vital articles",
+      "line": "Real articles from Wikipedia, each linked to its page: a bigger test you can ask almost anything.",
+      "index_description": "The introduction of each of the articles Wikipedia\u2019s editors list as the most vital, each linked to its page. From Wikipedia and its contributors, under CC BY-SA 4.0.",
+      "install_as": "Wikipedia vital articles",
+      "tag": "Optional",
+      "first_run": {"offered": true, "ticked": false},
+      "read_seconds": 20,
+      "replaces": []
+    },
+    {
+      "id": "wikipedia-vital-10000",
+      "name": "Wikipedia\u2019s vital articles, the bigger set",
+      "title": "Example: Wikipedia\u2019s vital articles, the bigger set",
+      "line": "Wikipedia\u2019s longer list of vital articles, the smaller set\u2019s among them: the biggest test, read in a few minutes.",
+      "index_description": "The introduction of each of the articles on Wikipedia\u2019s longer list of vital articles, each linked to its page. From Wikipedia and its contributors, under CC BY-SA 4.0.",
+      "install_as": "Wikipedia vital articles, bigger set",
+      "tag": "Optional",
+      "first_run": {"offered": false, "ticked": false},
+      "read_seconds": 140,
+      "replaces": ["wikipedia-vital-1000"]
+    }
+  ]
+}
